@@ -1,0 +1,1530 @@
+{
+  "tool": "lighthouse",
+  "application": "React CSR",
+  "description": "React Client-Side Rendering",
+  "timestamp": "2025-08-08T11:44:45.977Z",
+  "baseUrl": "http://localhost:5173",
+  "pages": {
+    "Home": {
+      "name": "Home",
+      "path": "/",
+      "url": "http://localhost:5173/",
+      "runs": [
+        {
+          "run": 1,
+          "timestamp": "2025-08-08T11:45:03.699Z",
+          "scores": {
+            "performance": 55,
+            "accessibility": 81,
+            "bestPractices": 100,
+            "seo": 82
+          },
+          "metrics": {
+            "firstContentfulPaint": 1271.696,
+            "largestContentfulPaint": 2450.4505,
+            "firstInputDelay": 171,
+            "cumulativeLayoutShift": 0.308948977487663,
+            "speedIndex": 1578.218191166794,
+            "totalBlockingTime": 278.20900000000006,
+            "timeToFirstByte": 3.1550000000000002,
+            "firstMeaningfulPaint": 1293.677,
+            "interactive": 2342.658,
+            "maxPotentialFID": 171,
+            "domContentLoaded": null,
+            "loadEvent": null,
+            "firstPaint": null,
+            "domInteractive": null,
+            "domComplete": null
+          },
+          "interactivity": {
+            "clickResponseMs": null,
+            "scrollMs": null,
+            "inputResponseMs": null,
+            "animationFps": null
+          },
+          "responsiveness": null,
+          "ssr": {
+            "serverResponseTimeMs": 3.1550000000000002,
+            "timeToFirstByteMs": 3.1550000000000002,
+            "renderBlockingResources": 0,
+            "initialHtmlBytes": null,
+            "jsExecutionTimeMs": null,
+            "domManipulationTimeMs": null,
+            "bundleBytes": null
+          },
+          "tool": {
+            "name": "lighthouse",
+            "version": "10.4.0",
+            "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/138.0.0.0 Safari/537.36"
+          }
+        },
+        {
+          "run": 2,
+          "timestamp": "2025-08-08T11:45:22.713Z",
+          "scores": {
+            "performance": 55,
+            "accessibility": 81,
+            "bestPractices": 100,
+            "seo": 82
+          },
+          "metrics": {
+            "firstContentfulPaint": 1273.512,
+            "largestContentfulPaint": 2499.0374999999995,
+            "firstInputDelay": 176,
+            "cumulativeLayoutShift": 0.3251001583418606,
+            "speedIndex": 1595.959297165056,
+            "totalBlockingTime": 263,
+            "timeToFirstByte": 3.37,
+            "firstMeaningfulPaint": 1296.8564999999999,
+            "interactive": 2346.201,
+            "maxPotentialFID": 176,
+            "domContentLoaded": null,
+            "loadEvent": null,
+            "firstPaint": null,
+            "domInteractive": null,
+            "domComplete": null
+          },
+          "interactivity": {
+            "clickResponseMs": null,
+            "scrollMs": null,
+            "inputResponseMs": null,
+            "animationFps": null
+          },
+          "responsiveness": null,
+          "ssr": {
+            "serverResponseTimeMs": 3.37,
+            "timeToFirstByteMs": 3.37,
+            "renderBlockingResources": 0,
+            "initialHtmlBytes": null,
+            "jsExecutionTimeMs": null,
+            "domManipulationTimeMs": null,
+            "bundleBytes": null
+          },
+          "tool": {
+            "name": "lighthouse",
+            "version": "10.4.0",
+            "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/138.0.0.0 Safari/537.36"
+          }
+        },
+        {
+          "run": 3,
+          "timestamp": "2025-08-08T11:45:41.443Z",
+          "scores": {
+            "performance": 56,
+            "accessibility": 81,
+            "bestPractices": 100,
+            "seo": 82
+          },
+          "metrics": {
+            "firstContentfulPaint": 1285.5720000000001,
+            "largestContentfulPaint": 2467.9015,
+            "firstInputDelay": 171,
+            "cumulativeLayoutShift": 0.3230018202317466,
+            "speedIndex": 1591.935881917074,
+            "totalBlockingTime": 248.5,
+            "timeToFirstByte": 2.035,
+            "firstMeaningfulPaint": 1308.4202500000001,
+            "interactive": 2329.7685,
+            "maxPotentialFID": 171,
+            "domContentLoaded": null,
+            "loadEvent": null,
+            "firstPaint": null,
+            "domInteractive": null,
+            "domComplete": null
+          },
+          "interactivity": {
+            "clickResponseMs": null,
+            "scrollMs": null,
+            "inputResponseMs": null,
+            "animationFps": null
+          },
+          "responsiveness": null,
+          "ssr": {
+            "serverResponseTimeMs": 2.035,
+            "timeToFirstByteMs": 2.035,
+            "renderBlockingResources": 0,
+            "initialHtmlBytes": null,
+            "jsExecutionTimeMs": null,
+            "domManipulationTimeMs": null,
+            "bundleBytes": null
+          },
+          "tool": {
+            "name": "lighthouse",
+            "version": "10.4.0",
+            "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/138.0.0.0 Safari/537.36"
+          }
+        }
+      ]
+    },
+    "Products": {
+      "name": "Products",
+      "path": "/products",
+      "url": "http://localhost:5173/products",
+      "runs": [
+        {
+          "run": 1,
+          "timestamp": "2025-08-08T11:45:58.218Z",
+          "scores": {
+            "performance": 56,
+            "accessibility": 81,
+            "bestPractices": 100,
+            "seo": 82
+          },
+          "metrics": {
+            "firstContentfulPaint": 1283.7479999999998,
+            "largestContentfulPaint": 2481.8797499999996,
+            "firstInputDelay": 168,
+            "cumulativeLayoutShift": 0.3251001583418606,
+            "speedIndex": 1586.4043856672176,
+            "totalBlockingTime": 250.92325000000005,
+            "timeToFirstByte": 3.854,
+            "firstMeaningfulPaint": 1306.4822499999998,
+            "interactive": 2346.7164999999995,
+            "maxPotentialFID": 168,
+            "domContentLoaded": null,
+            "loadEvent": null,
+            "firstPaint": null,
+            "domInteractive": null,
+            "domComplete": null
+          },
+          "interactivity": {
+            "clickResponseMs": null,
+            "scrollMs": null,
+            "inputResponseMs": null,
+            "animationFps": null
+          },
+          "responsiveness": null,
+          "ssr": {
+            "serverResponseTimeMs": 3.854,
+            "timeToFirstByteMs": 3.854,
+            "renderBlockingResources": 0,
+            "initialHtmlBytes": null,
+            "jsExecutionTimeMs": null,
+            "domManipulationTimeMs": null,
+            "bundleBytes": null
+          },
+          "tool": {
+            "name": "lighthouse",
+            "version": "10.4.0",
+            "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/138.0.0.0 Safari/537.36"
+          }
+        },
+        {
+          "run": 2,
+          "timestamp": "2025-08-08T11:46:16.969Z",
+          "scores": {
+            "performance": 56,
+            "accessibility": 81,
+            "bestPractices": 100,
+            "seo": 82
+          },
+          "metrics": {
+            "firstContentfulPaint": 1309.4955,
+            "largestContentfulPaint": 2486.8979999999992,
+            "firstInputDelay": 166,
+            "cumulativeLayoutShift": 0.3251001583418606,
+            "speedIndex": 1613.9354561676907,
+            "totalBlockingTime": 248.50000000000045,
+            "timeToFirstByte": 3.986,
+            "firstMeaningfulPaint": 1309.4955,
+            "interactive": 2353.407,
+            "maxPotentialFID": 166,
+            "domContentLoaded": null,
+            "loadEvent": null,
+            "firstPaint": null,
+            "domInteractive": null,
+            "domComplete": null
+          },
+          "interactivity": {
+            "clickResponseMs": null,
+            "scrollMs": null,
+            "inputResponseMs": null,
+            "animationFps": null
+          },
+          "responsiveness": null,
+          "ssr": {
+            "serverResponseTimeMs": 3.986,
+            "timeToFirstByteMs": 3.986,
+            "renderBlockingResources": 0,
+            "initialHtmlBytes": null,
+            "jsExecutionTimeMs": null,
+            "domManipulationTimeMs": null,
+            "bundleBytes": null
+          },
+          "tool": {
+            "name": "lighthouse",
+            "version": "10.4.0",
+            "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/138.0.0.0 Safari/537.36"
+          }
+        },
+        {
+          "run": 3,
+          "timestamp": "2025-08-08T11:46:35.948Z",
+          "scores": {
+            "performance": 56,
+            "accessibility": 81,
+            "bestPractices": 100,
+            "seo": 82
+          },
+          "metrics": {
+            "firstContentfulPaint": 1275.22,
+            "largestContentfulPaint": 2453.7470000000008,
+            "firstInputDelay": 164.00000000000023,
+            "cumulativeLayoutShift": 0.3131495503431929,
+            "speedIndex": 1579.2170029178053,
+            "totalBlockingTime": 257.28624999999965,
+            "timeToFirstByte": 3.389,
+            "firstMeaningfulPaint": 1297.42125,
+            "interactive": 2338.1225,
+            "maxPotentialFID": 164.00000000000023,
+            "domContentLoaded": null,
+            "loadEvent": null,
+            "firstPaint": null,
+            "domInteractive": null,
+            "domComplete": null
+          },
+          "interactivity": {
+            "clickResponseMs": null,
+            "scrollMs": null,
+            "inputResponseMs": null,
+            "animationFps": null
+          },
+          "responsiveness": null,
+          "ssr": {
+            "serverResponseTimeMs": 3.389,
+            "timeToFirstByteMs": 3.389,
+            "renderBlockingResources": 0,
+            "initialHtmlBytes": null,
+            "jsExecutionTimeMs": null,
+            "domManipulationTimeMs": null,
+            "bundleBytes": null
+          },
+          "tool": {
+            "name": "lighthouse",
+            "version": "10.4.0",
+            "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/138.0.0.0 Safari/537.36"
+          }
+        }
+      ]
+    },
+    "Products Table": {
+      "name": "Products Table",
+      "path": "/products/table",
+      "url": "http://localhost:5173/products/table",
+      "runs": [
+        {
+          "run": 1,
+          "timestamp": "2025-08-08T11:46:47.189Z",
+          "scores": {
+            "performance": 83,
+            "accessibility": 89,
+            "bestPractices": 100,
+            "seo": 80
+          },
+          "metrics": {
+            "firstContentfulPaint": 1276.9320000000002,
+            "largestContentfulPaint": 2134.165,
+            "firstInputDelay": 19,
+            "cumulativeLayoutShift": 0.08711859239558709,
+            "speedIndex": 1472.0389279162891,
+            "totalBlockingTime": 0,
+            "timeToFirstByte": 2.645,
+            "firstMeaningfulPaint": 1299.2402500000003,
+            "interactive": 1299.2402500000003,
+            "maxPotentialFID": 19,
+            "domContentLoaded": null,
+            "loadEvent": null,
+            "firstPaint": null,
+            "domInteractive": null,
+            "domComplete": null
+          },
+          "interactivity": {
+            "clickResponseMs": null,
+            "scrollMs": null,
+            "inputResponseMs": null,
+            "animationFps": null
+          },
+          "responsiveness": null,
+          "ssr": {
+            "serverResponseTimeMs": 2.645,
+            "timeToFirstByteMs": 2.645,
+            "renderBlockingResources": 0,
+            "initialHtmlBytes": null,
+            "jsExecutionTimeMs": null,
+            "domManipulationTimeMs": null,
+            "bundleBytes": null
+          },
+          "tool": {
+            "name": "lighthouse",
+            "version": "10.4.0",
+            "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/138.0.0.0 Safari/537.36"
+          }
+        },
+        {
+          "run": 2,
+          "timestamp": "2025-08-08T11:47:00.383Z",
+          "scores": {
+            "performance": 83,
+            "accessibility": 89,
+            "bestPractices": 100,
+            "seo": 80
+          },
+          "metrics": {
+            "firstContentfulPaint": 1275.2160000000001,
+            "largestContentfulPaint": 2131.52,
+            "firstInputDelay": 19.5,
+            "cumulativeLayoutShift": 0.08711859239558709,
+            "speedIndex": 1460.9796729162813,
+            "totalBlockingTime": 0,
+            "timeToFirstByte": 2.9519999999999995,
+            "firstMeaningfulPaint": 1297.4170000000001,
+            "interactive": 1297.4170000000001,
+            "maxPotentialFID": 19.5,
+            "domContentLoaded": null,
+            "loadEvent": null,
+            "firstPaint": null,
+            "domInteractive": null,
+            "domComplete": null
+          },
+          "interactivity": {
+            "clickResponseMs": null,
+            "scrollMs": null,
+            "inputResponseMs": null,
+            "animationFps": null
+          },
+          "responsiveness": null,
+          "ssr": {
+            "serverResponseTimeMs": 2.9519999999999995,
+            "timeToFirstByteMs": 2.9519999999999995,
+            "renderBlockingResources": 0,
+            "initialHtmlBytes": null,
+            "jsExecutionTimeMs": null,
+            "domManipulationTimeMs": null,
+            "bundleBytes": null
+          },
+          "tool": {
+            "name": "lighthouse",
+            "version": "10.4.0",
+            "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/138.0.0.0 Safari/537.36"
+          }
+        },
+        {
+          "run": 3,
+          "timestamp": "2025-08-08T11:47:13.680Z",
+          "scores": {
+            "performance": 83,
+            "accessibility": 89,
+            "bestPractices": 100,
+            "seo": 80
+          },
+          "metrics": {
+            "firstContentfulPaint": 1278.6440000000002,
+            "largestContentfulPaint": 2116.3050000000003,
+            "firstInputDelay": 19.5,
+            "cumulativeLayoutShift": 0.08711859239558709,
+            "speedIndex": 1473.7584641658855,
+            "totalBlockingTime": 0,
+            "timeToFirstByte": 2.862,
+            "firstMeaningfulPaint": 1301.0592500000002,
+            "interactive": 1301.0592500000002,
+            "maxPotentialFID": 19.5,
+            "domContentLoaded": null,
+            "loadEvent": null,
+            "firstPaint": null,
+            "domInteractive": null,
+            "domComplete": null
+          },
+          "interactivity": {
+            "clickResponseMs": null,
+            "scrollMs": null,
+            "inputResponseMs": null,
+            "animationFps": null
+          },
+          "responsiveness": null,
+          "ssr": {
+            "serverResponseTimeMs": 2.862,
+            "timeToFirstByteMs": 2.862,
+            "renderBlockingResources": 0,
+            "initialHtmlBytes": null,
+            "jsExecutionTimeMs": null,
+            "domManipulationTimeMs": null,
+            "bundleBytes": null
+          },
+          "tool": {
+            "name": "lighthouse",
+            "version": "10.4.0",
+            "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/138.0.0.0 Safari/537.36"
+          }
+        }
+      ]
+    },
+    "Product Detail (id=1)": {
+      "name": "Product Detail (id=1)",
+      "path": "/product/1",
+      "url": "http://localhost:5173/product/1",
+      "runs": [
+        {
+          "run": 1,
+          "timestamp": "2025-08-08T11:47:24.890Z",
+          "scores": {
+            "performance": 83,
+            "accessibility": 97,
+            "bestPractices": 100,
+            "seo": 82
+          },
+          "metrics": {
+            "firstContentfulPaint": 1252.584,
+            "largestContentfulPaint": 2447.9015,
+            "firstInputDelay": 18.5,
+            "cumulativeLayoutShift": 0.03911415397075563,
+            "speedIndex": 1455.4514171659566,
+            "totalBlockingTime": 0,
+            "timeToFirstByte": 2.791,
+            "firstMeaningfulPaint": 1274.6205,
+            "interactive": 1274.6205,
+            "maxPotentialFID": 18.5,
+            "domContentLoaded": null,
+            "loadEvent": null,
+            "firstPaint": null,
+            "domInteractive": null,
+            "domComplete": null
+          },
+          "interactivity": {
+            "clickResponseMs": null,
+            "scrollMs": null,
+            "inputResponseMs": null,
+            "animationFps": null
+          },
+          "responsiveness": null,
+          "ssr": {
+            "serverResponseTimeMs": 2.791,
+            "timeToFirstByteMs": 2.791,
+            "renderBlockingResources": 0,
+            "initialHtmlBytes": null,
+            "jsExecutionTimeMs": null,
+            "domManipulationTimeMs": null,
+            "bundleBytes": null
+          },
+          "tool": {
+            "name": "lighthouse",
+            "version": "10.4.0",
+            "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/138.0.0.0 Safari/537.36"
+          }
+        },
+        {
+          "run": 2,
+          "timestamp": "2025-08-08T11:47:37.992Z",
+          "scores": {
+            "performance": 82,
+            "accessibility": 97,
+            "bestPractices": 100,
+            "seo": 82
+          },
+          "metrics": {
+            "firstContentfulPaint": 1279.4,
+            "largestContentfulPaint": 2436.7275,
+            "firstInputDelay": 19,
+            "cumulativeLayoutShift": 0.03911415397075563,
+            "speedIndex": 1460.3128399174016,
+            "totalBlockingTime": 0,
+            "timeToFirstByte": 2.833,
+            "firstMeaningfulPaint": 1301.8625000000002,
+            "interactive": 1301.8625000000002,
+            "maxPotentialFID": 19,
+            "domContentLoaded": null,
+            "loadEvent": null,
+            "firstPaint": null,
+            "domInteractive": null,
+            "domComplete": null
+          },
+          "interactivity": {
+            "clickResponseMs": null,
+            "scrollMs": null,
+            "inputResponseMs": null,
+            "animationFps": null
+          },
+          "responsiveness": null,
+          "ssr": {
+            "serverResponseTimeMs": 2.833,
+            "timeToFirstByteMs": 2.833,
+            "renderBlockingResources": 0,
+            "initialHtmlBytes": null,
+            "jsExecutionTimeMs": null,
+            "domManipulationTimeMs": null,
+            "bundleBytes": null
+          },
+          "tool": {
+            "name": "lighthouse",
+            "version": "10.4.0",
+            "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/138.0.0.0 Safari/537.36"
+          }
+        },
+        {
+          "run": 3,
+          "timestamp": "2025-08-08T11:47:51.092Z",
+          "scores": {
+            "performance": 82,
+            "accessibility": 97,
+            "bestPractices": 100,
+            "seo": 82
+          },
+          "metrics": {
+            "firstContentfulPaint": 1283.0159999999998,
+            "largestContentfulPaint": 2460.278,
+            "firstInputDelay": 19.5,
+            "cumulativeLayoutShift": 0.03911415397075563,
+            "speedIndex": 1464.762330167316,
+            "totalBlockingTime": 0,
+            "timeToFirstByte": 3.1849999999999996,
+            "firstMeaningfulPaint": 1305.7044999999998,
+            "interactive": 1305.7044999999998,
+            "maxPotentialFID": 19.5,
+            "domContentLoaded": null,
+            "loadEvent": null,
+            "firstPaint": null,
+            "domInteractive": null,
+            "domComplete": null
+          },
+          "interactivity": {
+            "clickResponseMs": null,
+            "scrollMs": null,
+            "inputResponseMs": null,
+            "animationFps": null
+          },
+          "responsiveness": null,
+          "ssr": {
+            "serverResponseTimeMs": 3.1849999999999996,
+            "timeToFirstByteMs": 3.1849999999999996,
+            "renderBlockingResources": 0,
+            "initialHtmlBytes": null,
+            "jsExecutionTimeMs": null,
+            "domManipulationTimeMs": null,
+            "bundleBytes": null
+          },
+          "tool": {
+            "name": "lighthouse",
+            "version": "10.4.0",
+            "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/138.0.0.0 Safari/537.36"
+          }
+        }
+      ]
+    },
+    "Product Detail (id=50)": {
+      "name": "Product Detail (id=50)",
+      "path": "/product/50",
+      "url": "http://localhost:5173/product/50",
+      "runs": [
+        {
+          "run": 1,
+          "timestamp": "2025-08-08T11:48:02.226Z",
+          "scores": {
+            "performance": 82,
+            "accessibility": 97,
+            "bestPractices": 100,
+            "seo": 82
+          },
+          "metrics": {
+            "firstContentfulPaint": 1283.416,
+            "largestContentfulPaint": 2459.7085,
+            "firstInputDelay": 19.5,
+            "cumulativeLayoutShift": 0.050637500656685056,
+            "speedIndex": 1471.722402167583,
+            "totalBlockingTime": 0,
+            "timeToFirstByte": 2.894,
+            "firstMeaningfulPaint": 1306.1295,
+            "interactive": 1306.1295,
+            "maxPotentialFID": 19.5,
+            "domContentLoaded": null,
+            "loadEvent": null,
+            "firstPaint": null,
+            "domInteractive": null,
+            "domComplete": null
+          },
+          "interactivity": {
+            "clickResponseMs": null,
+            "scrollMs": null,
+            "inputResponseMs": null,
+            "animationFps": null
+          },
+          "responsiveness": null,
+          "ssr": {
+            "serverResponseTimeMs": 2.894,
+            "timeToFirstByteMs": 2.894,
+            "renderBlockingResources": 0,
+            "initialHtmlBytes": null,
+            "jsExecutionTimeMs": null,
+            "domManipulationTimeMs": null,
+            "bundleBytes": null
+          },
+          "tool": {
+            "name": "lighthouse",
+            "version": "10.4.0",
+            "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/138.0.0.0 Safari/537.36"
+          }
+        },
+        {
+          "run": 2,
+          "timestamp": "2025-08-08T11:48:15.417Z",
+          "scores": {
+            "performance": 82,
+            "accessibility": 97,
+            "bestPractices": 100,
+            "seo": 82
+          },
+          "metrics": {
+            "firstContentfulPaint": 1282.3839999999998,
+            "largestContentfulPaint": 2438.3289999999997,
+            "firstInputDelay": 18.5,
+            "cumulativeLayoutShift": 0.050637500656685056,
+            "speedIndex": 1472.6966156665655,
+            "totalBlockingTime": 0,
+            "timeToFirstByte": 3.575,
+            "firstMeaningfulPaint": 1305.0329999999997,
+            "interactive": 1305.0329999999997,
+            "maxPotentialFID": 18.5,
+            "domContentLoaded": null,
+            "loadEvent": null,
+            "firstPaint": null,
+            "domInteractive": null,
+            "domComplete": null
+          },
+          "interactivity": {
+            "clickResponseMs": null,
+            "scrollMs": null,
+            "inputResponseMs": null,
+            "animationFps": null
+          },
+          "responsiveness": null,
+          "ssr": {
+            "serverResponseTimeMs": 3.575,
+            "timeToFirstByteMs": 3.575,
+            "renderBlockingResources": 0,
+            "initialHtmlBytes": null,
+            "jsExecutionTimeMs": null,
+            "domManipulationTimeMs": null,
+            "bundleBytes": null
+          },
+          "tool": {
+            "name": "lighthouse",
+            "version": "10.4.0",
+            "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/138.0.0.0 Safari/537.36"
+          }
+        },
+        {
+          "run": 3,
+          "timestamp": "2025-08-08T11:48:28.574Z",
+          "scores": {
+            "performance": 82,
+            "accessibility": 97,
+            "bestPractices": 100,
+            "seo": 82
+          },
+          "metrics": {
+            "firstContentfulPaint": 1278.8559999999998,
+            "largestContentfulPaint": 2436.7889999999998,
+            "firstInputDelay": 18.5,
+            "cumulativeLayoutShift": 0.050637500656685056,
+            "speedIndex": 1466.053610167302,
+            "totalBlockingTime": 0,
+            "timeToFirstByte": 2.75,
+            "firstMeaningfulPaint": 1301.2844999999998,
+            "interactive": 1301.2844999999998,
+            "maxPotentialFID": 18.5,
+            "domContentLoaded": null,
+            "loadEvent": null,
+            "firstPaint": null,
+            "domInteractive": null,
+            "domComplete": null
+          },
+          "interactivity": {
+            "clickResponseMs": null,
+            "scrollMs": null,
+            "inputResponseMs": null,
+            "animationFps": null
+          },
+          "responsiveness": null,
+          "ssr": {
+            "serverResponseTimeMs": 2.75,
+            "timeToFirstByteMs": 2.75,
+            "renderBlockingResources": 0,
+            "initialHtmlBytes": null,
+            "jsExecutionTimeMs": null,
+            "domManipulationTimeMs": null,
+            "bundleBytes": null
+          },
+          "tool": {
+            "name": "lighthouse",
+            "version": "10.4.0",
+            "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/138.0.0.0 Safari/537.36"
+          }
+        }
+      ]
+    },
+    "Product Detail (id=100)": {
+      "name": "Product Detail (id=100)",
+      "path": "/product/100",
+      "url": "http://localhost:5173/product/100",
+      "runs": [
+        {
+          "run": 1,
+          "timestamp": "2025-08-08T11:48:39.713Z",
+          "scores": {
+            "performance": 79,
+            "accessibility": 97,
+            "bestPractices": 100,
+            "seo": 82
+          },
+          "metrics": {
+            "firstContentfulPaint": 1274.8400000000001,
+            "largestContentfulPaint": 2430.128,
+            "firstInputDelay": 18.5,
+            "cumulativeLayoutShift": 0.12367732907947349,
+            "speedIndex": 1454.7261291651844,
+            "totalBlockingTime": 0,
+            "timeToFirstByte": 2.579,
+            "firstMeaningfulPaint": 1297.0175000000002,
+            "interactive": 1297.0175000000002,
+            "maxPotentialFID": 18.5,
+            "domContentLoaded": null,
+            "loadEvent": null,
+            "firstPaint": null,
+            "domInteractive": null,
+            "domComplete": null
+          },
+          "interactivity": {
+            "clickResponseMs": null,
+            "scrollMs": null,
+            "inputResponseMs": null,
+            "animationFps": null
+          },
+          "responsiveness": null,
+          "ssr": {
+            "serverResponseTimeMs": 2.579,
+            "timeToFirstByteMs": 2.579,
+            "renderBlockingResources": 0,
+            "initialHtmlBytes": null,
+            "jsExecutionTimeMs": null,
+            "domManipulationTimeMs": null,
+            "bundleBytes": null
+          },
+          "tool": {
+            "name": "lighthouse",
+            "version": "10.4.0",
+            "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/138.0.0.0 Safari/537.36"
+          }
+        },
+        {
+          "run": 2,
+          "timestamp": "2025-08-08T11:48:52.786Z",
+          "scores": {
+            "performance": 78,
+            "accessibility": 97,
+            "bestPractices": 100,
+            "seo": 82
+          },
+          "metrics": {
+            "firstContentfulPaint": 1274.6879999999999,
+            "largestContentfulPaint": 2443.3759999999993,
+            "firstInputDelay": 18.5,
+            "cumulativeLayoutShift": 0.12367732907947349,
+            "speedIndex": 1456.1285731656537,
+            "totalBlockingTime": 0,
+            "timeToFirstByte": 3.0540000000000003,
+            "firstMeaningfulPaint": 1296.8559999999998,
+            "interactive": 1296.8559999999998,
+            "maxPotentialFID": 18.5,
+            "domContentLoaded": null,
+            "loadEvent": null,
+            "firstPaint": null,
+            "domInteractive": null,
+            "domComplete": null
+          },
+          "interactivity": {
+            "clickResponseMs": null,
+            "scrollMs": null,
+            "inputResponseMs": null,
+            "animationFps": null
+          },
+          "responsiveness": null,
+          "ssr": {
+            "serverResponseTimeMs": 3.0540000000000003,
+            "timeToFirstByteMs": 3.0540000000000003,
+            "renderBlockingResources": 0,
+            "initialHtmlBytes": null,
+            "jsExecutionTimeMs": null,
+            "domManipulationTimeMs": null,
+            "bundleBytes": null
+          },
+          "tool": {
+            "name": "lighthouse",
+            "version": "10.4.0",
+            "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/138.0.0.0 Safari/537.36"
+          }
+        },
+        {
+          "run": 3,
+          "timestamp": "2025-08-08T11:49:05.955Z",
+          "scores": {
+            "performance": 78,
+            "accessibility": 97,
+            "bestPractices": 100,
+            "seo": 82
+          },
+          "metrics": {
+            "firstContentfulPaint": 1278.1440000000002,
+            "largestContentfulPaint": 2452.856,
+            "firstInputDelay": 18.5,
+            "cumulativeLayoutShift": 0.12367732907947349,
+            "speedIndex": 1463.677316166224,
+            "totalBlockingTime": 0,
+            "timeToFirstByte": 2.713,
+            "firstMeaningfulPaint": 1300.5280000000002,
+            "interactive": 1300.5280000000002,
+            "maxPotentialFID": 18.5,
+            "domContentLoaded": null,
+            "loadEvent": null,
+            "firstPaint": null,
+            "domInteractive": null,
+            "domComplete": null
+          },
+          "interactivity": {
+            "clickResponseMs": null,
+            "scrollMs": null,
+            "inputResponseMs": null,
+            "animationFps": null
+          },
+          "responsiveness": null,
+          "ssr": {
+            "serverResponseTimeMs": 2.713,
+            "timeToFirstByteMs": 2.713,
+            "renderBlockingResources": 0,
+            "initialHtmlBytes": null,
+            "jsExecutionTimeMs": null,
+            "domManipulationTimeMs": null,
+            "bundleBytes": null
+          },
+          "tool": {
+            "name": "lighthouse",
+            "version": "10.4.0",
+            "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/138.0.0.0 Safari/537.36"
+          }
+        }
+      ]
+    },
+    "Product Detail (id=150)": {
+      "name": "Product Detail (id=150)",
+      "path": "/product/150",
+      "url": "http://localhost:5173/product/150",
+      "runs": [
+        {
+          "run": 1,
+          "timestamp": "2025-08-08T11:49:17.058Z",
+          "scores": {
+            "performance": 78,
+            "accessibility": 97,
+            "bestPractices": 100,
+            "seo": 82
+          },
+          "metrics": {
+            "firstContentfulPaint": 1276.672,
+            "largestContentfulPaint": 2423.2745,
+            "firstInputDelay": 18.5,
+            "cumulativeLayoutShift": 0.13317347773108018,
+            "speedIndex": 1453.8385199149543,
+            "totalBlockingTime": 0,
+            "timeToFirstByte": 2.734,
+            "firstMeaningfulPaint": 1298.964,
+            "interactive": 1298.964,
+            "maxPotentialFID": 18.5,
+            "domContentLoaded": null,
+            "loadEvent": null,
+            "firstPaint": null,
+            "domInteractive": null,
+            "domComplete": null
+          },
+          "interactivity": {
+            "clickResponseMs": null,
+            "scrollMs": null,
+            "inputResponseMs": null,
+            "animationFps": null
+          },
+          "responsiveness": null,
+          "ssr": {
+            "serverResponseTimeMs": 2.734,
+            "timeToFirstByteMs": 2.734,
+            "renderBlockingResources": 0,
+            "initialHtmlBytes": null,
+            "jsExecutionTimeMs": null,
+            "domManipulationTimeMs": null,
+            "bundleBytes": null
+          },
+          "tool": {
+            "name": "lighthouse",
+            "version": "10.4.0",
+            "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/138.0.0.0 Safari/537.36"
+          }
+        },
+        {
+          "run": 2,
+          "timestamp": "2025-08-08T11:49:30.133Z",
+          "scores": {
+            "performance": 78,
+            "accessibility": 97,
+            "bestPractices": 100,
+            "seo": 82
+          },
+          "metrics": {
+            "firstContentfulPaint": 1279.2160000000001,
+            "largestContentfulPaint": 2433.8535,
+            "firstInputDelay": 18.5,
+            "cumulativeLayoutShift": 0.13317347773108018,
+            "speedIndex": 1460.2918064176765,
+            "totalBlockingTime": 0,
+            "timeToFirstByte": 2.869,
+            "firstMeaningfulPaint": 1301.6670000000001,
+            "interactive": 1301.6670000000001,
+            "maxPotentialFID": 18.5,
+            "domContentLoaded": null,
+            "loadEvent": null,
+            "firstPaint": null,
+            "domInteractive": null,
+            "domComplete": null
+          },
+          "interactivity": {
+            "clickResponseMs": null,
+            "scrollMs": null,
+            "inputResponseMs": null,
+            "animationFps": null
+          },
+          "responsiveness": null,
+          "ssr": {
+            "serverResponseTimeMs": 2.869,
+            "timeToFirstByteMs": 2.869,
+            "renderBlockingResources": 0,
+            "initialHtmlBytes": null,
+            "jsExecutionTimeMs": null,
+            "domManipulationTimeMs": null,
+            "bundleBytes": null
+          },
+          "tool": {
+            "name": "lighthouse",
+            "version": "10.4.0",
+            "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/138.0.0.0 Safari/537.36"
+          }
+        },
+        {
+          "run": 3,
+          "timestamp": "2025-08-08T11:49:43.237Z",
+          "scores": {
+            "performance": 78,
+            "accessibility": 97,
+            "bestPractices": 100,
+            "seo": 82
+          },
+          "metrics": {
+            "firstContentfulPaint": 1271.3120000000001,
+            "largestContentfulPaint": 2436.5500000000006,
+            "firstInputDelay": 18.5,
+            "cumulativeLayoutShift": 0.13317347773108018,
+            "speedIndex": 1447.8463214169801,
+            "totalBlockingTime": 0,
+            "timeToFirstByte": 2.9109999999999996,
+            "firstMeaningfulPaint": 1293.2690000000002,
+            "interactive": 1293.2690000000002,
+            "maxPotentialFID": 18.5,
+            "domContentLoaded": null,
+            "loadEvent": null,
+            "firstPaint": null,
+            "domInteractive": null,
+            "domComplete": null
+          },
+          "interactivity": {
+            "clickResponseMs": null,
+            "scrollMs": null,
+            "inputResponseMs": null,
+            "animationFps": null
+          },
+          "responsiveness": null,
+          "ssr": {
+            "serverResponseTimeMs": 2.9109999999999996,
+            "timeToFirstByteMs": 2.9109999999999996,
+            "renderBlockingResources": 0,
+            "initialHtmlBytes": null,
+            "jsExecutionTimeMs": null,
+            "domManipulationTimeMs": null,
+            "bundleBytes": null
+          },
+          "tool": {
+            "name": "lighthouse",
+            "version": "10.4.0",
+            "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/138.0.0.0 Safari/537.36"
+          }
+        }
+      ]
+    },
+    "Product Detail (id=200)": {
+      "name": "Product Detail (id=200)",
+      "path": "/product/200",
+      "url": "http://localhost:5173/product/200",
+      "runs": [
+        {
+          "run": 1,
+          "timestamp": "2025-08-08T11:49:54.341Z",
+          "scores": {
+            "performance": 77,
+            "accessibility": 97,
+            "bestPractices": 100,
+            "seo": 82
+          },
+          "metrics": {
+            "firstContentfulPaint": 1280.9840000000002,
+            "largestContentfulPaint": 2450.357,
+            "firstInputDelay": 19.5,
+            "cumulativeLayoutShift": 0.13564003954703324,
+            "speedIndex": 1467.4039789155713,
+            "totalBlockingTime": 0,
+            "timeToFirstByte": 3.627,
+            "firstMeaningfulPaint": 1303.5455000000002,
+            "interactive": 1303.5455000000002,
+            "maxPotentialFID": 19.5,
+            "domContentLoaded": null,
+            "loadEvent": null,
+            "firstPaint": null,
+            "domInteractive": null,
+            "domComplete": null
+          },
+          "interactivity": {
+            "clickResponseMs": null,
+            "scrollMs": null,
+            "inputResponseMs": null,
+            "animationFps": null
+          },
+          "responsiveness": null,
+          "ssr": {
+            "serverResponseTimeMs": 3.627,
+            "timeToFirstByteMs": 3.627,
+            "renderBlockingResources": 0,
+            "initialHtmlBytes": null,
+            "jsExecutionTimeMs": null,
+            "domManipulationTimeMs": null,
+            "bundleBytes": null
+          },
+          "tool": {
+            "name": "lighthouse",
+            "version": "10.4.0",
+            "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/138.0.0.0 Safari/537.36"
+          }
+        },
+        {
+          "run": 2,
+          "timestamp": "2025-08-08T11:50:07.498Z",
+          "scores": {
+            "performance": 77,
+            "accessibility": 97,
+            "bestPractices": 100,
+            "seo": 82
+          },
+          "metrics": {
+            "firstContentfulPaint": 1280.632,
+            "largestContentfulPaint": 2456.6765000000005,
+            "firstInputDelay": 19.5,
+            "cumulativeLayoutShift": 0.13564003954703324,
+            "speedIndex": 1466.958788917909,
+            "totalBlockingTime": 0,
+            "timeToFirstByte": 2.712,
+            "firstMeaningfulPaint": 1303.1715000000002,
+            "interactive": 1303.1715000000002,
+            "maxPotentialFID": 19.5,
+            "domContentLoaded": null,
+            "loadEvent": null,
+            "firstPaint": null,
+            "domInteractive": null,
+            "domComplete": null
+          },
+          "interactivity": {
+            "clickResponseMs": null,
+            "scrollMs": null,
+            "inputResponseMs": null,
+            "animationFps": null
+          },
+          "responsiveness": null,
+          "ssr": {
+            "serverResponseTimeMs": 2.712,
+            "timeToFirstByteMs": 2.712,
+            "renderBlockingResources": 0,
+            "initialHtmlBytes": null,
+            "jsExecutionTimeMs": null,
+            "domManipulationTimeMs": null,
+            "bundleBytes": null
+          },
+          "tool": {
+            "name": "lighthouse",
+            "version": "10.4.0",
+            "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/138.0.0.0 Safari/537.36"
+          }
+        },
+        {
+          "run": 3,
+          "timestamp": "2025-08-08T11:50:20.837Z",
+          "scores": {
+            "performance": 78,
+            "accessibility": 97,
+            "bestPractices": 100,
+            "seo": 82
+          },
+          "metrics": {
+            "firstContentfulPaint": 1269.232,
+            "largestContentfulPaint": 2444.094,
+            "firstInputDelay": 19.5,
+            "cumulativeLayoutShift": 0.13564003954703324,
+            "speedIndex": 1452.6245496666047,
+            "totalBlockingTime": 0,
+            "timeToFirstByte": 2.661,
+            "firstMeaningfulPaint": 1291.059,
+            "interactive": 1291.059,
+            "maxPotentialFID": 19.5,
+            "domContentLoaded": null,
+            "loadEvent": null,
+            "firstPaint": null,
+            "domInteractive": null,
+            "domComplete": null
+          },
+          "interactivity": {
+            "clickResponseMs": null,
+            "scrollMs": null,
+            "inputResponseMs": null,
+            "animationFps": null
+          },
+          "responsiveness": null,
+          "ssr": {
+            "serverResponseTimeMs": 2.661,
+            "timeToFirstByteMs": 2.661,
+            "renderBlockingResources": 0,
+            "initialHtmlBytes": null,
+            "jsExecutionTimeMs": null,
+            "domManipulationTimeMs": null,
+            "bundleBytes": null
+          },
+          "tool": {
+            "name": "lighthouse",
+            "version": "10.4.0",
+            "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/138.0.0.0 Safari/537.36"
+          }
+        }
+      ]
+    },
+    "Contact": {
+      "name": "Contact",
+      "path": "/contact",
+      "url": "http://localhost:5173/contact",
+      "runs": [
+        {
+          "run": 1,
+          "timestamp": "2025-08-08T11:50:31.201Z",
+          "scores": {
+            "performance": 85,
+            "accessibility": 82,
+            "bestPractices": 100,
+            "seo": 80
+          },
+          "metrics": {
+            "firstContentfulPaint": 1276.2368,
+            "largestContentfulPaint": 2132.796,
+            "firstInputDelay": 18.5,
+            "cumulativeLayoutShift": 0.057702685440562715,
+            "speedIndex": 1330.4133454169223,
+            "totalBlockingTime": 0,
+            "timeToFirstByte": 3.9750000000000005,
+            "firstMeaningfulPaint": 1298.5015999999998,
+            "interactive": 1298.5015999999998,
+            "maxPotentialFID": 18.5,
+            "domContentLoaded": null,
+            "loadEvent": null,
+            "firstPaint": null,
+            "domInteractive": null,
+            "domComplete": null
+          },
+          "interactivity": {
+            "clickResponseMs": null,
+            "scrollMs": null,
+            "inputResponseMs": null,
+            "animationFps": null
+          },
+          "responsiveness": null,
+          "ssr": {
+            "serverResponseTimeMs": 3.9750000000000005,
+            "timeToFirstByteMs": 3.9750000000000005,
+            "renderBlockingResources": 0,
+            "initialHtmlBytes": null,
+            "jsExecutionTimeMs": null,
+            "domManipulationTimeMs": null,
+            "bundleBytes": null
+          },
+          "tool": {
+            "name": "lighthouse",
+            "version": "10.4.0",
+            "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/138.0.0.0 Safari/537.36"
+          }
+        },
+        {
+          "run": 2,
+          "timestamp": "2025-08-08T11:50:43.445Z",
+          "scores": {
+            "performance": 85,
+            "accessibility": 82,
+            "bestPractices": 100,
+            "seo": 80
+          },
+          "metrics": {
+            "firstContentfulPaint": 1277.8264000000001,
+            "largestContentfulPaint": 2115.2830000000004,
+            "firstInputDelay": 18.5,
+            "cumulativeLayoutShift": 0.057702685440562715,
+            "speedIndex": 1333.4165074148714,
+            "totalBlockingTime": 0,
+            "timeToFirstByte": 3.641,
+            "firstMeaningfulPaint": 1300.1905500000003,
+            "interactive": 1300.1905500000003,
+            "maxPotentialFID": 18.5,
+            "domContentLoaded": null,
+            "loadEvent": null,
+            "firstPaint": null,
+            "domInteractive": null,
+            "domComplete": null
+          },
+          "interactivity": {
+            "clickResponseMs": null,
+            "scrollMs": null,
+            "inputResponseMs": null,
+            "animationFps": null
+          },
+          "responsiveness": null,
+          "ssr": {
+            "serverResponseTimeMs": 3.641,
+            "timeToFirstByteMs": 3.641,
+            "renderBlockingResources": 0,
+            "initialHtmlBytes": null,
+            "jsExecutionTimeMs": null,
+            "domManipulationTimeMs": null,
+            "bundleBytes": null
+          },
+          "tool": {
+            "name": "lighthouse",
+            "version": "10.4.0",
+            "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/138.0.0.0 Safari/537.36"
+          }
+        },
+        {
+          "run": 3,
+          "timestamp": "2025-08-08T11:50:55.735Z",
+          "scores": {
+            "performance": 84,
+            "accessibility": 82,
+            "bestPractices": 100,
+            "seo": 80
+          },
+          "metrics": {
+            "firstContentfulPaint": 1297.0592,
+            "largestContentfulPaint": 2159.324,
+            "firstInputDelay": 18.5,
+            "cumulativeLayoutShift": 0.057702685440562715,
+            "speedIndex": 1356.0378796664268,
+            "totalBlockingTime": 0,
+            "timeToFirstByte": 3.263,
+            "firstMeaningfulPaint": 1320.6254,
+            "interactive": 1320.6254,
+            "maxPotentialFID": 18.5,
+            "domContentLoaded": null,
+            "loadEvent": null,
+            "firstPaint": null,
+            "domInteractive": null,
+            "domComplete": null
+          },
+          "interactivity": {
+            "clickResponseMs": null,
+            "scrollMs": null,
+            "inputResponseMs": null,
+            "animationFps": null
+          },
+          "responsiveness": null,
+          "ssr": {
+            "serverResponseTimeMs": 3.263,
+            "timeToFirstByteMs": 3.263,
+            "renderBlockingResources": 0,
+            "initialHtmlBytes": null,
+            "jsExecutionTimeMs": null,
+            "domManipulationTimeMs": null,
+            "bundleBytes": null
+          },
+          "tool": {
+            "name": "lighthouse",
+            "version": "10.4.0",
+            "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/138.0.0.0 Safari/537.36"
+          }
+        }
+      ]
+    },
+    "About": {
+      "name": "About",
+      "path": "/about",
+      "url": "http://localhost:5173/about",
+      "runs": [
+        {
+          "run": 1,
+          "timestamp": "2025-08-08T11:51:05.920Z",
+          "scores": {
+            "performance": 85,
+            "accessibility": 100,
+            "bestPractices": 100,
+            "seo": 80
+          },
+          "metrics": {
+            "firstContentfulPaint": 1278.1267999999998,
+            "largestContentfulPaint": 2135.6584999999995,
+            "firstInputDelay": 18.5,
+            "cumulativeLayoutShift": 0.0020692611198669117,
+            "speedIndex": 1327.3168549176821,
+            "totalBlockingTime": 0,
+            "timeToFirstByte": 3.598,
+            "firstMeaningfulPaint": 1300.5097249999997,
+            "interactive": 1300.5097249999997,
+            "maxPotentialFID": 18.5,
+            "domContentLoaded": null,
+            "loadEvent": null,
+            "firstPaint": null,
+            "domInteractive": null,
+            "domComplete": null
+          },
+          "interactivity": {
+            "clickResponseMs": null,
+            "scrollMs": null,
+            "inputResponseMs": null,
+            "animationFps": null
+          },
+          "responsiveness": null,
+          "ssr": {
+            "serverResponseTimeMs": 3.598,
+            "timeToFirstByteMs": 3.598,
+            "renderBlockingResources": 0,
+            "initialHtmlBytes": null,
+            "jsExecutionTimeMs": null,
+            "domManipulationTimeMs": null,
+            "bundleBytes": null
+          },
+          "tool": {
+            "name": "lighthouse",
+            "version": "10.4.0",
+            "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/138.0.0.0 Safari/537.36"
+          }
+        },
+        {
+          "run": 2,
+          "timestamp": "2025-08-08T11:51:18.102Z",
+          "scores": {
+            "performance": 85,
+            "accessibility": 100,
+            "bestPractices": 100,
+            "seo": 80
+          },
+          "metrics": {
+            "firstContentfulPaint": 1279.5895999999998,
+            "largestContentfulPaint": 2137.987,
+            "firstInputDelay": 18.5,
+            "cumulativeLayoutShift": 0.0020692611198669117,
+            "speedIndex": 1332.56084916759,
+            "totalBlockingTime": 0,
+            "timeToFirstByte": 3.3440000000000003,
+            "firstMeaningfulPaint": 1302.0639499999997,
+            "interactive": 1302.0639499999997,
+            "maxPotentialFID": 18.5,
+            "domContentLoaded": null,
+            "loadEvent": null,
+            "firstPaint": null,
+            "domInteractive": null,
+            "domComplete": null
+          },
+          "interactivity": {
+            "clickResponseMs": null,
+            "scrollMs": null,
+            "inputResponseMs": null,
+            "animationFps": null
+          },
+          "responsiveness": null,
+          "ssr": {
+            "serverResponseTimeMs": 3.3440000000000003,
+            "timeToFirstByteMs": 3.3440000000000003,
+            "renderBlockingResources": 0,
+            "initialHtmlBytes": null,
+            "jsExecutionTimeMs": null,
+            "domManipulationTimeMs": null,
+            "bundleBytes": null
+          },
+          "tool": {
+            "name": "lighthouse",
+            "version": "10.4.0",
+            "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/138.0.0.0 Safari/537.36"
+          }
+        },
+        {
+          "run": 3,
+          "timestamp": "2025-08-08T11:51:30.286Z",
+          "scores": {
+            "performance": 86,
+            "accessibility": 100,
+            "bestPractices": 100,
+            "seo": 80
+          },
+          "metrics": {
+            "firstContentfulPaint": 1277.8695999999998,
+            "largestContentfulPaint": 2115.3369999999995,
+            "firstInputDelay": 18.5,
+            "cumulativeLayoutShift": 0.0020692611198669117,
+            "speedIndex": 1328.7439266661265,
+            "totalBlockingTime": 0,
+            "timeToFirstByte": 3.627,
+            "firstMeaningfulPaint": 1300.2364499999996,
+            "interactive": 1300.2364499999996,
+            "maxPotentialFID": 18.5,
+            "domContentLoaded": null,
+            "loadEvent": null,
+            "firstPaint": null,
+            "domInteractive": null,
+            "domComplete": null
+          },
+          "interactivity": {
+            "clickResponseMs": null,
+            "scrollMs": null,
+            "inputResponseMs": null,
+            "animationFps": null
+          },
+          "responsiveness": null,
+          "ssr": {
+            "serverResponseTimeMs": 3.627,
+            "timeToFirstByteMs": 3.627,
+            "renderBlockingResources": 0,
+            "initialHtmlBytes": null,
+            "jsExecutionTimeMs": null,
+            "domManipulationTimeMs": null,
+            "bundleBytes": null
+          },
+          "tool": {
+            "name": "lighthouse",
+            "version": "10.4.0",
+            "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/138.0.0.0 Safari/537.36"
+          }
+        }
+      ]
+    }
+  },
+  "summary": {
+    "averagePerformance": 76,
+    "averageAccessibility": 92,
+    "averageBestPractices": 100,
+    "averageSEO": 81,
+    "averageInteractivity": null,
+    "averageResponsiveness": null,
+    "averageSSRScore": null,
+    "averageCSRScore": null,
+    "totalPages": 30
+  }
+}

@@ -1,0 +1,78 @@
+PERFORMANCE TEST SUMMARY REPORT
+==================================================
+
+Generated: 2025-08-07 11:11:25
+
+OVERALL STATISTICS:
+--------------------
+Total tests executed: 180
+Successful tests: 180
+Failed tests: 0
+Overall success rate: 100.0%
+
+APPLICATION PERFORMANCE SUMMARY:
+-----------------------------------
+
+Angular CSR:
+  Average execution time: 2.758s
+  Standard deviation: 0.644s
+  Min execution time: 1.533s
+  Max execution time: 4.060s
+  Tests executed: 45
+  Successful tests: 45
+  Success rate: 100.0%
+
+Angular SSR:
+  Average execution time: 2.759s
+  Standard deviation: 0.639s
+  Min execution time: 1.537s
+  Max execution time: 4.057s
+  Tests executed: 45
+  Successful tests: 45
+  Success rate: 100.0%
+
+Next.js SSR:
+  Average execution time: 2.749s
+  Standard deviation: 0.610s
+  Min execution time: 1.553s
+  Max execution time: 3.636s
+  Tests executed: 45
+  Successful tests: 45
+  Success rate: 100.0%
+
+React CSR:
+  Average execution time: 2.769s
+  Standard deviation: 0.603s
+  Min execution time: 1.557s
+  Max execution time: 3.641s
+  Tests executed: 45
+  Successful tests: 45
+  Success rate: 100.0%
+
+
+TOP PERFORMING TESTS (by average execution time):
+-------------------------------------------------------
+Remove Deep Nested Elements (Angular CSR): 1.533s
+Remove Dynamic Styled Elements (Angular CSR): 1.536s
+Remove Simple Elements (Angular SSR): 1.537s
+Remove Complex Elements (Angular SSR): 1.537s
+Remove Dynamic Styled Elements (Angular SSR): 1.545s
+Remove Simple Elements (Angular CSR): 1.548s
+Remove Simple Elements (Next.js SSR): 1.553s
+Remove Complex Elements (Angular CSR): 1.553s
+Remove Deep Nested Elements (Next.js SSR): 1.554s
+Remove Simple Elements (React CSR): 1.557s
+
+
+SLOWEST TESTS (by average execution time):
+--------------------------------------------------
+Recursion Test (Angular CSR): 4.060s
+Recursion Test (Angular SSR): 4.057s
+List Rendering (Angular CSR): 3.727s
+Data Processing (Angular CSR): 3.706s
+List Rendering (Angular SSR): 3.696s
+Data Processing (Angular SSR): 3.694s
+Mathematical Calculations (React CSR): 3.641s
+List Rendering (Next.js SSR): 3.636s
+List Rendering (React CSR): 3.602s
+API Calls (Angular CSR): 3.594s

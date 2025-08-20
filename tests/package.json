@@ -1,0 +1,53 @@
+{
+  "name": "lighthouse-tests",
+  "version": "1.0.0",
+  "description": "Performance testing for CSR vs SSR applications",
+  "main": "index.js",
+  "scripts": {
+    "test": "node index.js",
+    "test:nextjs": "node test-nextjs.js",
+    "test:angular": "node test-angular.js",
+    "test:angular-ssr": "node test-angular-ssr.js",
+    "test:react": "node test-react.js",
+    "test:all": "npm run test:nextjs && npm run test:angular && npm run test:angular-ssr && npm run test:react",
+    "test:playwright": "node test-playwright.js",
+    "test:lighthouse": "npm run test:all",
+    "test:complete": "npm run test:lighthouse && npm run test:playwright",
+    "generate-report": "node generate-report.js",
+    "generate-charts": "python generate_charts.py",
+    "start-apps": "node start-applications.js",
+    "run-complete-test": "node run-all-tests.js",
+    "check-prerequisites": "node check-prerequisites.js",
+    "analyze-bundle-size": "node calculate-bundle-size.js",
+    "artillery:angular": "artillery run artillery/angular.yml -o reports/artillery-angular.json",
+    "artillery:angular-ssr": "artillery run artillery/angular-ssr.yml -o reports/artillery-angular-ssr.json",
+    "artillery:nextjs": "artillery run artillery/nextjs.yml -o reports/artillery-nextjs.json",
+    "artillery:react": "artillery run artillery/react.yml -o reports/artillery-react.json",
+    "artillery:api": "artillery run artillery/api.yml -o reports/artillery-api.json",
+    "artillery:all": "npm run artillery:api && npm run artillery:angular && npm run artillery:angular-ssr && npm run artillery:nextjs && npm run artillery:react",
+    "artillery:reports": "artillery report reports/artillery-api.json -o reports/artillery-api.html && artillery report reports/artillery-angular.json -o reports/artillery-angular.html && artillery report reports/artillery-angular-ssr.json -o reports/artillery-angular-ssr.html && artillery report reports/artillery-nextjs.json -o reports/artillery-nextjs.html && artillery report reports/artillery-react.json -o reports/artillery-react.html && node generate-artillery-report.js",
+    "k6:angular": "k6 run k6/angular.test.js",
+    "k6:angular-ssr": "k6 run k6/angular-ssr.test.js",
+    "k6:nextjs": "k6 run k6/nextjs.test.js",
+    "k6:react": "k6 run k6/react.test.js",
+    "k6:api": "k6 run k6/api.test.js",
+    "k6:all": "npm run k6:api && npm run k6:angular && npm run k6:angular-ssr && npm run k6:nextjs && npm run k6:react",
+    "load-testing": "npm run artillery:all && npm run k6:all",
+    "run:essential-workflow": "npm run test:complete && npm run load-testing && npm run analyze-bundle-size && npm run generate-report && npm run generate-charts"
+  },
+  "dependencies": {
+    "lighthouse": "^10.4.0",
+    "chrome-launcher": "^1.1.0",
+    "fs-extra": "^11.2.0",
+    "path": "^0.12.7",
+    "moment": "^2.29.4",
+    "axios": "^1.6.0",
+    "playwright": "^1.40.0",
+    "puppeteer": "^21.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "artillery": "^2.0.0",
+    "pidusage": "^3.0.2"
+  }
+} 

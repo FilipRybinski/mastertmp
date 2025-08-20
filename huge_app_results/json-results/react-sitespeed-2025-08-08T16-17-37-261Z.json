@@ -1,0 +1,1714 @@
+{
+  "tool": "sitespeed",
+  "application": "React CSR",
+  "description": "React Client-Side Rendering",
+  "timestamp": "2025-08-08T16:27:52.667Z",
+  "baseUrl": "http://localhost:5173",
+  "pages": {
+    "Home": {
+      "name": "Home",
+      "path": "/",
+      "url": "http://localhost:5173/",
+      "runs": [
+        {
+          "run": 1,
+          "timestamp": "2025-08-08T16:27:56.768Z",
+          "scores": {
+            "performance": 100,
+            "accessibility": null,
+            "bestPractices": null,
+            "seo": null
+          },
+          "metrics": {
+            "firstContentfulPaint": 172,
+            "largestContentfulPaint": null,
+            "firstInputDelay": null,
+            "cumulativeLayoutShift": null,
+            "speedIndex": null,
+            "totalBlockingTime": null,
+            "timeToFirstByte": null,
+            "firstMeaningfulPaint": null,
+            "interactive": null,
+            "maxPotentialFID": null,
+            "domContentLoaded": 117.89999999850988,
+            "loadEvent": 121.59999999403954,
+            "firstPaint": 124,
+            "domInteractive": null,
+            "domComplete": null
+          },
+          "interactivity": {
+            "clickResponseMs": null,
+            "scrollMs": null,
+            "inputResponseMs": null,
+            "animationFps": null
+          },
+          "responsiveness": null,
+          "ssr": {
+            "serverResponseTimeMs": null,
+            "timeToFirstByteMs": 117.89999999850988,
+            "renderBlockingResources": null,
+            "initialHtmlBytes": null,
+            "jsExecutionTimeMs": 121.59999999403954,
+            "domManipulationTimeMs": null,
+            "bundleBytes": null
+          },
+          "tool": {
+            "name": "sitespeed",
+            "version": null,
+            "userAgent": null
+          },
+          "recommendations": {}
+        },
+        {
+          "run": 2,
+          "timestamp": "2025-08-08T16:28:02.683Z",
+          "scores": {
+            "performance": 100,
+            "accessibility": null,
+            "bestPractices": null,
+            "seo": null
+          },
+          "metrics": {
+            "firstContentfulPaint": 152,
+            "largestContentfulPaint": null,
+            "firstInputDelay": null,
+            "cumulativeLayoutShift": null,
+            "speedIndex": null,
+            "totalBlockingTime": null,
+            "timeToFirstByte": null,
+            "firstMeaningfulPaint": null,
+            "interactive": null,
+            "maxPotentialFID": null,
+            "domContentLoaded": 116.89999999850988,
+            "loadEvent": 119.60000000149012,
+            "firstPaint": 124,
+            "domInteractive": null,
+            "domComplete": null
+          },
+          "interactivity": {
+            "clickResponseMs": null,
+            "scrollMs": null,
+            "inputResponseMs": null,
+            "animationFps": null
+          },
+          "responsiveness": null,
+          "ssr": {
+            "serverResponseTimeMs": null,
+            "timeToFirstByteMs": 116.89999999850988,
+            "renderBlockingResources": null,
+            "initialHtmlBytes": null,
+            "jsExecutionTimeMs": 119.60000000149012,
+            "domManipulationTimeMs": null,
+            "bundleBytes": null
+          },
+          "tool": {
+            "name": "sitespeed",
+            "version": null,
+            "userAgent": null
+          },
+          "recommendations": {}
+        },
+        {
+          "run": 3,
+          "timestamp": "2025-08-08T16:28:08.602Z",
+          "scores": {
+            "performance": 100,
+            "accessibility": null,
+            "bestPractices": null,
+            "seo": null
+          },
+          "metrics": {
+            "firstContentfulPaint": 152,
+            "largestContentfulPaint": null,
+            "firstInputDelay": null,
+            "cumulativeLayoutShift": null,
+            "speedIndex": null,
+            "totalBlockingTime": null,
+            "timeToFirstByte": null,
+            "firstMeaningfulPaint": null,
+            "interactive": null,
+            "maxPotentialFID": null,
+            "domContentLoaded": 116.30000000447035,
+            "loadEvent": 118.5,
+            "firstPaint": 120,
+            "domInteractive": null,
+            "domComplete": null
+          },
+          "interactivity": {
+            "clickResponseMs": null,
+            "scrollMs": null,
+            "inputResponseMs": null,
+            "animationFps": null
+          },
+          "responsiveness": null,
+          "ssr": {
+            "serverResponseTimeMs": null,
+            "timeToFirstByteMs": 116.30000000447035,
+            "renderBlockingResources": null,
+            "initialHtmlBytes": null,
+            "jsExecutionTimeMs": 118.5,
+            "domManipulationTimeMs": null,
+            "bundleBytes": null
+          },
+          "tool": {
+            "name": "sitespeed",
+            "version": null,
+            "userAgent": null
+          },
+          "recommendations": {}
+        }
+      ]
+    },
+    "Products": {
+      "name": "Products",
+      "path": "/products",
+      "url": "http://localhost:5173/products",
+      "runs": [
+        {
+          "run": 1,
+          "timestamp": "2025-08-08T16:28:12.529Z",
+          "scores": {
+            "performance": 100,
+            "accessibility": null,
+            "bestPractices": null,
+            "seo": null
+          },
+          "metrics": {
+            "firstContentfulPaint": 152,
+            "largestContentfulPaint": null,
+            "firstInputDelay": null,
+            "cumulativeLayoutShift": null,
+            "speedIndex": null,
+            "totalBlockingTime": null,
+            "timeToFirstByte": null,
+            "firstMeaningfulPaint": null,
+            "interactive": null,
+            "maxPotentialFID": null,
+            "domContentLoaded": 117.20000000298023,
+            "loadEvent": 119.70000000298023,
+            "firstPaint": 124,
+            "domInteractive": null,
+            "domComplete": null
+          },
+          "interactivity": {
+            "clickResponseMs": null,
+            "scrollMs": null,
+            "inputResponseMs": null,
+            "animationFps": null
+          },
+          "responsiveness": null,
+          "ssr": {
+            "serverResponseTimeMs": null,
+            "timeToFirstByteMs": 117.20000000298023,
+            "renderBlockingResources": null,
+            "initialHtmlBytes": null,
+            "jsExecutionTimeMs": 119.70000000298023,
+            "domManipulationTimeMs": null,
+            "bundleBytes": null
+          },
+          "tool": {
+            "name": "sitespeed",
+            "version": null,
+            "userAgent": null
+          },
+          "recommendations": {}
+        },
+        {
+          "run": 2,
+          "timestamp": "2025-08-08T16:28:18.846Z",
+          "scores": {
+            "performance": 100,
+            "accessibility": null,
+            "bestPractices": null,
+            "seo": null
+          },
+          "metrics": {
+            "firstContentfulPaint": 148,
+            "largestContentfulPaint": null,
+            "firstInputDelay": null,
+            "cumulativeLayoutShift": null,
+            "speedIndex": null,
+            "totalBlockingTime": null,
+            "timeToFirstByte": null,
+            "firstMeaningfulPaint": null,
+            "interactive": null,
+            "maxPotentialFID": null,
+            "domContentLoaded": 113,
+            "loadEvent": 115.30000000447035,
+            "firstPaint": 116,
+            "domInteractive": null,
+            "domComplete": null
+          },
+          "interactivity": {
+            "clickResponseMs": null,
+            "scrollMs": null,
+            "inputResponseMs": null,
+            "animationFps": null
+          },
+          "responsiveness": null,
+          "ssr": {
+            "serverResponseTimeMs": null,
+            "timeToFirstByteMs": 113,
+            "renderBlockingResources": null,
+            "initialHtmlBytes": null,
+            "jsExecutionTimeMs": 115.30000000447035,
+            "domManipulationTimeMs": null,
+            "bundleBytes": null
+          },
+          "tool": {
+            "name": "sitespeed",
+            "version": null,
+            "userAgent": null
+          },
+          "recommendations": {}
+        },
+        {
+          "run": 3,
+          "timestamp": "2025-08-08T16:28:24.728Z",
+          "scores": {
+            "performance": 100,
+            "accessibility": null,
+            "bestPractices": null,
+            "seo": null
+          },
+          "metrics": {
+            "firstContentfulPaint": 156,
+            "largestContentfulPaint": null,
+            "firstInputDelay": null,
+            "cumulativeLayoutShift": null,
+            "speedIndex": null,
+            "totalBlockingTime": null,
+            "timeToFirstByte": null,
+            "firstMeaningfulPaint": null,
+            "interactive": null,
+            "maxPotentialFID": null,
+            "domContentLoaded": 120.20000000298023,
+            "loadEvent": 122.60000000149012,
+            "firstPaint": 124,
+            "domInteractive": null,
+            "domComplete": null
+          },
+          "interactivity": {
+            "clickResponseMs": null,
+            "scrollMs": null,
+            "inputResponseMs": null,
+            "animationFps": null
+          },
+          "responsiveness": null,
+          "ssr": {
+            "serverResponseTimeMs": null,
+            "timeToFirstByteMs": 120.20000000298023,
+            "renderBlockingResources": null,
+            "initialHtmlBytes": null,
+            "jsExecutionTimeMs": 122.60000000149012,
+            "domManipulationTimeMs": null,
+            "bundleBytes": null
+          },
+          "tool": {
+            "name": "sitespeed",
+            "version": null,
+            "userAgent": null
+          },
+          "recommendations": {}
+        }
+      ]
+    },
+    "Products Virtualized": {
+      "name": "Products Virtualized",
+      "path": "/products-virtualized",
+      "url": "http://localhost:5173/products-virtualized",
+      "runs": [
+        {
+          "run": 1,
+          "timestamp": "2025-08-08T16:28:26.206Z",
+          "scores": {
+            "performance": 100,
+            "accessibility": null,
+            "bestPractices": null,
+            "seo": null
+          },
+          "metrics": {
+            "firstContentfulPaint": 156,
+            "largestContentfulPaint": null,
+            "firstInputDelay": null,
+            "cumulativeLayoutShift": null,
+            "speedIndex": null,
+            "totalBlockingTime": null,
+            "timeToFirstByte": null,
+            "firstMeaningfulPaint": null,
+            "interactive": null,
+            "maxPotentialFID": null,
+            "domContentLoaded": 118.60000000149012,
+            "loadEvent": 120.90000000596046,
+            "firstPaint": 124,
+            "domInteractive": null,
+            "domComplete": null
+          },
+          "interactivity": {
+            "clickResponseMs": null,
+            "scrollMs": null,
+            "inputResponseMs": null,
+            "animationFps": null
+          },
+          "responsiveness": null,
+          "ssr": {
+            "serverResponseTimeMs": null,
+            "timeToFirstByteMs": 118.60000000149012,
+            "renderBlockingResources": null,
+            "initialHtmlBytes": null,
+            "jsExecutionTimeMs": 120.90000000596046,
+            "domManipulationTimeMs": null,
+            "bundleBytes": null
+          },
+          "tool": {
+            "name": "sitespeed",
+            "version": null,
+            "userAgent": null
+          },
+          "recommendations": {}
+        },
+        {
+          "run": 2,
+          "timestamp": "2025-08-08T16:28:29.662Z",
+          "scores": {
+            "performance": 100,
+            "accessibility": null,
+            "bestPractices": null,
+            "seo": null
+          },
+          "metrics": {
+            "firstContentfulPaint": 144,
+            "largestContentfulPaint": null,
+            "firstInputDelay": null,
+            "cumulativeLayoutShift": null,
+            "speedIndex": null,
+            "totalBlockingTime": null,
+            "timeToFirstByte": null,
+            "firstMeaningfulPaint": null,
+            "interactive": null,
+            "maxPotentialFID": null,
+            "domContentLoaded": 111.89999999850988,
+            "loadEvent": 114.20000000298023,
+            "firstPaint": 116,
+            "domInteractive": null,
+            "domComplete": null
+          },
+          "interactivity": {
+            "clickResponseMs": null,
+            "scrollMs": null,
+            "inputResponseMs": null,
+            "animationFps": null
+          },
+          "responsiveness": null,
+          "ssr": {
+            "serverResponseTimeMs": null,
+            "timeToFirstByteMs": 111.89999999850988,
+            "renderBlockingResources": null,
+            "initialHtmlBytes": null,
+            "jsExecutionTimeMs": 114.20000000298023,
+            "domManipulationTimeMs": null,
+            "bundleBytes": null
+          },
+          "tool": {
+            "name": "sitespeed",
+            "version": null,
+            "userAgent": null
+          },
+          "recommendations": {}
+        },
+        {
+          "run": 3,
+          "timestamp": "2025-08-08T16:28:33.130Z",
+          "scores": {
+            "performance": 100,
+            "accessibility": null,
+            "bestPractices": null,
+            "seo": null
+          },
+          "metrics": {
+            "firstContentfulPaint": 156,
+            "largestContentfulPaint": null,
+            "firstInputDelay": null,
+            "cumulativeLayoutShift": null,
+            "speedIndex": null,
+            "totalBlockingTime": null,
+            "timeToFirstByte": null,
+            "firstMeaningfulPaint": null,
+            "interactive": null,
+            "maxPotentialFID": null,
+            "domContentLoaded": 120.60000000149012,
+            "loadEvent": 122.89999999850988,
+            "firstPaint": 124,
+            "domInteractive": null,
+            "domComplete": null
+          },
+          "interactivity": {
+            "clickResponseMs": null,
+            "scrollMs": null,
+            "inputResponseMs": null,
+            "animationFps": null
+          },
+          "responsiveness": null,
+          "ssr": {
+            "serverResponseTimeMs": null,
+            "timeToFirstByteMs": 120.60000000149012,
+            "renderBlockingResources": null,
+            "initialHtmlBytes": null,
+            "jsExecutionTimeMs": 122.89999999850988,
+            "domManipulationTimeMs": null,
+            "bundleBytes": null
+          },
+          "tool": {
+            "name": "sitespeed",
+            "version": null,
+            "userAgent": null
+          },
+          "recommendations": {}
+        }
+      ]
+    },
+    "Products Table": {
+      "name": "Products Table",
+      "path": "/products/table",
+      "url": "http://localhost:5173/products/table",
+      "runs": [
+        {
+          "run": 1,
+          "timestamp": "2025-08-08T16:28:35.405Z",
+          "scores": {
+            "performance": 100,
+            "accessibility": null,
+            "bestPractices": null,
+            "seo": null
+          },
+          "metrics": {
+            "firstContentfulPaint": 148,
+            "largestContentfulPaint": null,
+            "firstInputDelay": null,
+            "cumulativeLayoutShift": null,
+            "speedIndex": null,
+            "totalBlockingTime": null,
+            "timeToFirstByte": null,
+            "firstMeaningfulPaint": null,
+            "interactive": null,
+            "maxPotentialFID": null,
+            "domContentLoaded": 114,
+            "loadEvent": 116.39999999850988,
+            "firstPaint": 120,
+            "domInteractive": null,
+            "domComplete": null
+          },
+          "interactivity": {
+            "clickResponseMs": null,
+            "scrollMs": null,
+            "inputResponseMs": null,
+            "animationFps": null
+          },
+          "responsiveness": null,
+          "ssr": {
+            "serverResponseTimeMs": null,
+            "timeToFirstByteMs": 114,
+            "renderBlockingResources": null,
+            "initialHtmlBytes": null,
+            "jsExecutionTimeMs": 116.39999999850988,
+            "domManipulationTimeMs": null,
+            "bundleBytes": null
+          },
+          "tool": {
+            "name": "sitespeed",
+            "version": null,
+            "userAgent": null
+          },
+          "recommendations": {}
+        },
+        {
+          "run": 2,
+          "timestamp": "2025-08-08T16:28:39.745Z",
+          "scores": {
+            "performance": 100,
+            "accessibility": null,
+            "bestPractices": null,
+            "seo": null
+          },
+          "metrics": {
+            "firstContentfulPaint": 152,
+            "largestContentfulPaint": null,
+            "firstInputDelay": null,
+            "cumulativeLayoutShift": null,
+            "speedIndex": null,
+            "totalBlockingTime": null,
+            "timeToFirstByte": null,
+            "firstMeaningfulPaint": null,
+            "interactive": null,
+            "maxPotentialFID": null,
+            "domContentLoaded": 116.89999999850988,
+            "loadEvent": 119.20000000298023,
+            "firstPaint": 120,
+            "domInteractive": null,
+            "domComplete": null
+          },
+          "interactivity": {
+            "clickResponseMs": null,
+            "scrollMs": null,
+            "inputResponseMs": null,
+            "animationFps": null
+          },
+          "responsiveness": null,
+          "ssr": {
+            "serverResponseTimeMs": null,
+            "timeToFirstByteMs": 116.89999999850988,
+            "renderBlockingResources": null,
+            "initialHtmlBytes": null,
+            "jsExecutionTimeMs": 119.20000000298023,
+            "domManipulationTimeMs": null,
+            "bundleBytes": null
+          },
+          "tool": {
+            "name": "sitespeed",
+            "version": null,
+            "userAgent": null
+          },
+          "recommendations": {}
+        },
+        {
+          "run": 3,
+          "timestamp": "2025-08-08T16:28:44.041Z",
+          "scores": {
+            "performance": 100,
+            "accessibility": null,
+            "bestPractices": null,
+            "seo": null
+          },
+          "metrics": {
+            "firstContentfulPaint": 160,
+            "largestContentfulPaint": null,
+            "firstInputDelay": null,
+            "cumulativeLayoutShift": null,
+            "speedIndex": null,
+            "totalBlockingTime": null,
+            "timeToFirstByte": null,
+            "firstMeaningfulPaint": null,
+            "interactive": null,
+            "maxPotentialFID": null,
+            "domContentLoaded": 127.5,
+            "loadEvent": 130,
+            "firstPaint": 132,
+            "domInteractive": null,
+            "domComplete": null
+          },
+          "interactivity": {
+            "clickResponseMs": null,
+            "scrollMs": null,
+            "inputResponseMs": null,
+            "animationFps": null
+          },
+          "responsiveness": null,
+          "ssr": {
+            "serverResponseTimeMs": null,
+            "timeToFirstByteMs": 127.5,
+            "renderBlockingResources": null,
+            "initialHtmlBytes": null,
+            "jsExecutionTimeMs": 130,
+            "domManipulationTimeMs": null,
+            "bundleBytes": null
+          },
+          "tool": {
+            "name": "sitespeed",
+            "version": null,
+            "userAgent": null
+          },
+          "recommendations": {}
+        }
+      ]
+    },
+    "Product Detail (id=1)": {
+      "name": "Product Detail (id=1)",
+      "path": "/product/1",
+      "url": "http://localhost:5173/product/1",
+      "runs": [
+        {
+          "run": 1,
+          "timestamp": "2025-08-08T16:28:46.257Z",
+          "scores": {
+            "performance": 100,
+            "accessibility": null,
+            "bestPractices": null,
+            "seo": null
+          },
+          "metrics": {
+            "firstContentfulPaint": 144,
+            "largestContentfulPaint": null,
+            "firstInputDelay": null,
+            "cumulativeLayoutShift": null,
+            "speedIndex": null,
+            "totalBlockingTime": null,
+            "timeToFirstByte": null,
+            "firstMeaningfulPaint": null,
+            "interactive": null,
+            "maxPotentialFID": null,
+            "domContentLoaded": 109.29999999701977,
+            "loadEvent": 111.69999999552965,
+            "firstPaint": 116,
+            "domInteractive": null,
+            "domComplete": null
+          },
+          "interactivity": {
+            "clickResponseMs": null,
+            "scrollMs": null,
+            "inputResponseMs": null,
+            "animationFps": null
+          },
+          "responsiveness": null,
+          "ssr": {
+            "serverResponseTimeMs": null,
+            "timeToFirstByteMs": 109.29999999701977,
+            "renderBlockingResources": null,
+            "initialHtmlBytes": null,
+            "jsExecutionTimeMs": 111.69999999552965,
+            "domManipulationTimeMs": null,
+            "bundleBytes": null
+          },
+          "tool": {
+            "name": "sitespeed",
+            "version": null,
+            "userAgent": null
+          },
+          "recommendations": {}
+        },
+        {
+          "run": 2,
+          "timestamp": "2025-08-08T16:28:50.484Z",
+          "scores": {
+            "performance": 100,
+            "accessibility": null,
+            "bestPractices": null,
+            "seo": null
+          },
+          "metrics": {
+            "firstContentfulPaint": 148,
+            "largestContentfulPaint": null,
+            "firstInputDelay": null,
+            "cumulativeLayoutShift": null,
+            "speedIndex": null,
+            "totalBlockingTime": null,
+            "timeToFirstByte": null,
+            "firstMeaningfulPaint": null,
+            "interactive": null,
+            "maxPotentialFID": null,
+            "domContentLoaded": 113.30000000447035,
+            "loadEvent": 115.80000000447035,
+            "firstPaint": 120,
+            "domInteractive": null,
+            "domComplete": null
+          },
+          "interactivity": {
+            "clickResponseMs": null,
+            "scrollMs": null,
+            "inputResponseMs": null,
+            "animationFps": null
+          },
+          "responsiveness": null,
+          "ssr": {
+            "serverResponseTimeMs": null,
+            "timeToFirstByteMs": 113.30000000447035,
+            "renderBlockingResources": null,
+            "initialHtmlBytes": null,
+            "jsExecutionTimeMs": 115.80000000447035,
+            "domManipulationTimeMs": null,
+            "bundleBytes": null
+          },
+          "tool": {
+            "name": "sitespeed",
+            "version": null,
+            "userAgent": null
+          },
+          "recommendations": {}
+        },
+        {
+          "run": 3,
+          "timestamp": "2025-08-08T16:28:54.722Z",
+          "scores": {
+            "performance": 100,
+            "accessibility": null,
+            "bestPractices": null,
+            "seo": null
+          },
+          "metrics": {
+            "firstContentfulPaint": 148,
+            "largestContentfulPaint": null,
+            "firstInputDelay": null,
+            "cumulativeLayoutShift": null,
+            "speedIndex": null,
+            "totalBlockingTime": null,
+            "timeToFirstByte": null,
+            "firstMeaningfulPaint": null,
+            "interactive": null,
+            "maxPotentialFID": null,
+            "domContentLoaded": 116.19999999552965,
+            "loadEvent": 118.5,
+            "firstPaint": 120,
+            "domInteractive": null,
+            "domComplete": null
+          },
+          "interactivity": {
+            "clickResponseMs": null,
+            "scrollMs": null,
+            "inputResponseMs": null,
+            "animationFps": null
+          },
+          "responsiveness": null,
+          "ssr": {
+            "serverResponseTimeMs": null,
+            "timeToFirstByteMs": 116.19999999552965,
+            "renderBlockingResources": null,
+            "initialHtmlBytes": null,
+            "jsExecutionTimeMs": 118.5,
+            "domManipulationTimeMs": null,
+            "bundleBytes": null
+          },
+          "tool": {
+            "name": "sitespeed",
+            "version": null,
+            "userAgent": null
+          },
+          "recommendations": {}
+        }
+      ]
+    },
+    "Product Detail (id=50)": {
+      "name": "Product Detail (id=50)",
+      "path": "/product/50",
+      "url": "http://localhost:5173/product/50",
+      "runs": [
+        {
+          "run": 1,
+          "timestamp": "2025-08-08T16:28:56.959Z",
+          "scores": {
+            "performance": 100,
+            "accessibility": null,
+            "bestPractices": null,
+            "seo": null
+          },
+          "metrics": {
+            "firstContentfulPaint": 148,
+            "largestContentfulPaint": null,
+            "firstInputDelay": null,
+            "cumulativeLayoutShift": null,
+            "speedIndex": null,
+            "totalBlockingTime": null,
+            "timeToFirstByte": null,
+            "firstMeaningfulPaint": null,
+            "interactive": null,
+            "maxPotentialFID": null,
+            "domContentLoaded": 112.70000000298023,
+            "loadEvent": 115.20000000298023,
+            "firstPaint": 116,
+            "domInteractive": null,
+            "domComplete": null
+          },
+          "interactivity": {
+            "clickResponseMs": null,
+            "scrollMs": null,
+            "inputResponseMs": null,
+            "animationFps": null
+          },
+          "responsiveness": null,
+          "ssr": {
+            "serverResponseTimeMs": null,
+            "timeToFirstByteMs": 112.70000000298023,
+            "renderBlockingResources": null,
+            "initialHtmlBytes": null,
+            "jsExecutionTimeMs": 115.20000000298023,
+            "domManipulationTimeMs": null,
+            "bundleBytes": null
+          },
+          "tool": {
+            "name": "sitespeed",
+            "version": null,
+            "userAgent": null
+          },
+          "recommendations": {}
+        },
+        {
+          "run": 2,
+          "timestamp": "2025-08-08T16:29:01.185Z",
+          "scores": {
+            "performance": 100,
+            "accessibility": null,
+            "bestPractices": null,
+            "seo": null
+          },
+          "metrics": {
+            "firstContentfulPaint": 148,
+            "largestContentfulPaint": null,
+            "firstInputDelay": null,
+            "cumulativeLayoutShift": null,
+            "speedIndex": null,
+            "totalBlockingTime": null,
+            "timeToFirstByte": null,
+            "firstMeaningfulPaint": null,
+            "interactive": null,
+            "maxPotentialFID": null,
+            "domContentLoaded": 112.69999999552965,
+            "loadEvent": 115.09999999403954,
+            "firstPaint": 116,
+            "domInteractive": null,
+            "domComplete": null
+          },
+          "interactivity": {
+            "clickResponseMs": null,
+            "scrollMs": null,
+            "inputResponseMs": null,
+            "animationFps": null
+          },
+          "responsiveness": null,
+          "ssr": {
+            "serverResponseTimeMs": null,
+            "timeToFirstByteMs": 112.69999999552965,
+            "renderBlockingResources": null,
+            "initialHtmlBytes": null,
+            "jsExecutionTimeMs": 115.09999999403954,
+            "domManipulationTimeMs": null,
+            "bundleBytes": null
+          },
+          "tool": {
+            "name": "sitespeed",
+            "version": null,
+            "userAgent": null
+          },
+          "recommendations": {}
+        },
+        {
+          "run": 3,
+          "timestamp": "2025-08-08T16:29:05.419Z",
+          "scores": {
+            "performance": 100,
+            "accessibility": null,
+            "bestPractices": null,
+            "seo": null
+          },
+          "metrics": {
+            "firstContentfulPaint": 148,
+            "largestContentfulPaint": null,
+            "firstInputDelay": null,
+            "cumulativeLayoutShift": null,
+            "speedIndex": null,
+            "totalBlockingTime": null,
+            "timeToFirstByte": null,
+            "firstMeaningfulPaint": null,
+            "interactive": null,
+            "maxPotentialFID": null,
+            "domContentLoaded": 113.89999999850988,
+            "loadEvent": 116.89999999850988,
+            "firstPaint": 120,
+            "domInteractive": null,
+            "domComplete": null
+          },
+          "interactivity": {
+            "clickResponseMs": null,
+            "scrollMs": null,
+            "inputResponseMs": null,
+            "animationFps": null
+          },
+          "responsiveness": null,
+          "ssr": {
+            "serverResponseTimeMs": null,
+            "timeToFirstByteMs": 113.89999999850988,
+            "renderBlockingResources": null,
+            "initialHtmlBytes": null,
+            "jsExecutionTimeMs": 116.89999999850988,
+            "domManipulationTimeMs": null,
+            "bundleBytes": null
+          },
+          "tool": {
+            "name": "sitespeed",
+            "version": null,
+            "userAgent": null
+          },
+          "recommendations": {}
+        }
+      ]
+    },
+    "Product Detail (id=100)": {
+      "name": "Product Detail (id=100)",
+      "path": "/product/100",
+      "url": "http://localhost:5173/product/100",
+      "runs": [
+        {
+          "run": 1,
+          "timestamp": "2025-08-08T16:29:07.646Z",
+          "scores": {
+            "performance": 100,
+            "accessibility": null,
+            "bestPractices": null,
+            "seo": null
+          },
+          "metrics": {
+            "firstContentfulPaint": 148,
+            "largestContentfulPaint": null,
+            "firstInputDelay": null,
+            "cumulativeLayoutShift": null,
+            "speedIndex": null,
+            "totalBlockingTime": null,
+            "timeToFirstByte": null,
+            "firstMeaningfulPaint": null,
+            "interactive": null,
+            "maxPotentialFID": null,
+            "domContentLoaded": 112.10000000149012,
+            "loadEvent": 114.39999999850988,
+            "firstPaint": 116,
+            "domInteractive": null,
+            "domComplete": null
+          },
+          "interactivity": {
+            "clickResponseMs": null,
+            "scrollMs": null,
+            "inputResponseMs": null,
+            "animationFps": null
+          },
+          "responsiveness": null,
+          "ssr": {
+            "serverResponseTimeMs": null,
+            "timeToFirstByteMs": 112.10000000149012,
+            "renderBlockingResources": null,
+            "initialHtmlBytes": null,
+            "jsExecutionTimeMs": 114.39999999850988,
+            "domManipulationTimeMs": null,
+            "bundleBytes": null
+          },
+          "tool": {
+            "name": "sitespeed",
+            "version": null,
+            "userAgent": null
+          },
+          "recommendations": {}
+        },
+        {
+          "run": 2,
+          "timestamp": "2025-08-08T16:29:11.870Z",
+          "scores": {
+            "performance": 100,
+            "accessibility": null,
+            "bestPractices": null,
+            "seo": null
+          },
+          "metrics": {
+            "firstContentfulPaint": 148,
+            "largestContentfulPaint": null,
+            "firstInputDelay": null,
+            "cumulativeLayoutShift": null,
+            "speedIndex": null,
+            "totalBlockingTime": null,
+            "timeToFirstByte": null,
+            "firstMeaningfulPaint": null,
+            "interactive": null,
+            "maxPotentialFID": null,
+            "domContentLoaded": 115.80000000447035,
+            "loadEvent": 118.30000000447035,
+            "firstPaint": 120,
+            "domInteractive": null,
+            "domComplete": null
+          },
+          "interactivity": {
+            "clickResponseMs": null,
+            "scrollMs": null,
+            "inputResponseMs": null,
+            "animationFps": null
+          },
+          "responsiveness": null,
+          "ssr": {
+            "serverResponseTimeMs": null,
+            "timeToFirstByteMs": 115.80000000447035,
+            "renderBlockingResources": null,
+            "initialHtmlBytes": null,
+            "jsExecutionTimeMs": 118.30000000447035,
+            "domManipulationTimeMs": null,
+            "bundleBytes": null
+          },
+          "tool": {
+            "name": "sitespeed",
+            "version": null,
+            "userAgent": null
+          },
+          "recommendations": {}
+        },
+        {
+          "run": 3,
+          "timestamp": "2025-08-08T16:29:16.105Z",
+          "scores": {
+            "performance": 100,
+            "accessibility": null,
+            "bestPractices": null,
+            "seo": null
+          },
+          "metrics": {
+            "firstContentfulPaint": 148,
+            "largestContentfulPaint": null,
+            "firstInputDelay": null,
+            "cumulativeLayoutShift": null,
+            "speedIndex": null,
+            "totalBlockingTime": null,
+            "timeToFirstByte": null,
+            "firstMeaningfulPaint": null,
+            "interactive": null,
+            "maxPotentialFID": null,
+            "domContentLoaded": 117.60000000149012,
+            "loadEvent": 119.89999999850988,
+            "firstPaint": 124,
+            "domInteractive": null,
+            "domComplete": null
+          },
+          "interactivity": {
+            "clickResponseMs": null,
+            "scrollMs": null,
+            "inputResponseMs": null,
+            "animationFps": null
+          },
+          "responsiveness": null,
+          "ssr": {
+            "serverResponseTimeMs": null,
+            "timeToFirstByteMs": 117.60000000149012,
+            "renderBlockingResources": null,
+            "initialHtmlBytes": null,
+            "jsExecutionTimeMs": 119.89999999850988,
+            "domManipulationTimeMs": null,
+            "bundleBytes": null
+          },
+          "tool": {
+            "name": "sitespeed",
+            "version": null,
+            "userAgent": null
+          },
+          "recommendations": {}
+        }
+      ]
+    },
+    "Product Detail (id=150)": {
+      "name": "Product Detail (id=150)",
+      "path": "/product/150",
+      "url": "http://localhost:5173/product/150",
+      "runs": [
+        {
+          "run": 1,
+          "timestamp": "2025-08-08T16:29:18.606Z",
+          "scores": {
+            "performance": 100,
+            "accessibility": null,
+            "bestPractices": null,
+            "seo": null
+          },
+          "metrics": {
+            "firstContentfulPaint": 176,
+            "largestContentfulPaint": null,
+            "firstInputDelay": null,
+            "cumulativeLayoutShift": null,
+            "speedIndex": null,
+            "totalBlockingTime": null,
+            "timeToFirstByte": null,
+            "firstMeaningfulPaint": null,
+            "interactive": null,
+            "maxPotentialFID": null,
+            "domContentLoaded": 136.40000000596046,
+            "loadEvent": 139.60000000149012,
+            "firstPaint": 144,
+            "domInteractive": null,
+            "domComplete": null
+          },
+          "interactivity": {
+            "clickResponseMs": null,
+            "scrollMs": null,
+            "inputResponseMs": null,
+            "animationFps": null
+          },
+          "responsiveness": null,
+          "ssr": {
+            "serverResponseTimeMs": null,
+            "timeToFirstByteMs": 136.40000000596046,
+            "renderBlockingResources": null,
+            "initialHtmlBytes": null,
+            "jsExecutionTimeMs": 139.60000000149012,
+            "domManipulationTimeMs": null,
+            "bundleBytes": null
+          },
+          "tool": {
+            "name": "sitespeed",
+            "version": null,
+            "userAgent": null
+          },
+          "recommendations": {}
+        },
+        {
+          "run": 2,
+          "timestamp": "2025-08-08T16:29:22.837Z",
+          "scores": {
+            "performance": 100,
+            "accessibility": null,
+            "bestPractices": null,
+            "seo": null
+          },
+          "metrics": {
+            "firstContentfulPaint": 152,
+            "largestContentfulPaint": null,
+            "firstInputDelay": null,
+            "cumulativeLayoutShift": null,
+            "speedIndex": null,
+            "totalBlockingTime": null,
+            "timeToFirstByte": null,
+            "firstMeaningfulPaint": null,
+            "interactive": null,
+            "maxPotentialFID": null,
+            "domContentLoaded": 115.39999999850988,
+            "loadEvent": 117.70000000298023,
+            "firstPaint": 120,
+            "domInteractive": null,
+            "domComplete": null
+          },
+          "interactivity": {
+            "clickResponseMs": null,
+            "scrollMs": null,
+            "inputResponseMs": null,
+            "animationFps": null
+          },
+          "responsiveness": null,
+          "ssr": {
+            "serverResponseTimeMs": null,
+            "timeToFirstByteMs": 115.39999999850988,
+            "renderBlockingResources": null,
+            "initialHtmlBytes": null,
+            "jsExecutionTimeMs": 117.70000000298023,
+            "domManipulationTimeMs": null,
+            "bundleBytes": null
+          },
+          "tool": {
+            "name": "sitespeed",
+            "version": null,
+            "userAgent": null
+          },
+          "recommendations": {}
+        },
+        {
+          "run": 3,
+          "timestamp": "2025-08-08T16:29:27.058Z",
+          "scores": {
+            "performance": 100,
+            "accessibility": null,
+            "bestPractices": null,
+            "seo": null
+          },
+          "metrics": {
+            "firstContentfulPaint": 144,
+            "largestContentfulPaint": null,
+            "firstInputDelay": null,
+            "cumulativeLayoutShift": null,
+            "speedIndex": null,
+            "totalBlockingTime": null,
+            "timeToFirstByte": null,
+            "firstMeaningfulPaint": null,
+            "interactive": null,
+            "maxPotentialFID": null,
+            "domContentLoaded": 112.5,
+            "loadEvent": 115.19999999552965,
+            "firstPaint": 116,
+            "domInteractive": null,
+            "domComplete": null
+          },
+          "interactivity": {
+            "clickResponseMs": null,
+            "scrollMs": null,
+            "inputResponseMs": null,
+            "animationFps": null
+          },
+          "responsiveness": null,
+          "ssr": {
+            "serverResponseTimeMs": null,
+            "timeToFirstByteMs": 112.5,
+            "renderBlockingResources": null,
+            "initialHtmlBytes": null,
+            "jsExecutionTimeMs": 115.19999999552965,
+            "domManipulationTimeMs": null,
+            "bundleBytes": null
+          },
+          "tool": {
+            "name": "sitespeed",
+            "version": null,
+            "userAgent": null
+          },
+          "recommendations": {}
+        }
+      ]
+    },
+    "Product Detail (id=200)": {
+      "name": "Product Detail (id=200)",
+      "path": "/product/200",
+      "url": "http://localhost:5173/product/200",
+      "runs": [
+        {
+          "run": 1,
+          "timestamp": "2025-08-08T16:29:29.297Z",
+          "scores": {
+            "performance": 100,
+            "accessibility": null,
+            "bestPractices": null,
+            "seo": null
+          },
+          "metrics": {
+            "firstContentfulPaint": 152,
+            "largestContentfulPaint": null,
+            "firstInputDelay": null,
+            "cumulativeLayoutShift": null,
+            "speedIndex": null,
+            "totalBlockingTime": null,
+            "timeToFirstByte": null,
+            "firstMeaningfulPaint": null,
+            "interactive": null,
+            "maxPotentialFID": null,
+            "domContentLoaded": 117.5,
+            "loadEvent": 119.89999999850988,
+            "firstPaint": 124,
+            "domInteractive": null,
+            "domComplete": null
+          },
+          "interactivity": {
+            "clickResponseMs": null,
+            "scrollMs": null,
+            "inputResponseMs": null,
+            "animationFps": null
+          },
+          "responsiveness": null,
+          "ssr": {
+            "serverResponseTimeMs": null,
+            "timeToFirstByteMs": 117.5,
+            "renderBlockingResources": null,
+            "initialHtmlBytes": null,
+            "jsExecutionTimeMs": 119.89999999850988,
+            "domManipulationTimeMs": null,
+            "bundleBytes": null
+          },
+          "tool": {
+            "name": "sitespeed",
+            "version": null,
+            "userAgent": null
+          },
+          "recommendations": {}
+        },
+        {
+          "run": 2,
+          "timestamp": "2025-08-08T16:29:33.523Z",
+          "scores": {
+            "performance": 100,
+            "accessibility": null,
+            "bestPractices": null,
+            "seo": null
+          },
+          "metrics": {
+            "firstContentfulPaint": 148,
+            "largestContentfulPaint": null,
+            "firstInputDelay": null,
+            "cumulativeLayoutShift": null,
+            "speedIndex": null,
+            "totalBlockingTime": null,
+            "timeToFirstByte": null,
+            "firstMeaningfulPaint": null,
+            "interactive": null,
+            "maxPotentialFID": null,
+            "domContentLoaded": 115,
+            "loadEvent": 117.5,
+            "firstPaint": 120,
+            "domInteractive": null,
+            "domComplete": null
+          },
+          "interactivity": {
+            "clickResponseMs": null,
+            "scrollMs": null,
+            "inputResponseMs": null,
+            "animationFps": null
+          },
+          "responsiveness": null,
+          "ssr": {
+            "serverResponseTimeMs": null,
+            "timeToFirstByteMs": 115,
+            "renderBlockingResources": null,
+            "initialHtmlBytes": null,
+            "jsExecutionTimeMs": 117.5,
+            "domManipulationTimeMs": null,
+            "bundleBytes": null
+          },
+          "tool": {
+            "name": "sitespeed",
+            "version": null,
+            "userAgent": null
+          },
+          "recommendations": {}
+        },
+        {
+          "run": 3,
+          "timestamp": "2025-08-08T16:29:37.735Z",
+          "scores": {
+            "performance": 100,
+            "accessibility": null,
+            "bestPractices": null,
+            "seo": null
+          },
+          "metrics": {
+            "firstContentfulPaint": 144,
+            "largestContentfulPaint": null,
+            "firstInputDelay": null,
+            "cumulativeLayoutShift": null,
+            "speedIndex": null,
+            "totalBlockingTime": null,
+            "timeToFirstByte": null,
+            "firstMeaningfulPaint": null,
+            "interactive": null,
+            "maxPotentialFID": null,
+            "domContentLoaded": 110.89999999850988,
+            "loadEvent": 113.30000000447035,
+            "firstPaint": 116,
+            "domInteractive": null,
+            "domComplete": null
+          },
+          "interactivity": {
+            "clickResponseMs": null,
+            "scrollMs": null,
+            "inputResponseMs": null,
+            "animationFps": null
+          },
+          "responsiveness": null,
+          "ssr": {
+            "serverResponseTimeMs": null,
+            "timeToFirstByteMs": 110.89999999850988,
+            "renderBlockingResources": null,
+            "initialHtmlBytes": null,
+            "jsExecutionTimeMs": 113.30000000447035,
+            "domManipulationTimeMs": null,
+            "bundleBytes": null
+          },
+          "tool": {
+            "name": "sitespeed",
+            "version": null,
+            "userAgent": null
+          },
+          "recommendations": {}
+        }
+      ]
+    },
+    "Contact": {
+      "name": "Contact",
+      "path": "/contact",
+      "url": "http://localhost:5173/contact",
+      "runs": [
+        {
+          "run": 1,
+          "timestamp": "2025-08-08T16:29:39.187Z",
+          "scores": {
+            "performance": 100,
+            "accessibility": null,
+            "bestPractices": null,
+            "seo": null
+          },
+          "metrics": {
+            "firstContentfulPaint": 148,
+            "largestContentfulPaint": null,
+            "firstInputDelay": null,
+            "cumulativeLayoutShift": null,
+            "speedIndex": null,
+            "totalBlockingTime": null,
+            "timeToFirstByte": null,
+            "firstMeaningfulPaint": null,
+            "interactive": null,
+            "maxPotentialFID": null,
+            "domContentLoaded": 114.30000000447035,
+            "loadEvent": 116.60000000149012,
+            "firstPaint": 120,
+            "domInteractive": null,
+            "domComplete": null
+          },
+          "interactivity": {
+            "clickResponseMs": null,
+            "scrollMs": null,
+            "inputResponseMs": null,
+            "animationFps": null
+          },
+          "responsiveness": null,
+          "ssr": {
+            "serverResponseTimeMs": null,
+            "timeToFirstByteMs": 114.30000000447035,
+            "renderBlockingResources": null,
+            "initialHtmlBytes": null,
+            "jsExecutionTimeMs": 116.60000000149012,
+            "domManipulationTimeMs": null,
+            "bundleBytes": null
+          },
+          "tool": {
+            "name": "sitespeed",
+            "version": null,
+            "userAgent": null
+          },
+          "recommendations": {}
+        },
+        {
+          "run": 2,
+          "timestamp": "2025-08-08T16:29:42.649Z",
+          "scores": {
+            "performance": 100,
+            "accessibility": null,
+            "bestPractices": null,
+            "seo": null
+          },
+          "metrics": {
+            "firstContentfulPaint": 148,
+            "largestContentfulPaint": null,
+            "firstInputDelay": null,
+            "cumulativeLayoutShift": null,
+            "speedIndex": null,
+            "totalBlockingTime": null,
+            "timeToFirstByte": null,
+            "firstMeaningfulPaint": null,
+            "interactive": null,
+            "maxPotentialFID": null,
+            "domContentLoaded": 116.39999999850988,
+            "loadEvent": 118.79999999701977,
+            "firstPaint": 120,
+            "domInteractive": null,
+            "domComplete": null
+          },
+          "interactivity": {
+            "clickResponseMs": null,
+            "scrollMs": null,
+            "inputResponseMs": null,
+            "animationFps": null
+          },
+          "responsiveness": null,
+          "ssr": {
+            "serverResponseTimeMs": null,
+            "timeToFirstByteMs": 116.39999999850988,
+            "renderBlockingResources": null,
+            "initialHtmlBytes": null,
+            "jsExecutionTimeMs": 118.79999999701977,
+            "domManipulationTimeMs": null,
+            "bundleBytes": null
+          },
+          "tool": {
+            "name": "sitespeed",
+            "version": null,
+            "userAgent": null
+          },
+          "recommendations": {}
+        },
+        {
+          "run": 3,
+          "timestamp": "2025-08-08T16:29:46.128Z",
+          "scores": {
+            "performance": 100,
+            "accessibility": null,
+            "bestPractices": null,
+            "seo": null
+          },
+          "metrics": {
+            "firstContentfulPaint": 160,
+            "largestContentfulPaint": null,
+            "firstInputDelay": null,
+            "cumulativeLayoutShift": null,
+            "speedIndex": null,
+            "totalBlockingTime": null,
+            "timeToFirstByte": null,
+            "firstMeaningfulPaint": null,
+            "interactive": null,
+            "maxPotentialFID": null,
+            "domContentLoaded": 127,
+            "loadEvent": 129.39999999850988,
+            "firstPaint": 132,
+            "domInteractive": null,
+            "domComplete": null
+          },
+          "interactivity": {
+            "clickResponseMs": null,
+            "scrollMs": null,
+            "inputResponseMs": null,
+            "animationFps": null
+          },
+          "responsiveness": null,
+          "ssr": {
+            "serverResponseTimeMs": null,
+            "timeToFirstByteMs": 127,
+            "renderBlockingResources": null,
+            "initialHtmlBytes": null,
+            "jsExecutionTimeMs": 129.39999999850988,
+            "domManipulationTimeMs": null,
+            "bundleBytes": null
+          },
+          "tool": {
+            "name": "sitespeed",
+            "version": null,
+            "userAgent": null
+          },
+          "recommendations": {}
+        }
+      ]
+    },
+    "About": {
+      "name": "About",
+      "path": "/about",
+      "url": "http://localhost:5173/about",
+      "runs": [
+        {
+          "run": 1,
+          "timestamp": "2025-08-08T16:29:47.613Z",
+          "scores": {
+            "performance": 100,
+            "accessibility": null,
+            "bestPractices": null,
+            "seo": null
+          },
+          "metrics": {
+            "firstContentfulPaint": 168,
+            "largestContentfulPaint": null,
+            "firstInputDelay": null,
+            "cumulativeLayoutShift": null,
+            "speedIndex": null,
+            "totalBlockingTime": null,
+            "timeToFirstByte": null,
+            "firstMeaningfulPaint": null,
+            "interactive": null,
+            "maxPotentialFID": null,
+            "domContentLoaded": 129.39999999850988,
+            "loadEvent": 132.70000000298023,
+            "firstPaint": 136,
+            "domInteractive": null,
+            "domComplete": null
+          },
+          "interactivity": {
+            "clickResponseMs": null,
+            "scrollMs": null,
+            "inputResponseMs": null,
+            "animationFps": null
+          },
+          "responsiveness": null,
+          "ssr": {
+            "serverResponseTimeMs": null,
+            "timeToFirstByteMs": 129.39999999850988,
+            "renderBlockingResources": null,
+            "initialHtmlBytes": null,
+            "jsExecutionTimeMs": 132.70000000298023,
+            "domManipulationTimeMs": null,
+            "bundleBytes": null
+          },
+          "tool": {
+            "name": "sitespeed",
+            "version": null,
+            "userAgent": null
+          },
+          "recommendations": {}
+        },
+        {
+          "run": 2,
+          "timestamp": "2025-08-08T16:29:51.057Z",
+          "scores": {
+            "performance": 100,
+            "accessibility": null,
+            "bestPractices": null,
+            "seo": null
+          },
+          "metrics": {
+            "firstContentfulPaint": 148,
+            "largestContentfulPaint": null,
+            "firstInputDelay": null,
+            "cumulativeLayoutShift": null,
+            "speedIndex": null,
+            "totalBlockingTime": null,
+            "timeToFirstByte": null,
+            "firstMeaningfulPaint": null,
+            "interactive": null,
+            "maxPotentialFID": null,
+            "domContentLoaded": 115.89999999850988,
+            "loadEvent": 118.10000000149012,
+            "firstPaint": 120,
+            "domInteractive": null,
+            "domComplete": null
+          },
+          "interactivity": {
+            "clickResponseMs": null,
+            "scrollMs": null,
+            "inputResponseMs": null,
+            "animationFps": null
+          },
+          "responsiveness": null,
+          "ssr": {
+            "serverResponseTimeMs": null,
+            "timeToFirstByteMs": 115.89999999850988,
+            "renderBlockingResources": null,
+            "initialHtmlBytes": null,
+            "jsExecutionTimeMs": 118.10000000149012,
+            "domManipulationTimeMs": null,
+            "bundleBytes": null
+          },
+          "tool": {
+            "name": "sitespeed",
+            "version": null,
+            "userAgent": null
+          },
+          "recommendations": {}
+        },
+        {
+          "run": 3,
+          "timestamp": "2025-08-08T16:29:54.505Z",
+          "scores": {
+            "performance": 100,
+            "accessibility": null,
+            "bestPractices": null,
+            "seo": null
+          },
+          "metrics": {
+            "firstContentfulPaint": 152,
+            "largestContentfulPaint": null,
+            "firstInputDelay": null,
+            "cumulativeLayoutShift": null,
+            "speedIndex": null,
+            "totalBlockingTime": null,
+            "timeToFirstByte": null,
+            "firstMeaningfulPaint": null,
+            "interactive": null,
+            "maxPotentialFID": null,
+            "domContentLoaded": 116.69999999552965,
+            "loadEvent": 119.09999999403954,
+            "firstPaint": 120,
+            "domInteractive": null,
+            "domComplete": null
+          },
+          "interactivity": {
+            "clickResponseMs": null,
+            "scrollMs": null,
+            "inputResponseMs": null,
+            "animationFps": null
+          },
+          "responsiveness": null,
+          "ssr": {
+            "serverResponseTimeMs": null,
+            "timeToFirstByteMs": 116.69999999552965,
+            "renderBlockingResources": null,
+            "initialHtmlBytes": null,
+            "jsExecutionTimeMs": 119.09999999403954,
+            "domManipulationTimeMs": null,
+            "bundleBytes": null
+          },
+          "tool": {
+            "name": "sitespeed",
+            "version": null,
+            "userAgent": null
+          },
+          "recommendations": {}
+        }
+      ]
+    }
+  },
+  "summary": {
+    "averagePerformance": 100,
+    "averageAccessibility": null,
+    "averageBestPractices": null,
+    "averageSEO": null,
+    "averageInteractivity": null,
+    "averageResponsiveness": null,
+    "averageSSRScore": 100,
+    "averageCSRScore": 100,
+    "totalPages": 33
+  }
+}

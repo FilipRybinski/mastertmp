@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lighthouse Performance Comparison Charts</title>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 15px;
+            padding: 30px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+        
+        h1 {
+            text-align: center;
+            color: #333;
+            margin-bottom: 30px;
+            font-size: 2.5rem;
+        }
+        
+        .chart-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(500px, 1fr));
+            gap: 30px;
+            margin-bottom: 30px;
+        }
+        
+        .chart-wrapper {
+            background: #f8f9fa;
+            border-radius: 10px;
+            padding: 20px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+        
+        .chart-title {
+            text-align: center;
+            font-size: 1.3rem;
+            font-weight: bold;
+            margin-bottom: 15px;
+            color: #333;
+        }
+        
+        .summary {
+            background: #e9ecef;
+            border-radius: 10px;
+            padding: 20px;
+            margin-bottom: 30px;
+        }
+        
+        .summary h2 {
+            color: #333;
+            margin-bottom: 15px;
+        }
+        
+        .summary-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+        }
+        
+        .summary-item {
+            background: white;
+            padding: 15px;
+            border-radius: 8px;
+            text-align: center;
+            border-left: 4px solid #667eea;
+        }
+        
+        .summary-item h3 {
+            margin: 0 0 10px 0;
+            color: #333;
+            font-size: 1.1rem;
+        }
+        
+        .summary-item .score {
+            font-size: 2rem;
+            font-weight: bold;
+            color: #667eea;
+        }
+        
+        .file-input {
+            margin-bottom: 20px;
+            text-align: center;
+        }
+        
+        .file-input input {
+            padding: 10px;
+            border: 2px solid #ddd;
+            border-radius: 5px;
+            font-size: 1rem;
+        }
+        
+        .file-input button {
+            padding: 10px 20px;
+            background: #667eea;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 1rem;
+            margin-left: 10px;
+        }
+        
+        .file-input button:hover {
+            background: #5a6fd8;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🚀 Lighthouse Performance Comparison</h1>
+        
+        <div class="file-input">
+            <input type="file" id="chartDataFile" accept=".json">
+            <button onclick="loadChartData()">Load Chart Data</button>
+        </div>
+        
+        <div class="summary" id="summary" style="display: none;">
+            <h2>📊 Performance Summary</h2>
+            <div class="summary-grid" id="summaryGrid"></div>
+        </div>
+        
+        <div class="chart-container">
+            <div class="chart-wrapper">
+                <div class="chart-title">🏆 Performance Scores</div>
+                <canvas id="performanceChart"></canvas>
+            </div>
+            
+            <div class="chart-wrapper">
+                <div class="chart-title">♿ Accessibility Scores</div>
+                <canvas id="accessibilityChart"></canvas>
+            </div>
+            
+            <div class="chart-wrapper">
+                <div class="chart-title">✅ Best Practices Scores</div>
+                <canvas id="bestPracticesChart"></canvas>
+            </div>
+            
+            <div class="chart-wrapper">
+                <div class="chart-title">🔍 SEO Scores</div>
+                <canvas id="seoChart"></canvas>
+            </div>
+            
+            <div class="chart-wrapper">
+                <div class="chart-title">📈 Overall Performance Radar</div>
+                <canvas id="radarChart"></canvas>
+            </div>
+            
+            <div class="chart-wrapper">
+                <div class="chart-title">🏅 Overall Ranking</div>
+                <canvas id="rankingChart"></canvas>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        let chartData = null;
+        const charts = {};
+
+        function loadChartData() {
+            const fileInput = document.getElementById('chartDataFile');
+            const file = fileInput.files[0];
+            
+            if (!file) {
+                alert('Please select a JSON file');
+                return;
+            }
+
+            const reader = new FileReader();
+            reader.onload = function(e) {
+                try {
+                    chartData = JSON.parse(e.target.result);
+                    createCharts();
+                    showSummary();
+                } catch (error) {
+                    alert('Error parsing JSON file: ' + error.message);
+                }
+            };
+            reader.readAsText(file);
+        }
+
+        function showSummary() {
+            const summary = document.getElementById('summary');
+            const summaryGrid = document.getElementById('summaryGrid');
+            
+            if (!chartData) return;
+            
+            summary.style.display = 'block';
+            summaryGrid.innerHTML = '';
+            
+            // Find best performers
+            const bestPerformance = chartData.datasets.performance.indexOf(Math.max(...chartData.datasets.performance));
+            const bestAccessibility = chartData.datasets.accessibility.indexOf(Math.max(...chartData.datasets.accessibility));
+            const bestBestPractices = chartData.datasets.bestPractices.indexOf(Math.max(...chartData.datasets.bestPractices));
+            const bestSEO = chartData.datasets.seo.indexOf(Math.max(...chartData.datasets.seo));
+            
+            const summaryItems = [
+                { title: 'Best Performance', app: chartData.applications[bestPerformance], score: chartData.datasets.performance[bestPerformance] },
+                { title: 'Best Accessibility', app: chartData.applications[bestAccessibility], score: chartData.datasets.accessibility[bestAccessibility] },
+                { title: 'Best Best Practices', app: chartData.applications[bestBestPractices], score: chartData.datasets.bestPractices[bestBestPractices] },
+                { title: 'Best SEO', app: chartData.applications[bestSEO], score: chartData.datasets.seo[bestSEO] }
+            ];
+            
+            summaryItems.forEach(item => {
+                const div = document.createElement('div');
+                div.className = 'summary-item';
+                div.innerHTML = `
+                    <h3>${item.title}</h3>
+                    <div class="score">${item.score}%</div>
+                    <div>${item.app}</div>
+                `;
+                summaryGrid.appendChild(div);
+            });
+        }
+
+        function createCharts() {
+            if (!chartData) return;
+            
+            const colors = [
+                'rgba(255, 99, 132, 0.8)',
+                'rgba(54, 162, 235, 0.8)',
+                'rgba(255, 206, 86, 0.8)',
+                'rgba(75, 192, 192, 0.8)'
+            ];
+
+            const borderColors = [
+                'rgba(255, 99, 132, 1)',
+                'rgba(54, 162, 235, 1)',
+                'rgba(255, 206, 86, 1)',
+                'rgba(75, 192, 192, 1)'
+            ];
+
+            // Performance Chart
+            createBarChart('performanceChart', 'Performance Scores', chartData.datasets.performance, colors, borderColors);
+            
+            // Accessibility Chart
+            createBarChart('accessibilityChart', 'Accessibility Scores', chartData.datasets.accessibility, colors, borderColors);
+            
+            // Best Practices Chart
+            createBarChart('bestPracticesChart', 'Best Practices Scores', chartData.datasets.bestPractices, colors, borderColors);
+            
+            // SEO Chart
+            createBarChart('seoChart', 'SEO Scores', chartData.datasets.seo, colors, borderColors);
+            
+            // Radar Chart
+            createRadarChart('radarChart', 'Overall Performance Comparison', colors, borderColors);
+            
+            // Ranking Chart
+            createBarChart('rankingChart', 'Overall Ranking', chartData.datasets.overall, colors, borderColors);
+        }
+
+        function createBarChart(canvasId, title, data, colors, borderColors) {
+            const ctx = document.getElementById(canvasId).getContext('2d');
+            
+            if (charts[canvasId]) {
+                charts[canvasId].destroy();
+            }
+            
+            charts[canvasId] = new Chart(ctx, {
+                type: 'bar',
+                data: {
+                    labels: chartData.applications,
+                    datasets: [{
+                        label: title,
+                        data: data,
+                        backgroundColor: colors,
+                        borderColor: borderColors,
+                        borderWidth: 2
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    scales: {
+                        y: {
+                            beginAtZero: true,
+                            max: 100,
+                            ticks: {
+                                callback: function(value) {
+                                    return value + '%';
+                                }
+                            }
+                        }
+                    },
+                    plugins: {
+                        legend: {
+                            display: false
+                        },
+                        tooltip: {
+                            callbacks: {
+                                label: function(context) {
+                                    return context.parsed.y + '%';
+                                }
+                            }
+                        }
+                    }
+                }
+            });
+        }
+
+        function createRadarChart(canvasId, title, colors, borderColors) {
+            const ctx = document.getElementById(canvasId).getContext('2d');
+            
+            if (charts[canvasId]) {
+                charts[canvasId].destroy();
+            }
+            
+            const datasets = chartData.categories.map((category, index) => {
+                const dataKey = category.toLowerCase().replace(' ', '');
+                return {
+                    label: category,
+                    data: chartData.datasets[dataKey],
+                    backgroundColor: colors[index % colors.length].replace('0.8', '0.2'),
+                    borderColor: borderColors[index % borderColors.length],
+                    borderWidth: 2,
+                    pointBackgroundColor: borderColors[index % borderColors.length]
+                };
+            });
+            
+            charts[canvasId] = new Chart(ctx, {
+                type: 'radar',
+                data: {
+                    labels: chartData.applications,
+                    datasets: datasets
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    scales: {
+                        r: {
+                            beginAtZero: true,
+                            max: 100,
+                            ticks: {
+                                callback: function(value) {
+                                    return value + '%';
+                                }
+                            }
+                        }
+                    },
+                    plugins: {
+                        tooltip: {
+                            callbacks: {
+                                label: function(context) {
+                                    return context.dataset.label + ': ' + context.parsed.r + '%';
+                                }
+                            }
+                        }
+                    }
+                }
+            });
+        }
+
+        // Load sample data if available
+        window.addEventListener('load', function() {
+            // You can pre-load sample data here
+            console.log('Charts ready! Load your chart-data.json file to see the results.');
+        });
+    </script>
+</body>
+</html> 

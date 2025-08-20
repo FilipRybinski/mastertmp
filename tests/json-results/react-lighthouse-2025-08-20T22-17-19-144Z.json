@@ -1,0 +1,753 @@
+{
+  "tool": "lighthouse",
+  "application": "React CSR",
+  "description": "React Client-Side Rendering",
+  "timestamp": "2025-08-20T20:47:22.168Z",
+  "baseUrl": "http://localhost:5173",
+  "pages": {
+    "Home": {
+      "name": "Home",
+      "path": "/",
+      "url": "http://localhost:5173/",
+      "runs": [
+        {
+          "run": 1,
+          "metrics": {
+            "firstContentfulPaint": 1682.4520000000005,
+            "largestContentfulPaint": 5140.539500000001,
+            "firstInputDelay": 2766.0000000000027,
+            "cumulativeLayoutShift": 0.2874426629634306,
+            "speedIndex": 4876.620191670488,
+            "totalBlockingTime": 3910.4272500000006,
+            "timeToFirstByte": 725.8870000000001,
+            "interactive": 6178.452000000001
+          },
+          "scores": {
+            "performance": 17,
+            "accessibility": 0,
+            "bestPractices": 0,
+            "seo": 0
+          },
+          "timestamp": "2025-08-20T21:02:10.210Z"
+        },
+        {
+          "run": 2,
+          "metrics": {
+            "firstContentfulPaint": 1283.3319999999999,
+            "largestContentfulPaint": 4544.573499999999,
+            "firstInputDelay": 2329.9999999999964,
+            "cumulativeLayoutShift": 0.2874426629634306,
+            "speedIndex": 3441.5097739154944,
+            "totalBlockingTime": 3079.333999999998,
+            "timeToFirstByte": 1.727,
+            "interactive": 4832.915499999997
+          },
+          "scores": {
+            "performance": 22,
+            "accessibility": 0,
+            "bestPractices": 0,
+            "seo": 0
+          },
+          "timestamp": "2025-08-20T21:17:19.640Z"
+        },
+        {
+          "run": 3,
+          "metrics": {
+            "firstContentfulPaint": 1300.1157500000002,
+            "largestContentfulPaint": 4533.970500000001,
+            "firstInputDelay": 2491.0000000000027,
+            "cumulativeLayoutShift": 0.2874426629634306,
+            "speedIndex": 3619.839340663845,
+            "totalBlockingTime": 4539.622000000001,
+            "timeToFirstByte": 2.34,
+            "interactive": 6271.756000000001
+          },
+          "scores": {
+            "performance": 22,
+            "accessibility": 0,
+            "bestPractices": 0,
+            "seo": 0
+          },
+          "timestamp": "2025-08-20T21:31:33.938Z"
+        }
+      ]
+    },
+    "Products": {
+      "name": "Products",
+      "path": "/products",
+      "url": "http://localhost:5173/products",
+      "runs": [
+        {
+          "run": 1,
+          "metrics": {
+            "firstContentfulPaint": 1297.552,
+            "largestContentfulPaint": 4557.0419999999995,
+            "firstInputDelay": 2693,
+            "cumulativeLayoutShift": 0.2874426629634306,
+            "speedIndex": 3763.9902661646556,
+            "totalBlockingTime": 3856.224,
+            "timeToFirstByte": 3.571,
+            "interactive": 5533.358
+          },
+          "scores": {
+            "performance": 21,
+            "accessibility": 0,
+            "bestPractices": 0,
+            "seo": 0
+          },
+          "timestamp": "2025-08-20T21:46:19.739Z"
+        },
+        {
+          "run": 2,
+          "metrics": {
+            "firstContentfulPaint": 1287.4759999999999,
+            "largestContentfulPaint": 4535.638499999999,
+            "firstInputDelay": 1922.9999999999973,
+            "cumulativeLayoutShift": 0.2874426629634306,
+            "speedIndex": 2963.6776031706822,
+            "totalBlockingTime": 2440.261999999997,
+            "timeToFirstByte": 4.631,
+            "interactive": 4227.5414999999975
+          },
+          "scores": {
+            "performance": 23,
+            "accessibility": 0,
+            "bestPractices": 0,
+            "seo": 0
+          },
+          "timestamp": "2025-08-20T21:58:53.667Z"
+        },
+        {
+          "run": 3,
+          "metrics": {
+            "firstContentfulPaint": 1289.4399999999998,
+            "largestContentfulPaint": 4540.989499999998,
+            "firstInputDelay": 1908.9999999999973,
+            "cumulativeLayoutShift": 0.2874426629634306,
+            "speedIndex": 2907.682017666506,
+            "totalBlockingTime": 2408.279999999997,
+            "timeToFirstByte": 3.682,
+            "interactive": 4198.259999999998
+          },
+          "scores": {
+            "performance": 23,
+            "accessibility": 0,
+            "bestPractices": 0,
+            "seo": 0
+          },
+          "timestamp": "2025-08-20T22:12:21.906Z"
+        }
+      ]
+    },
+    "Products Virtualized": {
+      "name": "Products Virtualized",
+      "path": "/products-virtualized",
+      "url": "http://localhost:5173/products-virtualized",
+      "runs": [
+        {
+          "run": 1,
+          "metrics": {
+            "firstContentfulPaint": 1278.5195999999999,
+            "largestContentfulPaint": 2212.96445,
+            "firstInputDelay": 19.5,
+            "cumulativeLayoutShift": 0.013629075551615445,
+            "speedIndex": 1376.0091329102918,
+            "totalBlockingTime": 0,
+            "timeToFirstByte": 4.890000000000001,
+            "interactive": 1343.3345499999998
+          },
+          "scores": {
+            "performance": 84,
+            "accessibility": 91,
+            "bestPractices": 92,
+            "seo": 80
+          },
+          "timestamp": "2025-08-20T22:12:32.695Z"
+        },
+        {
+          "run": 2,
+          "metrics": {
+            "firstContentfulPaint": 1287.904,
+            "largestContentfulPaint": 2225.8679999999995,
+            "firstInputDelay": 20.5,
+            "cumulativeLayoutShift": 0.013629075551615445,
+            "speedIndex": 1383.3332666654326,
+            "totalBlockingTime": 0,
+            "timeToFirstByte": 3.8649999999999998,
+            "interactive": 1353.8919999999998
+          },
+          "scores": {
+            "performance": 84,
+            "accessibility": 91,
+            "bestPractices": 92,
+            "seo": 80
+          },
+          "timestamp": "2025-08-20T22:12:43.318Z"
+        },
+        {
+          "run": 3,
+          "metrics": {
+            "firstContentfulPaint": 1273.7268000000001,
+            "largestContentfulPaint": 2206.37435,
+            "firstInputDelay": 20.5,
+            "cumulativeLayoutShift": 0.013629075551615445,
+            "speedIndex": 1362.1638654187918,
+            "totalBlockingTime": 0,
+            "timeToFirstByte": 4.214,
+            "interactive": 1337.9426500000002
+          },
+          "scores": {
+            "performance": 85,
+            "accessibility": 91,
+            "bestPractices": 92,
+            "seo": 80
+          },
+          "timestamp": "2025-08-20T22:12:53.973Z"
+        }
+      ]
+    },
+    "Products Table": {
+      "name": "Products Table",
+      "path": "/products/table",
+      "url": "http://localhost:5173/products/table",
+      "runs": [
+        {
+          "run": 1,
+          "metrics": {
+            "firstContentfulPaint": 1290.1719999999998,
+            "largestContentfulPaint": 2132.7149999999997,
+            "firstInputDelay": 22,
+            "cumulativeLayoutShift": 0.08711859239558709,
+            "speedIndex": 1420.5675279222905,
+            "totalBlockingTime": 0,
+            "timeToFirstByte": 3.3039999999999994,
+            "interactive": 1313.3077499999997
+          },
+          "scores": {
+            "performance": 83,
+            "accessibility": 89,
+            "bestPractices": 100,
+            "seo": 80
+          },
+          "timestamp": "2025-08-20T22:13:05.207Z"
+        },
+        {
+          "run": 2,
+          "metrics": {
+            "firstContentfulPaint": 1289.9,
+            "largestContentfulPaint": 2131.3750000000005,
+            "firstInputDelay": 23,
+            "cumulativeLayoutShift": 0.08711859239558709,
+            "speedIndex": 1415.485182913418,
+            "totalBlockingTime": 0,
+            "timeToFirstByte": 3.5580000000000003,
+            "interactive": 1313.0187500000002
+          },
+          "scores": {
+            "performance": 83,
+            "accessibility": 89,
+            "bestPractices": 100,
+            "seo": 80
+          },
+          "timestamp": "2025-08-20T22:13:16.737Z"
+        },
+        {
+          "run": 3,
+          "metrics": {
+            "firstContentfulPaint": 1299.536,
+            "largestContentfulPaint": 2165.92,
+            "firstInputDelay": 22.5,
+            "cumulativeLayoutShift": 0.08711859239558709,
+            "speedIndex": 1444.3263004212351,
+            "totalBlockingTime": 0,
+            "timeToFirstByte": 4.315,
+            "interactive": 1323.257
+          },
+          "scores": {
+            "performance": 83,
+            "accessibility": 89,
+            "bestPractices": 100,
+            "seo": 80
+          },
+          "timestamp": "2025-08-20T22:13:28.283Z"
+        }
+      ]
+    },
+    "Product Detail (id=1)": {
+      "name": "Product Detail (id=1)",
+      "path": "/product/1",
+      "url": "http://localhost:5173/product/1",
+      "runs": [
+        {
+          "run": 1,
+          "metrics": {
+            "firstContentfulPaint": 1299.7079999999999,
+            "largestContentfulPaint": 2230.8179999999998,
+            "firstInputDelay": 28.5,
+            "cumulativeLayoutShift": 0.04214607747424335,
+            "speedIndex": 1423.7984314134694,
+            "totalBlockingTime": 0,
+            "timeToFirstByte": 4.225,
+            "interactive": 1323.0959999999998
+          },
+          "scores": {
+            "performance": 84,
+            "accessibility": 97,
+            "bestPractices": 100,
+            "seo": 82
+          },
+          "timestamp": "2025-08-20T22:13:39.396Z"
+        },
+        {
+          "run": 2,
+          "metrics": {
+            "firstContentfulPaint": 1278.5279999999998,
+            "largestContentfulPaint": 2205.2084999999997,
+            "firstInputDelay": 21,
+            "cumulativeLayoutShift": 0.0420326634051309,
+            "speedIndex": 1373.4589114179628,
+            "totalBlockingTime": 0,
+            "timeToFirstByte": 3.379,
+            "interactive": 1300.9359999999997
+          },
+          "scores": {
+            "performance": 85,
+            "accessibility": 97,
+            "bestPractices": 100,
+            "seo": 82
+          },
+          "timestamp": "2025-08-20T22:13:50.303Z"
+        },
+        {
+          "run": 3,
+          "metrics": {
+            "firstContentfulPaint": 1260.6640000000002,
+            "largestContentfulPaint": 2191.2935000000007,
+            "firstInputDelay": 21,
+            "cumulativeLayoutShift": 0.03911415397075563,
+            "speedIndex": 1368.947808414657,
+            "totalBlockingTime": 0,
+            "timeToFirstByte": 3.405,
+            "interactive": 1281.9555000000003
+          },
+          "scores": {
+            "performance": 85,
+            "accessibility": 97,
+            "bestPractices": 100,
+            "seo": 82
+          },
+          "timestamp": "2025-08-20T22:14:01.315Z"
+        }
+      ]
+    },
+    "Product Detail (id=50)": {
+      "name": "Product Detail (id=50)",
+      "path": "/product/50",
+      "url": "http://localhost:5173/product/50",
+      "runs": [
+        {
+          "run": 1,
+          "metrics": {
+            "firstContentfulPaint": 1284.2239999999997,
+            "largestContentfulPaint": 2213.915499999999,
+            "firstInputDelay": 21,
+            "cumulativeLayoutShift": 0.05510453886116219,
+            "speedIndex": 1381.4664946692699,
+            "totalBlockingTime": 0,
+            "timeToFirstByte": 3.3619999999999997,
+            "interactive": 1306.9879999999996
+          },
+          "scores": {
+            "performance": 84,
+            "accessibility": 97,
+            "bestPractices": 100,
+            "seo": 82
+          },
+          "timestamp": "2025-08-20T22:14:12.177Z"
+        },
+        {
+          "run": 2,
+          "metrics": {
+            "firstContentfulPaint": 1286.816,
+            "largestContentfulPaint": 2214.5874999999996,
+            "firstInputDelay": 21,
+            "cumulativeLayoutShift": 0.05510453886116219,
+            "speedIndex": 1382.0666776645935,
+            "totalBlockingTime": 0,
+            "timeToFirstByte": 2.9429999999999996,
+            "interactive": 1309.742
+          },
+          "scores": {
+            "performance": 84,
+            "accessibility": 97,
+            "bestPractices": 100,
+            "seo": 82
+          },
+          "timestamp": "2025-08-20T22:14:23.329Z"
+        },
+        {
+          "run": 3,
+          "metrics": {
+            "firstContentfulPaint": 1278.6,
+            "largestContentfulPaint": 2221.5949999999993,
+            "firstInputDelay": 22.5,
+            "cumulativeLayoutShift": 0.05510453886116219,
+            "speedIndex": 1369.6324441720235,
+            "totalBlockingTime": 0,
+            "timeToFirstByte": 3.601,
+            "interactive": 1301.0124999999998
+          },
+          "scores": {
+            "performance": 84,
+            "accessibility": 97,
+            "bestPractices": 100,
+            "seo": 82
+          },
+          "timestamp": "2025-08-20T22:14:34.412Z"
+        }
+      ]
+    },
+    "Product Detail (id=100)": {
+      "name": "Product Detail (id=100)",
+      "path": "/product/100",
+      "url": "http://localhost:5173/product/100",
+      "runs": [
+        {
+          "run": 1,
+          "metrics": {
+            "firstContentfulPaint": 1251.7999999999997,
+            "largestContentfulPaint": 2197.1804999999995,
+            "firstInputDelay": 19.5,
+            "cumulativeLayoutShift": 0.10873697665849458,
+            "speedIndex": 1359.9376039145386,
+            "totalBlockingTime": 0,
+            "timeToFirstByte": 4.36,
+            "interactive": 1273.7874999999997
+          },
+          "scores": {
+            "performance": 82,
+            "accessibility": 97,
+            "bestPractices": 100,
+            "seo": 82
+          },
+          "timestamp": "2025-08-20T22:14:45.305Z"
+        },
+        {
+          "run": 2,
+          "metrics": {
+            "firstContentfulPaint": 1295.136,
+            "largestContentfulPaint": 2243.8719999999994,
+            "firstInputDelay": 21.5,
+            "cumulativeLayoutShift": 0.10873697665849458,
+            "speedIndex": 1388.1337966630545,
+            "totalBlockingTime": 0,
+            "timeToFirstByte": 4.637,
+            "interactive": 1318.5819999999999
+          },
+          "scores": {
+            "performance": 81,
+            "accessibility": 97,
+            "bestPractices": 100,
+            "seo": 82
+          },
+          "timestamp": "2025-08-20T22:14:56.553Z"
+        },
+        {
+          "run": 3,
+          "metrics": {
+            "firstContentfulPaint": 1270.8240000000003,
+            "largestContentfulPaint": 2249.2015,
+            "firstInputDelay": 23,
+            "cumulativeLayoutShift": 0.10873697665849458,
+            "speedIndex": 1422.4881476657729,
+            "totalBlockingTime": 0,
+            "timeToFirstByte": 4.287000000000001,
+            "interactive": 1294.0005000000003
+          },
+          "scores": {
+            "performance": 81,
+            "accessibility": 97,
+            "bestPractices": 100,
+            "seo": 82
+          },
+          "timestamp": "2025-08-20T22:15:07.932Z"
+        }
+      ]
+    },
+    "Product Detail (id=150)": {
+      "name": "Product Detail (id=150)",
+      "path": "/product/150",
+      "url": "http://localhost:5173/product/150",
+      "runs": [
+        {
+          "run": 1,
+          "metrics": {
+            "firstContentfulPaint": 1302.4234999999999,
+            "largestContentfulPaint": 2232.5944999999997,
+            "firstInputDelay": 21,
+            "cumulativeLayoutShift": 0.13317347773108018,
+            "speedIndex": 1404.4186706633516,
+            "totalBlockingTime": 0,
+            "timeToFirstByte": 3.4099999999999997,
+            "interactive": 1302.4234999999999
+          },
+          "scores": {
+            "performance": 79,
+            "accessibility": 97,
+            "bestPractices": 100,
+            "seo": 82
+          },
+          "timestamp": "2025-08-20T22:15:19.152Z"
+        },
+        {
+          "run": 2,
+          "metrics": {
+            "firstContentfulPaint": 1300.6399999999996,
+            "largestContentfulPaint": 2251.4314999999997,
+            "firstInputDelay": 21,
+            "cumulativeLayoutShift": 0.11264690694043136,
+            "speedIndex": 1402.4622696683616,
+            "totalBlockingTime": 0,
+            "timeToFirstByte": 4.792999999999999,
+            "interactive": 1324.4299999999996
+          },
+          "scores": {
+            "performance": 81,
+            "accessibility": 97,
+            "bestPractices": 100,
+            "seo": 82
+          },
+          "timestamp": "2025-08-20T22:15:31.181Z"
+        },
+        {
+          "run": 3,
+          "metrics": {
+            "firstContentfulPaint": 1282.0159999999998,
+            "largestContentfulPaint": 2225.4045,
+            "firstInputDelay": 20,
+            "cumulativeLayoutShift": 0.13317347773108018,
+            "speedIndex": 1368.1315891639485,
+            "totalBlockingTime": 0,
+            "timeToFirstByte": 4.156000000000001,
+            "interactive": 1304.6419999999998
+          },
+          "scores": {
+            "performance": 80,
+            "accessibility": 97,
+            "bestPractices": 100,
+            "seo": 82
+          },
+          "timestamp": "2025-08-20T22:15:42.115Z"
+        }
+      ]
+    },
+    "Product Detail (id=200)": {
+      "name": "Product Detail (id=200)",
+      "path": "/product/200",
+      "url": "http://localhost:5173/product/200",
+      "runs": [
+        {
+          "run": 1,
+          "metrics": {
+            "firstContentfulPaint": 1296.3600000000004,
+            "largestContentfulPaint": 2226.4325000000003,
+            "firstInputDelay": 20,
+            "cumulativeLayoutShift": 0.09809240054869683,
+            "speedIndex": 1395.9310059170116,
+            "totalBlockingTime": 0,
+            "timeToFirstByte": 3.1000000000000005,
+            "interactive": 1319.8825000000004
+          },
+          "scores": {
+            "performance": 82,
+            "accessibility": 97,
+            "bestPractices": 100,
+            "seo": 82
+          },
+          "timestamp": "2025-08-20T22:15:53.183Z"
+        },
+        {
+          "run": 2,
+          "metrics": {
+            "firstContentfulPaint": 1288.2959999999998,
+            "largestContentfulPaint": 2227.7064999999993,
+            "firstInputDelay": 20.5,
+            "cumulativeLayoutShift": 0.09809240054869683,
+            "speedIndex": 1393.56429041924,
+            "totalBlockingTime": 0,
+            "timeToFirstByte": 3.951,
+            "interactive": 1311.3144999999997
+          },
+          "scores": {
+            "performance": 82,
+            "accessibility": 97,
+            "bestPractices": 100,
+            "seo": 82
+          },
+          "timestamp": "2025-08-20T22:16:04.358Z"
+        },
+        {
+          "run": 3,
+          "metrics": {
+            "firstContentfulPaint": 1287.5760000000005,
+            "largestContentfulPaint": 2233.9540000000006,
+            "firstInputDelay": 21,
+            "cumulativeLayoutShift": 0.09809240054869683,
+            "speedIndex": 1379.3578899157396,
+            "totalBlockingTime": 0,
+            "timeToFirstByte": 3.3760000000000003,
+            "interactive": 1310.5495000000005
+          },
+          "scores": {
+            "performance": 82,
+            "accessibility": 97,
+            "bestPractices": 100,
+            "seo": 82
+          },
+          "timestamp": "2025-08-20T22:16:15.389Z"
+        }
+      ]
+    },
+    "Contact": {
+      "name": "Contact",
+      "path": "/contact",
+      "url": "http://localhost:5173/contact",
+      "runs": [
+        {
+          "run": 1,
+          "metrics": {
+            "firstContentfulPaint": 1289.4432000000002,
+            "largestContentfulPaint": 2131.3040000000005,
+            "firstInputDelay": 20,
+            "cumulativeLayoutShift": 0.057702685440562715,
+            "speedIndex": 1360.9333236638508,
+            "totalBlockingTime": 0,
+            "timeToFirstByte": 4.835,
+            "interactive": 1312.5334000000003
+          },
+          "scores": {
+            "performance": 85,
+            "accessibility": 82,
+            "bestPractices": 100,
+            "seo": 80
+          },
+          "timestamp": "2025-08-20T22:16:26.086Z"
+        },
+        {
+          "run": 2,
+          "metrics": {
+            "firstContentfulPaint": 1295.3124,
+            "largestContentfulPaint": 2138.1405,
+            "firstInputDelay": 20,
+            "cumulativeLayoutShift": 0.057702685440562715,
+            "speedIndex": 1367.2880259157296,
+            "totalBlockingTime": 0,
+            "timeToFirstByte": 4.994999999999999,
+            "interactive": 1318.769425
+          },
+          "scores": {
+            "performance": 85,
+            "accessibility": 82,
+            "bestPractices": 100,
+            "seo": 80
+          },
+          "timestamp": "2025-08-20T22:16:36.650Z"
+        },
+        {
+          "run": 3,
+          "metrics": {
+            "firstContentfulPaint": 1277.5412,
+            "largestContentfulPaint": 2135.9265,
+            "firstInputDelay": 20,
+            "cumulativeLayoutShift": 0.057702685440562715,
+            "speedIndex": 1346.2205729150592,
+            "totalBlockingTime": 0,
+            "timeToFirstByte": 4.609,
+            "interactive": 1299.8875249999999
+          },
+          "scores": {
+            "performance": 85,
+            "accessibility": 82,
+            "bestPractices": 100,
+            "seo": 80
+          },
+          "timestamp": "2025-08-20T22:16:47.187Z"
+        }
+      ]
+    },
+    "About": {
+      "name": "About",
+      "path": "/about",
+      "url": "http://localhost:5173/about",
+      "runs": [
+        {
+          "run": 1,
+          "metrics": {
+            "firstContentfulPaint": 1257.0600000000002,
+            "largestContentfulPaint": 2135.3250000000003,
+            "firstInputDelay": 20.5,
+            "cumulativeLayoutShift": 0.0020692611198669117,
+            "speedIndex": 1339.77211616649,
+            "totalBlockingTime": 0,
+            "timeToFirstByte": 4.061999999999999,
+            "interactive": 1279.3762500000003
+          },
+          "scores": {
+            "performance": 86,
+            "accessibility": 100,
+            "bestPractices": 100,
+            "seo": 80
+          },
+          "timestamp": "2025-08-20T22:16:57.711Z"
+        },
+        {
+          "run": 2,
+          "metrics": {
+            "firstContentfulPaint": 1298.8508000000002,
+            "largestContentfulPaint": 2142.5635,
+            "firstInputDelay": 21,
+            "cumulativeLayoutShift": 0.0020692611198669117,
+            "speedIndex": 1368.91857341768,
+            "totalBlockingTime": 0,
+            "timeToFirstByte": 4.776999999999999,
+            "interactive": 1322.5289750000002
+          },
+          "scores": {
+            "performance": 85,
+            "accessibility": 100,
+            "bestPractices": 100,
+            "seo": 80
+          },
+          "timestamp": "2025-08-20T22:17:08.234Z"
+        },
+        {
+          "run": 3,
+          "metrics": {
+            "firstContentfulPaint": 1279.5931999999998,
+            "largestContentfulPaint": 2119.9915,
+            "firstInputDelay": 19.5,
+            "cumulativeLayoutShift": 0.0020692611198669117,
+            "speedIndex": 1345.8934979162414,
+            "totalBlockingTime": 0,
+            "timeToFirstByte": 4.199,
+            "interactive": 1302.0677749999998
+          },
+          "scores": {
+            "performance": 86,
+            "accessibility": 100,
+            "bestPractices": 100,
+            "seo": 80
+          },
+          "timestamp": "2025-08-20T22:17:19.141Z"
+        }
+      ]
+    }
+  },
+  "summary": {
+    "averagePerformance": 72.06060606060606,
+    "averageAccessibility": 77,
+    "averageBestPractices": 81.0909090909091,
+    "averageSEO": 66.36363636363636,
+    "totalPages": 33
+  }
+}

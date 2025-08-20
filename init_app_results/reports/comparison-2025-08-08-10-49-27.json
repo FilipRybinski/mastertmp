@@ -1,0 +1,705 @@
+{
+  "timestamp": "2025-08-08T08:49:27.508Z",
+  "applications": {
+    "angular-lighthouse": {
+      "name": "Angular CSR",
+      "description": "Angular Client-Side Rendering",
+      "timestamp": "2025-08-08T08:44:26.699Z",
+      "tool": "Lighthouse",
+      "summary": {
+        "averagePerformance": 80,
+        "averageAccessibility": 97,
+        "averageBestPractices": 100,
+        "averageSEO": 89,
+        "averageInteractivity": null,
+        "averageResponsiveness": null,
+        "averageSSRScore": null,
+        "averageCSRScore": null,
+        "totalPages": 3
+      },
+      "pages": 1,
+      "averageMetrics": {
+        "firstContentfulPaint": 1602,
+        "largestContentfulPaint": 2379,
+        "firstInputDelay": 29,
+        "cumulativeLayoutShift": 0,
+        "speedIndex": 1602,
+        "totalBlockingTime": 0
+      }
+    },
+    "angular-playwright": {
+      "name": "Angular CSR",
+      "description": "Angular Client-Side Rendering",
+      "timestamp": "2025-08-08T08:48:04.082Z",
+      "tool": "Playwright",
+      "summary": {
+        "averagePerformance": 100,
+        "averageAccessibility": null,
+        "averageBestPractices": null,
+        "averageSEO": null,
+        "averageInteractivity": 100,
+        "averageResponsiveness": 100,
+        "averageSSRScore": null,
+        "averageCSRScore": null,
+        "totalPages": 3
+      },
+      "pages": 1,
+      "averageMetrics": {
+        "firstContentfulPaint": 159,
+        "largestContentfulPaint": 0,
+        "firstInputDelay": 0,
+        "cumulativeLayoutShift": 0,
+        "speedIndex": 0,
+        "totalBlockingTime": 0
+      }
+    },
+    "angular-sitespeed.io": {
+      "name": "Angular CSR",
+      "description": "Angular Client-Side Rendering",
+      "timestamp": "2025-08-08T08:47:03.175Z",
+      "tool": "Sitespeed.io",
+      "summary": {
+        "averagePerformance": 100,
+        "averageAccessibility": null,
+        "averageBestPractices": null,
+        "averageSEO": null,
+        "averageInteractivity": null,
+        "averageResponsiveness": null,
+        "averageSSRScore": 100,
+        "averageCSRScore": 100,
+        "totalPages": 3
+      },
+      "pages": 1,
+      "averageMetrics": {
+        "firstContentfulPaint": 164,
+        "largestContentfulPaint": 0,
+        "firstInputDelay": 0,
+        "cumulativeLayoutShift": 0,
+        "speedIndex": 0,
+        "totalBlockingTime": 0
+      }
+    },
+    "angular-webpagetest": {
+      "name": "Angular CSR",
+      "description": "Angular Client-Side Rendering",
+      "timestamp": "2025-08-08T08:46:28.305Z",
+      "tool": "WebPageTest",
+      "summary": {
+        "averagePerformance": 100,
+        "averageAccessibility": null,
+        "averageBestPractices": null,
+        "averageSEO": null,
+        "averageInteractivity": null,
+        "averageResponsiveness": null,
+        "averageSSRScore": 100,
+        "averageCSRScore": null,
+        "totalPages": 3
+      },
+      "pages": 1,
+      "averageMetrics": {
+        "firstContentfulPaint": 163,
+        "largestContentfulPaint": 0,
+        "firstInputDelay": 0,
+        "cumulativeLayoutShift": 0,
+        "speedIndex": 0,
+        "totalBlockingTime": 0
+      }
+    },
+    "angularSSR-lighthouse": {
+      "name": "Angular SSR",
+      "description": "Angular with Server-Side Rendering",
+      "timestamp": "2025-08-08T08:45:05.169Z",
+      "tool": "Lighthouse",
+      "summary": {
+        "averagePerformance": 100,
+        "averageAccessibility": 97,
+        "averageBestPractices": 100,
+        "averageSEO": 80,
+        "averageInteractivity": null,
+        "averageResponsiveness": null,
+        "averageSSRScore": null,
+        "averageCSRScore": null,
+        "totalPages": 3
+      },
+      "pages": 1,
+      "averageMetrics": {
+        "firstContentfulPaint": 482,
+        "largestContentfulPaint": 484,
+        "firstInputDelay": 16,
+        "cumulativeLayoutShift": 0,
+        "speedIndex": 482,
+        "totalBlockingTime": 0
+      }
+    },
+    "angularSSR-playwright": {
+      "name": "Angular SSR",
+      "description": "Angular with Server-Side Rendering",
+      "timestamp": "2025-08-08T08:48:32.128Z",
+      "tool": "Playwright",
+      "summary": {
+        "averagePerformance": 100,
+        "averageAccessibility": null,
+        "averageBestPractices": null,
+        "averageSEO": null,
+        "averageInteractivity": 100,
+        "averageResponsiveness": 100,
+        "averageSSRScore": null,
+        "averageCSRScore": null,
+        "totalPages": 3
+      },
+      "pages": 1,
+      "averageMetrics": {
+        "firstContentfulPaint": 77,
+        "largestContentfulPaint": 0,
+        "firstInputDelay": 0,
+        "cumulativeLayoutShift": 0,
+        "speedIndex": 0,
+        "totalBlockingTime": 0
+      }
+    },
+    "angularSSR-sitespeed.io": {
+      "name": "Angular SSR",
+      "description": "Angular with Server-Side Rendering",
+      "timestamp": "2025-08-08T08:47:11.500Z",
+      "tool": "Sitespeed.io",
+      "summary": {
+        "averagePerformance": 100,
+        "averageAccessibility": null,
+        "averageBestPractices": null,
+        "averageSEO": null,
+        "averageInteractivity": null,
+        "averageResponsiveness": null,
+        "averageSSRScore": 100,
+        "averageCSRScore": 100,
+        "totalPages": 3
+      },
+      "pages": 1,
+      "averageMetrics": {
+        "firstContentfulPaint": 84,
+        "largestContentfulPaint": 0,
+        "firstInputDelay": 0,
+        "cumulativeLayoutShift": 0,
+        "speedIndex": 0,
+        "totalBlockingTime": 0
+      }
+    },
+    "angularSSR-webpagetest": {
+      "name": "Angular SSR",
+      "description": "Angular with Server-Side Rendering",
+      "timestamp": "2025-08-08T08:46:36.599Z",
+      "tool": "WebPageTest",
+      "summary": {
+        "averagePerformance": 100,
+        "averageAccessibility": null,
+        "averageBestPractices": null,
+        "averageSEO": null,
+        "averageInteractivity": null,
+        "averageResponsiveness": null,
+        "averageSSRScore": 100,
+        "averageCSRScore": null,
+        "totalPages": 3
+      },
+      "pages": 1,
+      "averageMetrics": {
+        "firstContentfulPaint": 75,
+        "largestContentfulPaint": 0,
+        "firstInputDelay": 0,
+        "cumulativeLayoutShift": 0,
+        "speedIndex": 0,
+        "totalBlockingTime": 0
+      }
+    },
+    "nextjs-lighthouse": {
+      "name": "Next.js SSR",
+      "description": "Next.js with Server-Side Rendering",
+      "timestamp": "2025-08-08T08:43:44.669Z",
+      "tool": "Lighthouse",
+      "summary": {
+        "averagePerformance": 93,
+        "averageAccessibility": 100,
+        "averageBestPractices": 100,
+        "averageSEO": 90,
+        "averageInteractivity": null,
+        "averageResponsiveness": null,
+        "averageSSRScore": null,
+        "averageCSRScore": null,
+        "totalPages": 3
+      },
+      "pages": 1,
+      "averageMetrics": {
+        "firstContentfulPaint": 317,
+        "largestContentfulPaint": 509,
+        "firstInputDelay": 298,
+        "cumulativeLayoutShift": 0,
+        "speedIndex": 317,
+        "totalBlockingTime": 218
+      }
+    },
+    "nextjs-playwright": {
+      "name": "Next.js SSR",
+      "description": "Next.js with Server-Side Rendering",
+      "timestamp": "2025-08-08T08:47:28.974Z",
+      "tool": "Playwright",
+      "summary": {
+        "averagePerformance": 100,
+        "averageAccessibility": null,
+        "averageBestPractices": null,
+        "averageSEO": null,
+        "averageInteractivity": 100,
+        "averageResponsiveness": 100,
+        "averageSSRScore": null,
+        "averageCSRScore": null,
+        "totalPages": 3
+      },
+      "pages": 1,
+      "averageMetrics": {
+        "firstContentfulPaint": 104,
+        "largestContentfulPaint": 0,
+        "firstInputDelay": 0,
+        "cumulativeLayoutShift": 0,
+        "speedIndex": 0,
+        "totalBlockingTime": 0
+      }
+    },
+    "nextjs-sitespeed.io": {
+      "name": "Next.js SSR",
+      "description": "Next.js with Server-Side Rendering",
+      "timestamp": "2025-08-08T08:46:53.062Z",
+      "tool": "Sitespeed.io",
+      "summary": {
+        "averagePerformance": 100,
+        "averageAccessibility": null,
+        "averageBestPractices": null,
+        "averageSEO": null,
+        "averageInteractivity": null,
+        "averageResponsiveness": null,
+        "averageSSRScore": 100,
+        "averageCSRScore": 85,
+        "totalPages": 3
+      },
+      "pages": 1,
+      "averageMetrics": {
+        "firstContentfulPaint": 100,
+        "largestContentfulPaint": 0,
+        "firstInputDelay": 0,
+        "cumulativeLayoutShift": 0,
+        "speedIndex": 0,
+        "totalBlockingTime": 0
+      }
+    },
+    "nextjs-webpagetest": {
+      "name": "Next.js SSR",
+      "description": "Next.js with Server-Side Rendering",
+      "timestamp": "2025-08-08T08:46:17.810Z",
+      "tool": "WebPageTest",
+      "summary": {
+        "averagePerformance": 100,
+        "averageAccessibility": null,
+        "averageBestPractices": null,
+        "averageSEO": null,
+        "averageInteractivity": null,
+        "averageResponsiveness": null,
+        "averageSSRScore": 100,
+        "averageCSRScore": null,
+        "totalPages": 3
+      },
+      "pages": 1,
+      "averageMetrics": {
+        "firstContentfulPaint": 99,
+        "largestContentfulPaint": 0,
+        "firstInputDelay": 0,
+        "cumulativeLayoutShift": 0,
+        "speedIndex": 0,
+        "totalBlockingTime": 0
+      }
+    },
+    "react-lighthouse": {
+      "name": "React CSR",
+      "description": "React Client-Side Rendering",
+      "timestamp": "2025-08-08T08:45:41.080Z",
+      "tool": "Lighthouse",
+      "summary": {
+        "averagePerformance": 92,
+        "averageAccessibility": 95,
+        "averageBestPractices": 100,
+        "averageSEO": 82,
+        "averageInteractivity": null,
+        "averageResponsiveness": null,
+        "averageSSRScore": null,
+        "averageCSRScore": null,
+        "totalPages": 3
+      },
+      "pages": 1,
+      "averageMetrics": {
+        "firstContentfulPaint": 1065,
+        "largestContentfulPaint": 1642,
+        "firstInputDelay": 16,
+        "cumulativeLayoutShift": 0,
+        "speedIndex": 1065,
+        "totalBlockingTime": 0
+      }
+    },
+    "react-playwright": {
+      "name": "React CSR",
+      "description": "React Client-Side Rendering",
+      "timestamp": "2025-08-08T08:48:59.473Z",
+      "tool": "Playwright",
+      "summary": {
+        "averagePerformance": 100,
+        "averageAccessibility": null,
+        "averageBestPractices": null,
+        "averageSEO": null,
+        "averageInteractivity": 100,
+        "averageResponsiveness": 100,
+        "averageSSRScore": null,
+        "averageCSRScore": null,
+        "totalPages": 3
+      },
+      "pages": 1,
+      "averageMetrics": {
+        "firstContentfulPaint": 139,
+        "largestContentfulPaint": 0,
+        "firstInputDelay": 0,
+        "cumulativeLayoutShift": 0,
+        "speedIndex": 0,
+        "totalBlockingTime": 0
+      }
+    },
+    "react-sitespeed.io": {
+      "name": "React CSR",
+      "description": "React Client-Side Rendering",
+      "timestamp": "2025-08-08T08:47:19.496Z",
+      "tool": "Sitespeed.io",
+      "summary": {
+        "averagePerformance": 100,
+        "averageAccessibility": null,
+        "averageBestPractices": null,
+        "averageSEO": null,
+        "averageInteractivity": null,
+        "averageResponsiveness": null,
+        "averageSSRScore": 100,
+        "averageCSRScore": 100,
+        "totalPages": 3
+      },
+      "pages": 1,
+      "averageMetrics": {
+        "firstContentfulPaint": 136,
+        "largestContentfulPaint": 0,
+        "firstInputDelay": 0,
+        "cumulativeLayoutShift": 0,
+        "speedIndex": 0,
+        "totalBlockingTime": 0
+      }
+    },
+    "react-webpagetest": {
+      "name": "React CSR",
+      "description": "React Client-Side Rendering",
+      "timestamp": "2025-08-08T08:46:44.675Z",
+      "tool": "WebPageTest",
+      "summary": {
+        "averagePerformance": 100,
+        "averageAccessibility": null,
+        "averageBestPractices": null,
+        "averageSEO": null,
+        "averageInteractivity": null,
+        "averageResponsiveness": null,
+        "averageSSRScore": 100,
+        "averageCSRScore": null,
+        "totalPages": 3
+      },
+      "pages": 1,
+      "averageMetrics": {
+        "firstContentfulPaint": 131,
+        "largestContentfulPaint": 0,
+        "firstInputDelay": 0,
+        "cumulativeLayoutShift": 0,
+        "speedIndex": 0,
+        "totalBlockingTime": 0
+      }
+    }
+  },
+  "summary": {
+    "bestPerformance": {
+      "name": "Angular CSR",
+      "description": "Angular Client-Side Rendering",
+      "timestamp": "2025-08-08T08:48:04.082Z",
+      "tool": "Playwright",
+      "summary": {
+        "averagePerformance": 100,
+        "averageAccessibility": null,
+        "averageBestPractices": null,
+        "averageSEO": null,
+        "averageInteractivity": 100,
+        "averageResponsiveness": 100,
+        "averageSSRScore": null,
+        "averageCSRScore": null,
+        "totalPages": 3
+      },
+      "pages": 1,
+      "averageMetrics": {
+        "firstContentfulPaint": 159,
+        "largestContentfulPaint": 0,
+        "firstInputDelay": 0,
+        "cumulativeLayoutShift": 0,
+        "speedIndex": 0,
+        "totalBlockingTime": 0
+      }
+    },
+    "bestAccessibility": {
+      "name": "Next.js SSR",
+      "description": "Next.js with Server-Side Rendering",
+      "timestamp": "2025-08-08T08:43:44.669Z",
+      "tool": "Lighthouse",
+      "summary": {
+        "averagePerformance": 93,
+        "averageAccessibility": 100,
+        "averageBestPractices": 100,
+        "averageSEO": 90,
+        "averageInteractivity": null,
+        "averageResponsiveness": null,
+        "averageSSRScore": null,
+        "averageCSRScore": null,
+        "totalPages": 3
+      },
+      "pages": 1,
+      "averageMetrics": {
+        "firstContentfulPaint": 317,
+        "largestContentfulPaint": 509,
+        "firstInputDelay": 298,
+        "cumulativeLayoutShift": 0,
+        "speedIndex": 317,
+        "totalBlockingTime": 218
+      }
+    },
+    "bestBestPractices": {
+      "name": "Angular CSR",
+      "description": "Angular Client-Side Rendering",
+      "timestamp": "2025-08-08T08:44:26.699Z",
+      "tool": "Lighthouse",
+      "summary": {
+        "averagePerformance": 80,
+        "averageAccessibility": 97,
+        "averageBestPractices": 100,
+        "averageSEO": 89,
+        "averageInteractivity": null,
+        "averageResponsiveness": null,
+        "averageSSRScore": null,
+        "averageCSRScore": null,
+        "totalPages": 3
+      },
+      "pages": 1,
+      "averageMetrics": {
+        "firstContentfulPaint": 1602,
+        "largestContentfulPaint": 2379,
+        "firstInputDelay": 29,
+        "cumulativeLayoutShift": 0,
+        "speedIndex": 1602,
+        "totalBlockingTime": 0
+      }
+    },
+    "bestSEO": {
+      "name": "Next.js SSR",
+      "description": "Next.js with Server-Side Rendering",
+      "timestamp": "2025-08-08T08:43:44.669Z",
+      "tool": "Lighthouse",
+      "summary": {
+        "averagePerformance": 93,
+        "averageAccessibility": 100,
+        "averageBestPractices": 100,
+        "averageSEO": 90,
+        "averageInteractivity": null,
+        "averageResponsiveness": null,
+        "averageSSRScore": null,
+        "averageCSRScore": null,
+        "totalPages": 3
+      },
+      "pages": 1,
+      "averageMetrics": {
+        "firstContentfulPaint": 317,
+        "largestContentfulPaint": 509,
+        "firstInputDelay": 298,
+        "cumulativeLayoutShift": 0,
+        "speedIndex": 317,
+        "totalBlockingTime": 218
+      }
+    },
+    "overallRanking": [
+      {
+        "name": "Next.js SSR",
+        "tool": "Lighthouse",
+        "averageScore": 96
+      },
+      {
+        "name": "Angular SSR",
+        "tool": "Lighthouse",
+        "averageScore": 94
+      },
+      {
+        "name": "Angular CSR",
+        "tool": "Lighthouse",
+        "averageScore": 92
+      },
+      {
+        "name": "React CSR",
+        "tool": "Lighthouse",
+        "averageScore": 92
+      },
+      {
+        "name": "Angular CSR",
+        "tool": "Playwright",
+        "averageScore": 25
+      },
+      {
+        "name": "Angular CSR",
+        "tool": "Sitespeed.io",
+        "averageScore": 25
+      },
+      {
+        "name": "Angular CSR",
+        "tool": "WebPageTest",
+        "averageScore": 25
+      },
+      {
+        "name": "Angular SSR",
+        "tool": "Playwright",
+        "averageScore": 25
+      },
+      {
+        "name": "Angular SSR",
+        "tool": "Sitespeed.io",
+        "averageScore": 25
+      },
+      {
+        "name": "Angular SSR",
+        "tool": "WebPageTest",
+        "averageScore": 25
+      },
+      {
+        "name": "Next.js SSR",
+        "tool": "Playwright",
+        "averageScore": 25
+      },
+      {
+        "name": "Next.js SSR",
+        "tool": "Sitespeed.io",
+        "averageScore": 25
+      },
+      {
+        "name": "Next.js SSR",
+        "tool": "WebPageTest",
+        "averageScore": 25
+      },
+      {
+        "name": "React CSR",
+        "tool": "Playwright",
+        "averageScore": 25
+      },
+      {
+        "name": "React CSR",
+        "tool": "Sitespeed.io",
+        "averageScore": 25
+      },
+      {
+        "name": "React CSR",
+        "tool": "WebPageTest",
+        "averageScore": 25
+      }
+    ]
+  },
+  "toolSpecificAnalysis": {
+    "Lighthouse": {
+      "totalTests": 4,
+      "averagePerformance": 91,
+      "csrVsSsrComparison": {
+        "csr": {
+          "count": 2,
+          "averagePerformance": 86
+        },
+        "ssr": {
+          "count": 2,
+          "averagePerformance": 97
+        },
+        "improvement": 12
+      },
+      "topMetrics": {
+        "firstContentfulPaint": 867,
+        "largestContentfulPaint": 1253,
+        "firstInputDelay": 90,
+        "cumulativeLayoutShift": 0,
+        "speedIndex": 867,
+        "totalBlockingTime": 54,
+        "timeToFirstByte": 19,
+        "firstMeaningfulPaint": 867,
+        "interactive": 1336,
+        "maxPotentialFID": 90
+      }
+    },
+    "Playwright": {
+      "totalTests": 4,
+      "averagePerformance": 100,
+      "csrVsSsrComparison": {
+        "csr": {
+          "count": 2,
+          "averagePerformance": 100
+        },
+        "ssr": {
+          "count": 2,
+          "averagePerformance": 100
+        },
+        "improvement": 0
+      },
+      "topMetrics": {
+        "firstContentfulPaint": 120,
+        "largestContentfulPaint": 0,
+        "timeToFirstByte": 13,
+        "domContentLoaded": 103,
+        "loadEvent": 220,
+        "firstPaint": 120,
+        "domInteractive": 34,
+        "domComplete": 220
+      }
+    },
+    "Sitespeed.io": {
+      "totalTests": 4,
+      "averagePerformance": 100,
+      "csrVsSsrComparison": {
+        "csr": {
+          "count": 2,
+          "averagePerformance": 100
+        },
+        "ssr": {
+          "count": 2,
+          "averagePerformance": 100
+        },
+        "improvement": 0
+      },
+      "topMetrics": {
+        "firstContentfulPaint": 121,
+        "domContentLoaded": 103,
+        "loadEvent": 217,
+        "firstPaint": 121
+      }
+    },
+    "WebPageTest": {
+      "totalTests": 4,
+      "averagePerformance": 100,
+      "csrVsSsrComparison": {
+        "csr": {
+          "count": 2,
+          "averagePerformance": 100
+        },
+        "ssr": {
+          "count": 2,
+          "averagePerformance": 100
+        },
+        "improvement": 0
+      },
+      "topMetrics": {
+        "firstContentfulPaint": 117,
+        "timeToFirstByte": 12,
+        "domContentLoaded": 0,
+        "loadEvent": 0
+      }
+    }
+  }
+}

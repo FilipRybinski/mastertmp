@@ -1,0 +1,274 @@
+{
+  "metrics": {
+    "http_req_receiving": {
+      "values": {
+        "p(95)": 45765.706444999996,
+        "avg": 7116.5888981343305,
+        "min": 0,
+        "med": 0.51815,
+        "max": 58854.6891,
+        "p(90)": 36698.947080000005
+      },
+      "type": "trend",
+      "contains": "time"
+    },
+    "data_received": {
+      "type": "counter",
+      "contains": "data",
+      "values": {
+        "count": 270778439,
+        "rate": 694300.9038167067
+      }
+    },
+    "vus": {
+      "values": {
+        "value": 36,
+        "min": 1,
+        "max": 39
+      },
+      "type": "gauge",
+      "contains": "default"
+    },
+    "http_reqs": {
+      "contains": "default",
+      "values": {
+        "count": 268,
+        "rate": 0.687176729838809
+      },
+      "type": "counter"
+    },
+    "vus_max": {
+      "type": "gauge",
+      "contains": "default",
+      "values": {
+        "min": 40,
+        "max": 40,
+        "value": 40
+      }
+    },
+    "http_req_sending": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "max": 1.0193,
+        "p(90)": 0,
+        "p(95)": 0,
+        "avg": 0.025213432835820896,
+        "min": 0,
+        "med": 0
+      }
+    },
+    "checks": {
+      "values": {
+        "fails": 53,
+        "rate": 0.6918604651162791,
+        "passes": 119
+      },
+      "type": "rate",
+      "contains": "default"
+    },
+    "http_req_waiting": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "max": 60000.5183,
+        "p(90)": 47455.14399000001,
+        "p(95)": 53702.461974999955,
+        "avg": 18454.95985597015,
+        "min": 0.5079,
+        "med": 13223.47325
+      }
+    },
+    "http_req_duration{expected_response:true}": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "min": 0.5079,
+        "med": 22399.9904,
+        "max": 59504.8965,
+        "p(90)": 47108.26062,
+        "p(95)": 51778.87569,
+        "avg": 22133.10950837209
+      }
+    },
+    "http_req_blocked": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "p(95)": 0.8466749999999998,
+        "avg": 0.15744440298507456,
+        "min": 0,
+        "med": 0,
+        "max": 4.7362,
+        "p(90)": 0.54142
+      }
+    },
+    "http_req_connecting": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "max": 4.7362,
+        "p(90)": 0.5157499999999999,
+        "p(95)": 0.7042949999999994,
+        "avg": 0.14146455223880589,
+        "min": 0,
+        "med": 0
+      }
+    },
+    "group_duration": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "med": 149771.38115,
+        "max": 300825.6861,
+        "p(90)": 294613.20399,
+        "p(95)": 297719.445045,
+        "avg": 149709.47549,
+        "min": 24758.3968
+      }
+    },
+    "iterations": {
+      "type": "counter",
+      "contains": "default",
+      "values": {
+        "count": 10,
+        "rate": 0.025640922755179436
+      }
+    },
+    "data_sent": {
+      "contains": "data",
+      "values": {
+        "count": 26330,
+        "rate": 67.51254961438745
+      },
+      "type": "counter"
+    },
+    "http_req_duration": {
+      "contains": "time",
+      "values": {
+        "p(95)": 56169.36627999997,
+        "avg": 25571.573967537293,
+        "min": 0.5079,
+        "med": 25380.78455,
+        "max": 60000.5183,
+        "p(90)": 51677.72874
+      },
+      "type": "trend"
+    },
+    "http_req_failed": {
+      "contains": "default",
+      "values": {
+        "fails": 215,
+        "rate": 0.19776119402985073,
+        "passes": 53
+      },
+      "type": "rate"
+    },
+    "iteration_duration": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "max": 300825.6861,
+        "p(90)": 294613.20399,
+        "p(95)": 297719.445045,
+        "avg": 149709.47549,
+        "min": 24758.3968,
+        "med": 149771.38115
+      }
+    },
+    "http_req_tls_handshaking": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "avg": 0,
+        "min": 0,
+        "med": 0,
+        "max": 0,
+        "p(90)": 0,
+        "p(95)": 0
+      }
+    }
+  },
+  "root_group": {
+    "name": "",
+    "path": "",
+    "id": "d41d8cd98f00b204e9800998ecf8427e",
+    "groups": [
+      {
+        "checks": [
+          {
+            "id": "6af2bf52203b3150de06958496df41c8",
+            "passes": 44,
+            "fails": 1,
+            "name": "GET / -> 200",
+            "path": "::Angular SSR - browse key pages::GET / -> 200"
+          },
+          {
+            "name": "GET /products -> 200",
+            "path": "::Angular SSR - browse key pages::GET /products -> 200",
+            "id": "16ec4cedcc34f071d707acbe2df3865b",
+            "passes": 7,
+            "fails": 30
+          },
+          {
+            "path": "::Angular SSR - browse key pages::GET /products/table -> 200",
+            "id": "d4e0c78ae96c65b1f2e72ebe5cdfa327",
+            "passes": 13,
+            "fails": 16,
+            "name": "GET /products/table -> 200"
+          },
+          {
+            "name": "GET /product/1 -> 200",
+            "path": "::Angular SSR - browse key pages::GET /product/1 -> 200",
+            "id": "9aa12c950931f4a6d18276d60eb3a01b",
+            "passes": 17,
+            "fails": 5
+          },
+          {
+            "id": "3ed5b3029a5bc1d88ab489a28fdf3480",
+            "passes": 16,
+            "fails": 1,
+            "name": "GET /product/50 -> 200",
+            "path": "::Angular SSR - browse key pages::GET /product/50 -> 200"
+          },
+          {
+            "name": "GET /contact -> 200",
+            "path": "::Angular SSR - browse key pages::GET /contact -> 200",
+            "id": "27ee3871df8c9b0d2ddb20250f725c6c",
+            "passes": 12,
+            "fails": 0
+          },
+          {
+            "name": "GET /about -> 200",
+            "path": "::Angular SSR - browse key pages::GET /about -> 200",
+            "id": "9a31f00189d2a8af82f4b1ab8626341c",
+            "passes": 10,
+            "fails": 0
+          }
+        ],
+        "name": "Angular SSR - browse key pages",
+        "path": "::Angular SSR - browse key pages",
+        "id": "507155ec07f9350ca145f1b9210b056d",
+        "groups": []
+      }
+    ],
+    "checks": []
+  },
+  "options": {
+    "summaryTrendStats": [
+      "avg",
+      "min",
+      "med",
+      "max",
+      "p(90)",
+      "p(95)"
+    ],
+    "summaryTimeUnit": "",
+    "noColor": false
+  },
+  "state": {
+    "isStdOutTTY": true,
+    "isStdErrTTY": true,
+    "testRunDurationMs": 390001.5649
+  }
+}

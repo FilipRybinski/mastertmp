@@ -1,0 +1,505 @@
+{
+  "tool": "playwright",
+  "application": "Angular SSR",
+  "description": "Angular with Server-Side Rendering",
+  "timestamp": "2025-08-20T14:33:50.238Z",
+  "baseUrl": "http://localhost:4000",
+  "pages": {
+    "Home": {
+      "name": "Home",
+      "path": "/",
+      "url": "http://localhost:4000/",
+      "runs": [
+        {
+          "run": 1,
+          "error": "page.goto: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"http://localhost:4000/\", waiting until \"networkidle\"\u001b[22m\n",
+          "performanceScore": 0
+        },
+        {
+          "run": 2,
+          "error": "page.goto: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"http://localhost:4000/\", waiting until \"networkidle\"\u001b[22m\n",
+          "performanceScore": 0
+        },
+        {
+          "run": 3,
+          "error": "page.goto: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"http://localhost:4000/\", waiting until \"networkidle\"\u001b[22m\n",
+          "performanceScore": 0
+        }
+      ]
+    },
+    "Products": {
+      "name": "Products",
+      "path": "/products",
+      "url": "http://localhost:4000/products",
+      "runs": [
+        {
+          "run": 1,
+          "error": "page.goto: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"http://localhost:4000/products\", waiting until \"networkidle\"\u001b[22m\n",
+          "performanceScore": 0
+        },
+        {
+          "run": 2,
+          "error": "page.goto: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"http://localhost:4000/products\", waiting until \"networkidle\"\u001b[22m\n",
+          "performanceScore": 0
+        },
+        {
+          "run": 3,
+          "error": "page.goto: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"http://localhost:4000/products\", waiting until \"networkidle\"\u001b[22m\n",
+          "performanceScore": 0
+        }
+      ]
+    },
+    "Products Table": {
+      "name": "Products Table",
+      "path": "/products/table",
+      "url": "http://localhost:4000/products/table",
+      "runs": [
+        {
+          "run": 1,
+          "error": "page.goto: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"http://localhost:4000/products/table\", waiting until \"networkidle\"\u001b[22m\n",
+          "performanceScore": 0
+        },
+        {
+          "run": 2,
+          "error": "page.goto: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"http://localhost:4000/products/table\", waiting until \"networkidle\"\u001b[22m\n",
+          "performanceScore": 0
+        },
+        {
+          "run": 3,
+          "error": "page.goto: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"http://localhost:4000/products/table\", waiting until \"networkidle\"\u001b[22m\n",
+          "performanceScore": 0
+        }
+      ]
+    },
+    "Product Detail (id=1)": {
+      "name": "Product Detail (id=1)",
+      "path": "/product/1",
+      "url": "http://localhost:4000/product/1",
+      "runs": [
+        {
+          "run": 1,
+          "error": "page.goto: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"http://localhost:4000/product/1\", waiting until \"networkidle\"\u001b[22m\n",
+          "performanceScore": 0
+        },
+        {
+          "run": 2,
+          "error": "page.goto: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"http://localhost:4000/product/1\", waiting until \"networkidle\"\u001b[22m\n",
+          "performanceScore": 0
+        },
+        {
+          "run": 3,
+          "error": "page.goto: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"http://localhost:4000/product/1\", waiting until \"networkidle\"\u001b[22m\n",
+          "performanceScore": 0
+        }
+      ]
+    },
+    "Product Detail (id=50)": {
+      "name": "Product Detail (id=50)",
+      "path": "/product/50",
+      "url": "http://localhost:4000/product/50",
+      "runs": [
+        {
+          "run": 1,
+          "error": "page.goto: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"http://localhost:4000/product/50\", waiting until \"networkidle\"\u001b[22m\n",
+          "performanceScore": 0
+        },
+        {
+          "run": 2,
+          "error": "page.goto: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"http://localhost:4000/product/50\", waiting until \"networkidle\"\u001b[22m\n",
+          "performanceScore": 0
+        },
+        {
+          "run": 3,
+          "error": "page.goto: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"http://localhost:4000/product/50\", waiting until \"networkidle\"\u001b[22m\n",
+          "performanceScore": 0
+        }
+      ]
+    },
+    "Product Detail (id=100)": {
+      "name": "Product Detail (id=100)",
+      "path": "/product/100",
+      "url": "http://localhost:4000/product/100",
+      "runs": [
+        {
+          "run": 1,
+          "error": "page.goto: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"http://localhost:4000/product/100\", waiting until \"networkidle\"\u001b[22m\n",
+          "performanceScore": 0
+        },
+        {
+          "run": 2,
+          "error": "page.goto: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"http://localhost:4000/product/100\", waiting until \"networkidle\"\u001b[22m\n",
+          "performanceScore": 0
+        },
+        {
+          "run": 3,
+          "error": "page.goto: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"http://localhost:4000/product/100\", waiting until \"networkidle\"\u001b[22m\n",
+          "performanceScore": 0
+        }
+      ]
+    },
+    "Product Detail (id=150)": {
+      "name": "Product Detail (id=150)",
+      "path": "/product/150",
+      "url": "http://localhost:4000/product/150",
+      "runs": [
+        {
+          "run": 1,
+          "error": "page.goto: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"http://localhost:4000/product/150\", waiting until \"networkidle\"\u001b[22m\n",
+          "performanceScore": 0
+        },
+        {
+          "run": 2,
+          "error": "page.goto: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"http://localhost:4000/product/150\", waiting until \"networkidle\"\u001b[22m\n",
+          "performanceScore": 0
+        },
+        {
+          "run": 3,
+          "error": "page.goto: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"http://localhost:4000/product/150\", waiting until \"networkidle\"\u001b[22m\n",
+          "performanceScore": 0
+        }
+      ]
+    },
+    "Product Detail (id=200)": {
+      "name": "Product Detail (id=200)",
+      "path": "/product/200",
+      "url": "http://localhost:4000/product/200",
+      "runs": [
+        {
+          "run": 1,
+          "error": "page.goto: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"http://localhost:4000/product/200\", waiting until \"networkidle\"\u001b[22m\n",
+          "performanceScore": 0
+        },
+        {
+          "run": 2,
+          "error": "page.goto: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"http://localhost:4000/product/200\", waiting until \"networkidle\"\u001b[22m\n",
+          "performanceScore": 0
+        },
+        {
+          "run": 3,
+          "error": "page.goto: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"http://localhost:4000/product/200\", waiting until \"networkidle\"\u001b[22m\n",
+          "performanceScore": 0
+        }
+      ]
+    },
+    "Contact": {
+      "name": "Contact",
+      "path": "/contact",
+      "url": "http://localhost:4000/contact",
+      "runs": [
+        {
+          "run": 1,
+          "performanceMetrics": {
+            "domContentLoaded": 16834.09999999404,
+            "loadComplete": 16836.79999999702,
+            "firstPaint": 8236,
+            "firstContentfulPaint": 8236,
+            "largestContentfulPaint": 0,
+            "domInteractive": 8223.79999999702,
+            "domComplete": 16836.79999999702,
+            "loadEventStart": 16836.79999999702,
+            "loadEventEnd": 16836.79999999702,
+            "responseStart": 8175.70000000298,
+            "requestStart": 1651.9000000059605
+          },
+          "interactivityMetrics": {
+            "buttonClickTime": 36,
+            "hasInteractiveElements": true
+          },
+          "responsivenessMetrics": {
+            "viewports": [
+              {
+                "viewport": "1920x1080",
+                "isResponsive": true,
+                "width": 1920,
+                "height": 1080
+              },
+              {
+                "viewport": "1366x768",
+                "isResponsive": true,
+                "width": 1366,
+                "height": 768
+              },
+              {
+                "viewport": "768x1024",
+                "isResponsive": true,
+                "width": 768,
+                "height": 1024
+              },
+              {
+                "viewport": "375x667",
+                "isResponsive": true,
+                "width": 375,
+                "height": 667
+              }
+            ],
+            "responsiveScore": 100
+          },
+          "performanceScore": 55
+        },
+        {
+          "run": 2,
+          "performanceMetrics": {
+            "domContentLoaded": 122.20000000298023,
+            "loadComplete": 122.5,
+            "firstPaint": 72,
+            "firstContentfulPaint": 72,
+            "largestContentfulPaint": 0,
+            "domInteractive": 18.799999997019768,
+            "domComplete": 122.5,
+            "loadEventStart": 122.5,
+            "loadEventEnd": 122.5,
+            "responseStart": 6.0999999940395355,
+            "requestStart": 4.5
+          },
+          "interactivityMetrics": {
+            "buttonClickTime": 29,
+            "hasInteractiveElements": true
+          },
+          "responsivenessMetrics": {
+            "viewports": [
+              {
+                "viewport": "1920x1080",
+                "isResponsive": true,
+                "width": 1920,
+                "height": 1080
+              },
+              {
+                "viewport": "1366x768",
+                "isResponsive": true,
+                "width": 1366,
+                "height": 768
+              },
+              {
+                "viewport": "768x1024",
+                "isResponsive": true,
+                "width": 768,
+                "height": 1024
+              },
+              {
+                "viewport": "375x667",
+                "isResponsive": true,
+                "width": 375,
+                "height": 667
+              }
+            ],
+            "responsiveScore": 100
+          },
+          "performanceScore": 100
+        },
+        {
+          "run": 3,
+          "performanceMetrics": {
+            "domContentLoaded": 122.59999999403954,
+            "loadComplete": 122.8999999910593,
+            "firstPaint": 76,
+            "firstContentfulPaint": 76,
+            "largestContentfulPaint": 0,
+            "domInteractive": 18.399999991059303,
+            "domComplete": 122.79999999701977,
+            "loadEventStart": 122.8999999910593,
+            "loadEventEnd": 122.8999999910593,
+            "responseStart": 6,
+            "requestStart": 4.5999999940395355
+          },
+          "interactivityMetrics": {
+            "buttonClickTime": 36,
+            "hasInteractiveElements": true
+          },
+          "responsivenessMetrics": {
+            "viewports": [
+              {
+                "viewport": "1920x1080",
+                "isResponsive": true,
+                "width": 1920,
+                "height": 1080
+              },
+              {
+                "viewport": "1366x768",
+                "isResponsive": true,
+                "width": 1366,
+                "height": 768
+              },
+              {
+                "viewport": "768x1024",
+                "isResponsive": true,
+                "width": 768,
+                "height": 1024
+              },
+              {
+                "viewport": "375x667",
+                "isResponsive": true,
+                "width": 375,
+                "height": 667
+              }
+            ],
+            "responsiveScore": 100
+          },
+          "performanceScore": 100
+        }
+      ]
+    },
+    "About": {
+      "name": "About",
+      "path": "/about",
+      "url": "http://localhost:4000/about",
+      "runs": [
+        {
+          "run": 1,
+          "performanceMetrics": {
+            "domContentLoaded": 160.79999999701977,
+            "loadComplete": 161.1000000089407,
+            "firstPaint": 108,
+            "firstContentfulPaint": 108,
+            "largestContentfulPaint": 0,
+            "domInteractive": 99.90000000596046,
+            "domComplete": 161,
+            "loadEventStart": 161.1000000089407,
+            "loadEventEnd": 161.1000000089407,
+            "responseStart": 43.79999999701977,
+            "requestStart": 3.7999999970197678
+          },
+          "interactivityMetrics": {
+            "buttonClickTime": 0,
+            "hasInteractiveElements": false
+          },
+          "responsivenessMetrics": {
+            "viewports": [
+              {
+                "viewport": "1920x1080",
+                "isResponsive": true,
+                "width": 1920,
+                "height": 1080
+              },
+              {
+                "viewport": "1366x768",
+                "isResponsive": true,
+                "width": 1366,
+                "height": 768
+              },
+              {
+                "viewport": "768x1024",
+                "isResponsive": true,
+                "width": 768,
+                "height": 1024
+              },
+              {
+                "viewport": "375x667",
+                "isResponsive": true,
+                "width": 375,
+                "height": 667
+              }
+            ],
+            "responsiveScore": 100
+          },
+          "performanceScore": 100
+        },
+        {
+          "run": 2,
+          "performanceMetrics": {
+            "domContentLoaded": 121.1000000089407,
+            "loadComplete": 121.40000000596046,
+            "firstPaint": 68,
+            "firstContentfulPaint": 68,
+            "largestContentfulPaint": 0,
+            "domInteractive": 60,
+            "domComplete": 121.30000001192093,
+            "loadEventStart": 121.40000000596046,
+            "loadEventEnd": 121.40000000596046,
+            "responseStart": 5.600000008940697,
+            "requestStart": 3.9000000059604645
+          },
+          "interactivityMetrics": {
+            "buttonClickTime": 0,
+            "hasInteractiveElements": false
+          },
+          "responsivenessMetrics": {
+            "viewports": [
+              {
+                "viewport": "1920x1080",
+                "isResponsive": true,
+                "width": 1920,
+                "height": 1080
+              },
+              {
+                "viewport": "1366x768",
+                "isResponsive": true,
+                "width": 1366,
+                "height": 768
+              },
+              {
+                "viewport": "768x1024",
+                "isResponsive": true,
+                "width": 768,
+                "height": 1024
+              },
+              {
+                "viewport": "375x667",
+                "isResponsive": true,
+                "width": 375,
+                "height": 667
+              }
+            ],
+            "responsiveScore": 100
+          },
+          "performanceScore": 100
+        },
+        {
+          "run": 3,
+          "performanceMetrics": {
+            "domContentLoaded": 120.79999999701977,
+            "loadComplete": 121.1000000089407,
+            "firstPaint": 68,
+            "firstContentfulPaint": 68,
+            "largestContentfulPaint": 0,
+            "domInteractive": 16.700000002980232,
+            "domComplete": 121,
+            "loadEventStart": 121,
+            "loadEventEnd": 121.1000000089407,
+            "responseStart": 5.700000002980232,
+            "requestStart": 4
+          },
+          "interactivityMetrics": {
+            "buttonClickTime": 0,
+            "hasInteractiveElements": false
+          },
+          "responsivenessMetrics": {
+            "viewports": [
+              {
+                "viewport": "1920x1080",
+                "isResponsive": true,
+                "width": 1920,
+                "height": 1080
+              },
+              {
+                "viewport": "1366x768",
+                "isResponsive": true,
+                "width": 1366,
+                "height": 768
+              },
+              {
+                "viewport": "768x1024",
+                "isResponsive": true,
+                "width": 768,
+                "height": 1024
+              },
+              {
+                "viewport": "375x667",
+                "isResponsive": true,
+                "width": 375,
+                "height": 667
+              }
+            ],
+            "responsiveScore": 100
+          },
+          "performanceScore": 100
+        }
+      ]
+    }
+  },
+  "summary": {
+    "averagePerformance": 92.5,
+    "averageInteractivity": 16.833333333333332,
+    "averageResponsiveness": 100,
+    "totalPages": 6
+  }
+}

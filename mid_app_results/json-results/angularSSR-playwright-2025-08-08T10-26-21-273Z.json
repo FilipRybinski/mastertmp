@@ -1,0 +1,1232 @@
+{
+  "tool": "playwright",
+  "application": "Angular SSR",
+  "description": "Angular with Server-Side Rendering",
+  "timestamp": "2025-08-08T10:33:11.564Z",
+  "baseUrl": "http://localhost:4000",
+  "pages": {
+    "Home": {
+      "name": "Home",
+      "path": "/",
+      "url": "http://localhost:4000/",
+      "runs": [
+        {
+          "run": 1,
+          "timestamp": "2025-08-08T10:33:23.102Z",
+          "scores": {
+            "performance": 100,
+            "accessibility": null,
+            "bestPractices": null,
+            "seo": null
+          },
+          "metrics": {
+            "firstContentfulPaint": 408,
+            "largestContentfulPaint": 0,
+            "firstInputDelay": null,
+            "cumulativeLayoutShift": null,
+            "speedIndex": null,
+            "totalBlockingTime": null,
+            "timeToFirstByte": 325.19999999925494,
+            "firstMeaningfulPaint": null,
+            "interactive": null,
+            "maxPotentialFID": null,
+            "domContentLoaded": 458.2000000011176,
+            "loadEvent": 825.7000000011176,
+            "firstPaint": 408,
+            "domInteractive": 399.6000000014901,
+            "domComplete": 825.6000000014901
+          },
+          "interactivity": {
+            "clickResponseMs": 0.5,
+            "scrollMs": 0.09999999962747097,
+            "inputResponseMs": 0.2999999988824129,
+            "animationFps": 60
+          },
+          "responsiveness": {
+            "1920x1080": {
+              "loadTimeMs": 49.80000000074506,
+              "layoutShift": 0
+            },
+            "1366x768": {
+              "loadTimeMs": 45.79999999888241,
+              "layoutShift": 0
+            },
+            "768x1024": {
+              "loadTimeMs": 47.5,
+              "layoutShift": 0
+            },
+            "375x667": {
+              "loadTimeMs": 44.5,
+              "layoutShift": 0
+            }
+          },
+          "ssr": {
+            "serverResponseTimeMs": null,
+            "timeToFirstByteMs": 325.19999999925494,
+            "renderBlockingResources": null,
+            "initialHtmlBytes": null,
+            "jsExecutionTimeMs": null,
+            "domManipulationTimeMs": null,
+            "bundleBytes": null
+          },
+          "tool": {
+            "name": "playwright",
+            "version": null,
+            "userAgent": null
+          }
+        },
+        {
+          "run": 2,
+          "timestamp": "2025-08-08T10:33:37.241Z",
+          "scores": {
+            "performance": 100,
+            "accessibility": null,
+            "bestPractices": null,
+            "seo": null
+          },
+          "metrics": {
+            "firstContentfulPaint": 396,
+            "largestContentfulPaint": 0,
+            "firstInputDelay": null,
+            "cumulativeLayoutShift": null,
+            "speedIndex": null,
+            "totalBlockingTime": null,
+            "timeToFirstByte": 314.30000000074506,
+            "firstMeaningfulPaint": null,
+            "interactive": null,
+            "maxPotentialFID": null,
+            "domContentLoaded": 441.59999999962747,
+            "loadEvent": 799.4000000003725,
+            "firstPaint": 396,
+            "domInteractive": 386,
+            "domComplete": 799.3000000007451
+          },
+          "interactivity": {
+            "clickResponseMs": 0.30000000074505806,
+            "scrollMs": 0.09999999962747097,
+            "inputResponseMs": 0.09999999962747097,
+            "animationFps": 61
+          },
+          "responsiveness": {
+            "1920x1080": {
+              "loadTimeMs": 50.19999999925494,
+              "layoutShift": 0
+            },
+            "1366x768": {
+              "loadTimeMs": 46.59999999962747,
+              "layoutShift": 0
+            },
+            "768x1024": {
+              "loadTimeMs": 46.79999999888241,
+              "layoutShift": 0
+            },
+            "375x667": {
+              "loadTimeMs": 48.30000000074506,
+              "layoutShift": 0
+            }
+          },
+          "ssr": {
+            "serverResponseTimeMs": null,
+            "timeToFirstByteMs": 314.30000000074506,
+            "renderBlockingResources": null,
+            "initialHtmlBytes": null,
+            "jsExecutionTimeMs": null,
+            "domManipulationTimeMs": null,
+            "bundleBytes": null
+          },
+          "tool": {
+            "name": "playwright",
+            "version": null,
+            "userAgent": null
+          }
+        },
+        {
+          "run": 3,
+          "timestamp": "2025-08-08T10:33:50.793Z",
+          "scores": {
+            "performance": 100,
+            "accessibility": null,
+            "bestPractices": null,
+            "seo": null
+          },
+          "metrics": {
+            "firstContentfulPaint": 408,
+            "largestContentfulPaint": 0,
+            "firstInputDelay": null,
+            "cumulativeLayoutShift": null,
+            "speedIndex": null,
+            "totalBlockingTime": null,
+            "timeToFirstByte": 317.5,
+            "firstMeaningfulPaint": null,
+            "interactive": null,
+            "maxPotentialFID": null,
+            "domContentLoaded": 462.2000000011176,
+            "loadEvent": 799.1000000014901,
+            "firstPaint": 408,
+            "domInteractive": 398.30000000074506,
+            "domComplete": 799
+          },
+          "interactivity": {
+            "clickResponseMs": 0.40000000037252903,
+            "scrollMs": 0,
+            "inputResponseMs": 0.2000000011175871,
+            "animationFps": 60
+          },
+          "responsiveness": {
+            "1920x1080": {
+              "loadTimeMs": 54.09999999962747,
+              "layoutShift": 0
+            },
+            "1366x768": {
+              "loadTimeMs": 50.69999999925494,
+              "layoutShift": 0
+            },
+            "768x1024": {
+              "loadTimeMs": 51.79999999888241,
+              "layoutShift": 0
+            },
+            "375x667": {
+              "loadTimeMs": 47.90000000037253,
+              "layoutShift": 0
+            }
+          },
+          "ssr": {
+            "serverResponseTimeMs": null,
+            "timeToFirstByteMs": 317.5,
+            "renderBlockingResources": null,
+            "initialHtmlBytes": null,
+            "jsExecutionTimeMs": null,
+            "domManipulationTimeMs": null,
+            "bundleBytes": null
+          },
+          "tool": {
+            "name": "playwright",
+            "version": null,
+            "userAgent": null
+          }
+        }
+      ]
+    },
+    "Products": {
+      "name": "Products",
+      "path": "/products",
+      "url": "http://localhost:4000/products",
+      "runs": [
+        {
+          "run": 1,
+          "timestamp": "2025-08-08T10:34:03.543Z",
+          "scores": {
+            "performance": 100,
+            "accessibility": null,
+            "bestPractices": null,
+            "seo": null
+          },
+          "metrics": {
+            "firstContentfulPaint": 76,
+            "largestContentfulPaint": 0,
+            "firstInputDelay": null,
+            "cumulativeLayoutShift": null,
+            "speedIndex": null,
+            "totalBlockingTime": null,
+            "timeToFirstByte": 1.400000000372529,
+            "firstMeaningfulPaint": null,
+            "interactive": null,
+            "maxPotentialFID": null,
+            "domContentLoaded": 127.09999999962747,
+            "loadEvent": 127.59999999962747,
+            "firstPaint": 76,
+            "domInteractive": 67.19999999925494,
+            "domComplete": 127.5
+          },
+          "interactivity": {
+            "clickResponseMs": 0.2000000011175871,
+            "scrollMs": 0,
+            "inputResponseMs": 0.09999999962747097,
+            "animationFps": 61
+          },
+          "responsiveness": {
+            "1920x1080": {
+              "loadTimeMs": 53,
+              "layoutShift": 0
+            },
+            "1366x768": {
+              "loadTimeMs": 47.70000000111759,
+              "layoutShift": 0
+            },
+            "768x1024": {
+              "loadTimeMs": 46.899999998509884,
+              "layoutShift": 0
+            },
+            "375x667": {
+              "loadTimeMs": 44,
+              "layoutShift": 0
+            }
+          },
+          "ssr": {
+            "serverResponseTimeMs": null,
+            "timeToFirstByteMs": 1.400000000372529,
+            "renderBlockingResources": null,
+            "initialHtmlBytes": null,
+            "jsExecutionTimeMs": null,
+            "domManipulationTimeMs": null,
+            "bundleBytes": null
+          },
+          "tool": {
+            "name": "playwright",
+            "version": null,
+            "userAgent": null
+          }
+        },
+        {
+          "run": 2,
+          "timestamp": "2025-08-08T10:34:16.989Z",
+          "scores": {
+            "performance": 100,
+            "accessibility": null,
+            "bestPractices": null,
+            "seo": null
+          },
+          "metrics": {
+            "firstContentfulPaint": 80,
+            "largestContentfulPaint": 0,
+            "firstInputDelay": null,
+            "cumulativeLayoutShift": null,
+            "speedIndex": null,
+            "totalBlockingTime": null,
+            "timeToFirstByte": 1.300000000745058,
+            "firstMeaningfulPaint": null,
+            "interactive": null,
+            "maxPotentialFID": null,
+            "domContentLoaded": 122.79999999888241,
+            "loadEvent": 123.29999999888241,
+            "firstPaint": 80,
+            "domInteractive": 16.799999998882413,
+            "domComplete": 123.29999999888241
+          },
+          "interactivity": {
+            "clickResponseMs": 0.2000000011175871,
+            "scrollMs": 0,
+            "inputResponseMs": 0.09999999962747097,
+            "animationFps": 61
+          },
+          "responsiveness": {
+            "1920x1080": {
+              "loadTimeMs": 48.70000000111759,
+              "layoutShift": 0
+            },
+            "1366x768": {
+              "loadTimeMs": 47.40000000037253,
+              "layoutShift": 0
+            },
+            "768x1024": {
+              "loadTimeMs": 47.09999999962747,
+              "layoutShift": 0
+            },
+            "375x667": {
+              "loadTimeMs": 44.19999999925494,
+              "layoutShift": 0
+            }
+          },
+          "ssr": {
+            "serverResponseTimeMs": null,
+            "timeToFirstByteMs": 1.300000000745058,
+            "renderBlockingResources": null,
+            "initialHtmlBytes": null,
+            "jsExecutionTimeMs": null,
+            "domManipulationTimeMs": null,
+            "bundleBytes": null
+          },
+          "tool": {
+            "name": "playwright",
+            "version": null,
+            "userAgent": null
+          }
+        },
+        {
+          "run": 3,
+          "timestamp": "2025-08-08T10:34:30.482Z",
+          "scores": {
+            "performance": 100,
+            "accessibility": null,
+            "bestPractices": null,
+            "seo": null
+          },
+          "metrics": {
+            "firstContentfulPaint": 72,
+            "largestContentfulPaint": 0,
+            "firstInputDelay": null,
+            "cumulativeLayoutShift": null,
+            "speedIndex": null,
+            "totalBlockingTime": null,
+            "timeToFirstByte": 1.400000000372529,
+            "firstMeaningfulPaint": null,
+            "interactive": null,
+            "maxPotentialFID": null,
+            "domContentLoaded": 120.5,
+            "loadEvent": 120.90000000037253,
+            "firstPaint": 72,
+            "domInteractive": 16,
+            "domComplete": 120.90000000037253
+          },
+          "interactivity": {
+            "clickResponseMs": 0.30000000074505806,
+            "scrollMs": 0,
+            "inputResponseMs": 0.10000000149011612,
+            "animationFps": 60
+          },
+          "responsiveness": {
+            "1920x1080": {
+              "loadTimeMs": 49.59999999962747,
+              "layoutShift": 0
+            },
+            "1366x768": {
+              "loadTimeMs": 47.69999999925494,
+              "layoutShift": 0
+            },
+            "768x1024": {
+              "loadTimeMs": 47.100000001490116,
+              "layoutShift": 0
+            },
+            "375x667": {
+              "loadTimeMs": 43.30000000074506,
+              "layoutShift": 0
+            }
+          },
+          "ssr": {
+            "serverResponseTimeMs": null,
+            "timeToFirstByteMs": 1.400000000372529,
+            "renderBlockingResources": null,
+            "initialHtmlBytes": null,
+            "jsExecutionTimeMs": null,
+            "domManipulationTimeMs": null,
+            "bundleBytes": null
+          },
+          "tool": {
+            "name": "playwright",
+            "version": null,
+            "userAgent": null
+          }
+        }
+      ]
+    },
+    "Products Table": {
+      "name": "Products Table",
+      "path": "/products/table",
+      "url": "http://localhost:4000/products/table",
+      "runs": [
+        {
+          "run": 1,
+          "timestamp": "2025-08-08T10:34:39.680Z",
+          "scores": {
+            "performance": 100,
+            "accessibility": null,
+            "bestPractices": null,
+            "seo": null
+          },
+          "metrics": {
+            "firstContentfulPaint": 64,
+            "largestContentfulPaint": 0,
+            "firstInputDelay": null,
+            "cumulativeLayoutShift": null,
+            "speedIndex": null,
+            "totalBlockingTime": null,
+            "timeToFirstByte": 1.599999999627471,
+            "firstMeaningfulPaint": null,
+            "interactive": null,
+            "maxPotentialFID": null,
+            "domContentLoaded": 111.59999999962747,
+            "loadEvent": 111.70000000111759,
+            "firstPaint": 64,
+            "domInteractive": 56.90000000037253,
+            "domComplete": 111.70000000111759
+          },
+          "interactivity": {
+            "clickResponseMs": 0.2000000011175871,
+            "scrollMs": 0,
+            "inputResponseMs": 0.09999999962747097,
+            "animationFps": 60
+          },
+          "responsiveness": {
+            "1920x1080": {
+              "loadTimeMs": 47.59999999962747,
+              "layoutShift": 0
+            },
+            "1366x768": {
+              "loadTimeMs": 43.29999999888241,
+              "layoutShift": 0
+            },
+            "768x1024": {
+              "loadTimeMs": 44.5,
+              "layoutShift": 0
+            },
+            "375x667": {
+              "loadTimeMs": 43.90000000037253,
+              "layoutShift": 0
+            }
+          },
+          "ssr": {
+            "serverResponseTimeMs": null,
+            "timeToFirstByteMs": 1.599999999627471,
+            "renderBlockingResources": null,
+            "initialHtmlBytes": null,
+            "jsExecutionTimeMs": null,
+            "domManipulationTimeMs": null,
+            "bundleBytes": null
+          },
+          "tool": {
+            "name": "playwright",
+            "version": null,
+            "userAgent": null
+          }
+        },
+        {
+          "run": 2,
+          "timestamp": "2025-08-08T10:34:50.929Z",
+          "scores": {
+            "performance": 100,
+            "accessibility": null,
+            "bestPractices": null,
+            "seo": null
+          },
+          "metrics": {
+            "firstContentfulPaint": 112,
+            "largestContentfulPaint": 0,
+            "firstInputDelay": null,
+            "cumulativeLayoutShift": null,
+            "speedIndex": null,
+            "totalBlockingTime": null,
+            "timeToFirstByte": 14,
+            "firstMeaningfulPaint": null,
+            "interactive": null,
+            "maxPotentialFID": null,
+            "domContentLoaded": 127.69999999925494,
+            "loadEvent": 130.39999999850988,
+            "firstPaint": 112,
+            "domInteractive": 29.199999999254942,
+            "domComplete": 130.39999999850988
+          },
+          "interactivity": {
+            "clickResponseMs": 0.30000000074505806,
+            "scrollMs": 0.10000000149011612,
+            "inputResponseMs": 0.30000000074505806,
+            "animationFps": 61
+          },
+          "responsiveness": {
+            "1920x1080": {
+              "loadTimeMs": 47.69999999925494,
+              "layoutShift": 0
+            },
+            "1366x768": {
+              "loadTimeMs": 43,
+              "layoutShift": 0
+            },
+            "768x1024": {
+              "loadTimeMs": 44.40000000037253,
+              "layoutShift": 0
+            },
+            "375x667": {
+              "loadTimeMs": 42.19999999925494,
+              "layoutShift": 0
+            }
+          },
+          "ssr": {
+            "serverResponseTimeMs": null,
+            "timeToFirstByteMs": 14,
+            "renderBlockingResources": null,
+            "initialHtmlBytes": null,
+            "jsExecutionTimeMs": null,
+            "domManipulationTimeMs": null,
+            "bundleBytes": null
+          },
+          "tool": {
+            "name": "playwright",
+            "version": null,
+            "userAgent": null
+          }
+        },
+        {
+          "run": 3,
+          "timestamp": "2025-08-08T10:35:02.144Z",
+          "scores": {
+            "performance": 100,
+            "accessibility": null,
+            "bestPractices": null,
+            "seo": null
+          },
+          "metrics": {
+            "firstContentfulPaint": 68,
+            "largestContentfulPaint": 0,
+            "firstInputDelay": null,
+            "cumulativeLayoutShift": null,
+            "speedIndex": null,
+            "totalBlockingTime": null,
+            "timeToFirstByte": 2,
+            "firstMeaningfulPaint": null,
+            "interactive": null,
+            "maxPotentialFID": null,
+            "domContentLoaded": 116.59999999962747,
+            "loadEvent": 116.69999999925494,
+            "firstPaint": 68,
+            "domInteractive": 60.09999999962747,
+            "domComplete": 116.69999999925494
+          },
+          "interactivity": {
+            "clickResponseMs": 0.2000000011175871,
+            "scrollMs": 0.09999999962747097,
+            "inputResponseMs": 0.19999999925494194,
+            "animationFps": 60
+          },
+          "responsiveness": {
+            "1920x1080": {
+              "loadTimeMs": 47.19999999925494,
+              "layoutShift": 0
+            },
+            "1366x768": {
+              "loadTimeMs": 43.40000000037253,
+              "layoutShift": 0
+            },
+            "768x1024": {
+              "loadTimeMs": 44.5,
+              "layoutShift": 0
+            },
+            "375x667": {
+              "loadTimeMs": 43,
+              "layoutShift": 0
+            }
+          },
+          "ssr": {
+            "serverResponseTimeMs": null,
+            "timeToFirstByteMs": 2,
+            "renderBlockingResources": null,
+            "initialHtmlBytes": null,
+            "jsExecutionTimeMs": null,
+            "domManipulationTimeMs": null,
+            "bundleBytes": null
+          },
+          "tool": {
+            "name": "playwright",
+            "version": null,
+            "userAgent": null
+          }
+        }
+      ]
+    },
+    "Product Detail (id=1)": {
+      "name": "Product Detail (id=1)",
+      "path": "/product/1",
+      "url": "http://localhost:4000/product/1",
+      "runs": [
+        {
+          "run": 1,
+          "timestamp": "2025-08-08T10:35:13.007Z",
+          "scores": {
+            "performance": 100,
+            "accessibility": null,
+            "bestPractices": null,
+            "seo": null
+          },
+          "metrics": {
+            "firstContentfulPaint": 436,
+            "largestContentfulPaint": 0,
+            "firstInputDelay": null,
+            "cumulativeLayoutShift": null,
+            "speedIndex": null,
+            "totalBlockingTime": null,
+            "timeToFirstByte": 361.09999999962747,
+            "firstMeaningfulPaint": null,
+            "interactive": null,
+            "maxPotentialFID": null,
+            "domContentLoaded": 481.7000000011176,
+            "loadEvent": 710.3000000007451,
+            "firstPaint": 436,
+            "domInteractive": 372,
+            "domComplete": 710.3000000007451
+          },
+          "interactivity": {
+            "clickResponseMs": 0.2000000011175871,
+            "scrollMs": 0.09999999962747097,
+            "inputResponseMs": 0.09999999962747097,
+            "animationFps": 61
+          },
+          "responsiveness": {
+            "1920x1080": {
+              "loadTimeMs": 644.2999999988824,
+              "layoutShift": 0
+            },
+            "1366x768": {
+              "loadTimeMs": 612.5999999996275,
+              "layoutShift": 0
+            },
+            "768x1024": {
+              "loadTimeMs": 608,
+              "layoutShift": 0
+            },
+            "375x667": {
+              "loadTimeMs": 614.5,
+              "layoutShift": 0
+            }
+          },
+          "ssr": {
+            "serverResponseTimeMs": null,
+            "timeToFirstByteMs": 361.09999999962747,
+            "renderBlockingResources": null,
+            "initialHtmlBytes": null,
+            "jsExecutionTimeMs": null,
+            "domManipulationTimeMs": null,
+            "bundleBytes": null
+          },
+          "tool": {
+            "name": "playwright",
+            "version": null,
+            "userAgent": null
+          }
+        },
+        {
+          "run": 2,
+          "timestamp": "2025-08-08T10:35:25.758Z",
+          "scores": {
+            "performance": 100,
+            "accessibility": null,
+            "bestPractices": null,
+            "seo": null
+          },
+          "metrics": {
+            "firstContentfulPaint": 388,
+            "largestContentfulPaint": 0,
+            "firstInputDelay": null,
+            "cumulativeLayoutShift": null,
+            "speedIndex": null,
+            "totalBlockingTime": null,
+            "timeToFirstByte": 315.30000000074506,
+            "firstMeaningfulPaint": null,
+            "interactive": null,
+            "maxPotentialFID": null,
+            "domContentLoaded": 432.7000000011176,
+            "loadEvent": 623.9000000003725,
+            "firstPaint": 388,
+            "domInteractive": 327.30000000074506,
+            "domComplete": 623.9000000003725
+          },
+          "interactivity": {
+            "clickResponseMs": 0.30000000074505806,
+            "scrollMs": 0.09999999962747097,
+            "inputResponseMs": 0.30000000074505806,
+            "animationFps": 61
+          },
+          "responsiveness": {
+            "1920x1080": {
+              "loadTimeMs": 615.1999999992549,
+              "layoutShift": 0
+            },
+            "1366x768": {
+              "loadTimeMs": 601.1999999992549,
+              "layoutShift": 0
+            },
+            "768x1024": {
+              "loadTimeMs": 608.7999999988824,
+              "layoutShift": 0
+            },
+            "375x667": {
+              "loadTimeMs": 624.5999999996275,
+              "layoutShift": 0
+            }
+          },
+          "ssr": {
+            "serverResponseTimeMs": null,
+            "timeToFirstByteMs": 315.30000000074506,
+            "renderBlockingResources": null,
+            "initialHtmlBytes": null,
+            "jsExecutionTimeMs": null,
+            "domManipulationTimeMs": null,
+            "bundleBytes": null
+          },
+          "tool": {
+            "name": "playwright",
+            "version": null,
+            "userAgent": null
+          }
+        },
+        {
+          "run": 3,
+          "timestamp": "2025-08-08T10:35:38.472Z",
+          "scores": {
+            "performance": 100,
+            "accessibility": null,
+            "bestPractices": null,
+            "seo": null
+          },
+          "metrics": {
+            "firstContentfulPaint": 368,
+            "largestContentfulPaint": 0,
+            "firstInputDelay": null,
+            "cumulativeLayoutShift": null,
+            "speedIndex": null,
+            "totalBlockingTime": null,
+            "timeToFirstByte": 294.30000000074506,
+            "firstMeaningfulPaint": null,
+            "interactive": null,
+            "maxPotentialFID": null,
+            "domContentLoaded": 414.69999999925494,
+            "loadEvent": 608.5999999996275,
+            "firstPaint": 368,
+            "domInteractive": 309.30000000074506,
+            "domComplete": 608.5
+          },
+          "interactivity": {
+            "clickResponseMs": 0.30000000074505806,
+            "scrollMs": 0,
+            "inputResponseMs": 0.09999999962747097,
+            "animationFps": 61
+          },
+          "responsiveness": {
+            "1920x1080": {
+              "loadTimeMs": 605.5999999996275,
+              "layoutShift": 0
+            },
+            "1366x768": {
+              "loadTimeMs": 615.0999999996275,
+              "layoutShift": 0
+            },
+            "768x1024": {
+              "loadTimeMs": 612,
+              "layoutShift": 0
+            },
+            "375x667": {
+              "loadTimeMs": 602.6000000014901,
+              "layoutShift": 0
+            }
+          },
+          "ssr": {
+            "serverResponseTimeMs": null,
+            "timeToFirstByteMs": 294.30000000074506,
+            "renderBlockingResources": null,
+            "initialHtmlBytes": null,
+            "jsExecutionTimeMs": null,
+            "domManipulationTimeMs": null,
+            "bundleBytes": null
+          },
+          "tool": {
+            "name": "playwright",
+            "version": null,
+            "userAgent": null
+          }
+        }
+      ]
+    },
+    "Contact": {
+      "name": "Contact",
+      "path": "/contact",
+      "url": "http://localhost:4000/contact",
+      "runs": [
+        {
+          "run": 1,
+          "timestamp": "2025-08-08T10:35:46.224Z",
+          "scores": {
+            "performance": 100,
+            "accessibility": null,
+            "bestPractices": null,
+            "seo": null
+          },
+          "metrics": {
+            "firstContentfulPaint": 64,
+            "largestContentfulPaint": 0,
+            "firstInputDelay": null,
+            "cumulativeLayoutShift": null,
+            "speedIndex": null,
+            "totalBlockingTime": null,
+            "timeToFirstByte": 1.699999999254942,
+            "firstMeaningfulPaint": null,
+            "interactive": null,
+            "maxPotentialFID": null,
+            "domContentLoaded": 109.30000000074506,
+            "loadEvent": 109.5,
+            "firstPaint": 64,
+            "domInteractive": 15.300000000745058,
+            "domComplete": 109.40000000037253
+          },
+          "interactivity": {
+            "clickResponseMs": 0.09999999962747097,
+            "scrollMs": 0,
+            "inputResponseMs": 0,
+            "animationFps": 60
+          },
+          "responsiveness": {
+            "1920x1080": {
+              "loadTimeMs": 47.40000000037253,
+              "layoutShift": 0
+            },
+            "1366x768": {
+              "loadTimeMs": 43.40000000037253,
+              "layoutShift": 0
+            },
+            "768x1024": {
+              "loadTimeMs": 43.69999999925494,
+              "layoutShift": 0
+            },
+            "375x667": {
+              "loadTimeMs": 42.59999999962747,
+              "layoutShift": 0
+            }
+          },
+          "ssr": {
+            "serverResponseTimeMs": null,
+            "timeToFirstByteMs": 1.699999999254942,
+            "renderBlockingResources": null,
+            "initialHtmlBytes": null,
+            "jsExecutionTimeMs": null,
+            "domManipulationTimeMs": null,
+            "bundleBytes": null
+          },
+          "tool": {
+            "name": "playwright",
+            "version": null,
+            "userAgent": null
+          }
+        },
+        {
+          "run": 2,
+          "timestamp": "2025-08-08T10:35:55.987Z",
+          "scores": {
+            "performance": 100,
+            "accessibility": null,
+            "bestPractices": null,
+            "seo": null
+          },
+          "metrics": {
+            "firstContentfulPaint": 64,
+            "largestContentfulPaint": 0,
+            "firstInputDelay": null,
+            "cumulativeLayoutShift": null,
+            "speedIndex": null,
+            "totalBlockingTime": null,
+            "timeToFirstByte": 1.3999999985098839,
+            "firstMeaningfulPaint": null,
+            "interactive": null,
+            "maxPotentialFID": null,
+            "domContentLoaded": 111.69999999925494,
+            "loadEvent": 111.90000000037253,
+            "firstPaint": 64,
+            "domInteractive": 55.59999999962747,
+            "domComplete": 111.90000000037253
+          },
+          "interactivity": {
+            "clickResponseMs": 0.09999999962747097,
+            "scrollMs": 0.09999999962747097,
+            "inputResponseMs": 0.09999999962747097,
+            "animationFps": 60
+          },
+          "responsiveness": {
+            "1920x1080": {
+              "loadTimeMs": 48.59999999962747,
+              "layoutShift": 0
+            },
+            "1366x768": {
+              "loadTimeMs": 42.79999999888241,
+              "layoutShift": 0
+            },
+            "768x1024": {
+              "loadTimeMs": 45.30000000074506,
+              "layoutShift": 0
+            },
+            "375x667": {
+              "loadTimeMs": 42.40000000037253,
+              "layoutShift": 0
+            }
+          },
+          "ssr": {
+            "serverResponseTimeMs": null,
+            "timeToFirstByteMs": 1.3999999985098839,
+            "renderBlockingResources": null,
+            "initialHtmlBytes": null,
+            "jsExecutionTimeMs": null,
+            "domManipulationTimeMs": null,
+            "bundleBytes": null
+          },
+          "tool": {
+            "name": "playwright",
+            "version": null,
+            "userAgent": null
+          }
+        },
+        {
+          "run": 3,
+          "timestamp": "2025-08-08T10:36:05.786Z",
+          "scores": {
+            "performance": 100,
+            "accessibility": null,
+            "bestPractices": null,
+            "seo": null
+          },
+          "metrics": {
+            "firstContentfulPaint": 68,
+            "largestContentfulPaint": 0,
+            "firstInputDelay": null,
+            "cumulativeLayoutShift": null,
+            "speedIndex": null,
+            "totalBlockingTime": null,
+            "timeToFirstByte": 1.599999999627471,
+            "firstMeaningfulPaint": null,
+            "interactive": null,
+            "maxPotentialFID": null,
+            "domContentLoaded": 113.5,
+            "loadEvent": 113.80000000074506,
+            "firstPaint": 68,
+            "domInteractive": 56.600000001490116,
+            "domComplete": 113.60000000149012
+          },
+          "interactivity": {
+            "clickResponseMs": 0.09999999962747097,
+            "scrollMs": 0,
+            "inputResponseMs": 0.09999999962747097,
+            "animationFps": 61
+          },
+          "responsiveness": {
+            "1920x1080": {
+              "loadTimeMs": 67.19999999925494,
+              "layoutShift": 0
+            },
+            "1366x768": {
+              "loadTimeMs": 44,
+              "layoutShift": 0
+            },
+            "768x1024": {
+              "loadTimeMs": 44.40000000037253,
+              "layoutShift": 0
+            },
+            "375x667": {
+              "loadTimeMs": 42.09999999962747,
+              "layoutShift": 0
+            }
+          },
+          "ssr": {
+            "serverResponseTimeMs": null,
+            "timeToFirstByteMs": 1.599999999627471,
+            "renderBlockingResources": null,
+            "initialHtmlBytes": null,
+            "jsExecutionTimeMs": null,
+            "domManipulationTimeMs": null,
+            "bundleBytes": null
+          },
+          "tool": {
+            "name": "playwright",
+            "version": null,
+            "userAgent": null
+          }
+        }
+      ]
+    },
+    "About": {
+      "name": "About",
+      "path": "/about",
+      "url": "http://localhost:4000/about",
+      "runs": [
+        {
+          "run": 1,
+          "timestamp": "2025-08-08T10:36:13.532Z",
+          "scores": {
+            "performance": 100,
+            "accessibility": null,
+            "bestPractices": null,
+            "seo": null
+          },
+          "metrics": {
+            "firstContentfulPaint": 64,
+            "largestContentfulPaint": 0,
+            "firstInputDelay": null,
+            "cumulativeLayoutShift": null,
+            "speedIndex": null,
+            "totalBlockingTime": null,
+            "timeToFirstByte": 1.400000000372529,
+            "firstMeaningfulPaint": null,
+            "interactive": null,
+            "maxPotentialFID": null,
+            "domContentLoaded": 107.69999999925494,
+            "loadEvent": 109.90000000037253,
+            "firstPaint": 64,
+            "domInteractive": 13.5,
+            "domComplete": 109.90000000037253
+          },
+          "interactivity": {
+            "clickResponseMs": 0.19999999925494194,
+            "scrollMs": 0,
+            "inputResponseMs": 0.19999999925494194,
+            "animationFps": 61
+          },
+          "responsiveness": {
+            "1920x1080": {
+              "loadTimeMs": 44.70000000111759,
+              "layoutShift": 0
+            },
+            "1366x768": {
+              "loadTimeMs": 41,
+              "layoutShift": 0
+            },
+            "768x1024": {
+              "loadTimeMs": 43.30000000074506,
+              "layoutShift": 0
+            },
+            "375x667": {
+              "loadTimeMs": 41.5,
+              "layoutShift": 0
+            }
+          },
+          "ssr": {
+            "serverResponseTimeMs": null,
+            "timeToFirstByteMs": 1.400000000372529,
+            "renderBlockingResources": null,
+            "initialHtmlBytes": null,
+            "jsExecutionTimeMs": null,
+            "domManipulationTimeMs": null,
+            "bundleBytes": null
+          },
+          "tool": {
+            "name": "playwright",
+            "version": null,
+            "userAgent": null
+          }
+        },
+        {
+          "run": 2,
+          "timestamp": "2025-08-08T10:36:23.308Z",
+          "scores": {
+            "performance": 100,
+            "accessibility": null,
+            "bestPractices": null,
+            "seo": null
+          },
+          "metrics": {
+            "firstContentfulPaint": 64,
+            "largestContentfulPaint": 0,
+            "firstInputDelay": null,
+            "cumulativeLayoutShift": null,
+            "speedIndex": null,
+            "totalBlockingTime": null,
+            "timeToFirstByte": 1.299999998882413,
+            "firstMeaningfulPaint": null,
+            "interactive": null,
+            "maxPotentialFID": null,
+            "domContentLoaded": 108.90000000037253,
+            "loadEvent": 109.19999999925494,
+            "firstPaint": 64,
+            "domInteractive": 14.400000000372529,
+            "domComplete": 109.09999999962747
+          },
+          "interactivity": {
+            "clickResponseMs": 0.09999999962747097,
+            "scrollMs": 0,
+            "inputResponseMs": 0.19999999925494194,
+            "animationFps": 60
+          },
+          "responsiveness": {
+            "1920x1080": {
+              "loadTimeMs": 45.20000000111759,
+              "layoutShift": 0
+            },
+            "1366x768": {
+              "loadTimeMs": 41.09999999962747,
+              "layoutShift": 0
+            },
+            "768x1024": {
+              "loadTimeMs": 41.19999999925494,
+              "layoutShift": 0
+            },
+            "375x667": {
+              "loadTimeMs": 40.69999999925494,
+              "layoutShift": 0
+            }
+          },
+          "ssr": {
+            "serverResponseTimeMs": null,
+            "timeToFirstByteMs": 1.299999998882413,
+            "renderBlockingResources": null,
+            "initialHtmlBytes": null,
+            "jsExecutionTimeMs": null,
+            "domManipulationTimeMs": null,
+            "bundleBytes": null
+          },
+          "tool": {
+            "name": "playwright",
+            "version": null,
+            "userAgent": null
+          }
+        },
+        {
+          "run": 3,
+          "timestamp": "2025-08-08T10:36:33.088Z",
+          "scores": {
+            "performance": 100,
+            "accessibility": null,
+            "bestPractices": null,
+            "seo": null
+          },
+          "metrics": {
+            "firstContentfulPaint": 64,
+            "largestContentfulPaint": 0,
+            "firstInputDelay": null,
+            "cumulativeLayoutShift": null,
+            "speedIndex": null,
+            "totalBlockingTime": null,
+            "timeToFirstByte": 1.400000000372529,
+            "firstMeaningfulPaint": null,
+            "interactive": null,
+            "maxPotentialFID": null,
+            "domContentLoaded": 111.40000000037253,
+            "loadEvent": 111.59999999962747,
+            "firstPaint": 64,
+            "domInteractive": 14.300000000745058,
+            "domComplete": 111.59999999962747
+          },
+          "interactivity": {
+            "clickResponseMs": 0.19999999925494194,
+            "scrollMs": 0,
+            "inputResponseMs": 0.19999999925494194,
+            "animationFps": 61
+          },
+          "responsiveness": {
+            "1920x1080": {
+              "loadTimeMs": 44.59999999962747,
+              "layoutShift": 0
+            },
+            "1366x768": {
+              "loadTimeMs": 42.30000000074506,
+              "layoutShift": 0
+            },
+            "768x1024": {
+              "loadTimeMs": 41.40000000037253,
+              "layoutShift": 0
+            },
+            "375x667": {
+              "loadTimeMs": 40.59999999962747,
+              "layoutShift": 0
+            }
+          },
+          "ssr": {
+            "serverResponseTimeMs": null,
+            "timeToFirstByteMs": 1.400000000372529,
+            "renderBlockingResources": null,
+            "initialHtmlBytes": null,
+            "jsExecutionTimeMs": null,
+            "domManipulationTimeMs": null,
+            "bundleBytes": null
+          },
+          "tool": {
+            "name": "playwright",
+            "version": null,
+            "userAgent": null
+          }
+        }
+      ]
+    }
+  },
+  "summary": {
+    "averagePerformance": 100,
+    "averageAccessibility": null,
+    "averageBestPractices": null,
+    "averageSEO": null,
+    "averageInteractivity": 100,
+    "averageResponsiveness": 100,
+    "averageSSRScore": null,
+    "averageCSRScore": null,
+    "totalPages": 18
+  }
+}

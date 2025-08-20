@@ -1,0 +1,313 @@
+
+      <!DOCTYPE html>
+      <html lang="pl">
+      <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Raport Wydajności - CSR vs SSR | Angular vs React</title>
+        
+      <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        
+        body {
+          font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+          line-height: 1.6;
+          color: #333;
+          background: #f5f5f5;
+        }
+        
+        .container {
+          max-width: 1400px;
+          margin: 0 auto;
+          padding: 20px;
+          background: white;
+          box-shadow: 0 0 20px rgba(0,0,0,0.1);
+        }
+        
+        .header {
+          text-align: center;
+          padding: 30px 0;
+          background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+          color: white;
+          border-radius: 10px;
+          margin-bottom: 30px;
+        }
+        
+        .header h1 {
+          font-size: 2.5em;
+          margin-bottom: 10px;
+        }
+        
+        .header p {
+          font-size: 1.2em;
+          opacity: 0.9;
+        }
+        
+        .tool-section {
+          margin-bottom: 30px;
+          padding: 20px;
+          border-radius: 10px;
+          border-left: 5px solid;
+        }
+        
+        .lighthouse { border-left-color: #4285F4; background: #f8f9ff; }
+        .playwright { border-left-color: #34A853; background: #f0fff4; }
+        .load-testing { border-left-color: #FBBC05; background: #fffbf0; }
+        .bundle-analysis { border-left-color: #EA4335; background: #fff5f5; }
+        
+        .tool-section h3 {
+          color: #2c3e50;
+          margin-bottom: 20px;
+          font-size: 1.5em;
+        }
+        
+        .page-section {
+          margin: 15px 0;
+          padding: 15px;
+          background: white;
+          border-radius: 8px;
+          box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        
+        .page-section h4 {
+          color: #34495e;
+          margin-bottom: 15px;
+          border-bottom: 2px solid #ecf0f1;
+          padding-bottom: 5px;
+        }
+        
+        .scores-grid, .metrics-grid {
+          display: grid;
+          grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+          gap: 15px;
+          margin: 15px 0;
+        }
+        
+        .score-item, .metric-item {
+          padding: 10px;
+          background: #ecf0f1;
+          border-radius: 5px;
+          text-align: center;
+          font-weight: bold;
+        }
+        
+        .score-item.performance { background: #d5f4e6; color: #27ae60; }
+        .score-item.accessibility { background: #d6eaf8; color: #3498db; }
+        .score-item.best-practices { background: #fdeaa7; color: #f39c12; }
+        .score-item.seo { background: #fadbd8; color: #e74c3c; }
+        
+        .performance-score {
+          text-align: center;
+          font-size: 1.2em;
+          font-weight: bold;
+          color: #27ae60;
+          background: #d5f4e6;
+          padding: 15px;
+          border-radius: 8px;
+          margin: 15px 0;
+        }
+        
+        .bundle-comparison {
+          margin: 20px 0;
+        }
+        
+        .rendering-group {
+          margin: 20px 0;
+          padding: 20px;
+          background: white;
+          border-radius: 8px;
+          box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        
+        .rendering-group h4 {
+          color: #2c3e50;
+          margin-bottom: 15px;
+          font-size: 1.3em;
+        }
+        
+        .bundle-grid {
+          display: grid;
+          grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+          gap: 20px;
+        }
+        
+        .bundle-item {
+          padding: 15px;
+          border-radius: 8px;
+          border-left: 4px solid;
+        }
+        
+        .bundle-item.csr { border-left-color: #FF6B6B; background: #fff5f5; }
+        .bundle-item.ssr { border-left-color: #4ECDC4; background: #f0fffd; }
+        
+        .bundle-item h5 {
+          color: #2c3e50;
+          margin-bottom: 10px;
+          font-size: 1.1em;
+        }
+        
+        .bundle-size {
+          font-weight: bold;
+          font-size: 1.1em;
+          margin-bottom: 10px;
+          color: #34495e;
+        }
+        
+        .breakdown {
+          font-size: 0.9em;
+          color: #7f8c8d;
+        }
+        
+        .breakdown div {
+          margin: 3px 0;
+        }
+        
+        .comparison-summary {
+          margin: 20px 0;
+          padding: 20px;
+          background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+          color: white;
+          border-radius: 8px;
+        }
+        
+        .comparison-stats {
+          display: grid;
+          grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+          gap: 15px;
+          margin-top: 15px;
+        }
+        
+        .stat-item {
+          background: rgba(255,255,255,0.2);
+          padding: 10px;
+          border-radius: 5px;
+          text-align: center;
+          font-weight: bold;
+        }
+        
+        .charts-section {
+          margin: 30px 0;
+          padding: 20px;
+          background: #f8f9fa;
+          border-radius: 10px;
+        }
+        
+        .charts-grid {
+          display: grid;
+          grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+          gap: 20px;
+          margin-top: 20px;
+        }
+        
+        .chart-item {
+          background: white;
+          padding: 15px;
+          border-radius: 8px;
+          box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        
+        .chart-item h4 {
+          color: #2c3e50;
+          margin-bottom: 15px;
+          text-align: center;
+        }
+        
+        .chart-image {
+          width: 100%;
+          height: auto;
+          border-radius: 5px;
+        }
+        
+        .summary-section {
+          margin: 30px 0;
+          padding: 20px;
+          background: #e8f4fd;
+          border-radius: 10px;
+          border-left: 5px solid #3498db;
+        }
+        
+        .summary-stats, .applications-list, .thesis-coverage {
+          margin: 20px 0;
+        }
+        
+        .summary-stats h4, .applications-list h4, .thesis-coverage h4 {
+          color: #2c3e50;
+          margin-bottom: 15px;
+          font-size: 1.2em;
+        }
+        
+        .stat-item {
+          background: white;
+          padding: 10px;
+          border-radius: 5px;
+          margin: 5px 0;
+          box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+        }
+        
+        .app-item {
+          background: white;
+          padding: 10px;
+          border-radius: 5px;
+          margin: 5px 0;
+          box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+        }
+        
+        .coverage-list {
+          display: grid;
+          grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+          gap: 10px;
+        }
+        
+        .coverage-item {
+          background: white;
+          padding: 10px;
+          border-radius: 5px;
+          box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+          font-weight: bold;
+          color: #27ae60;
+        }
+        
+        .footer {
+          text-align: center;
+          padding: 30px 0;
+          color: #7f8c8d;
+          border-top: 1px solid #ecf0f1;
+          margin-top: 30px;
+        }
+        
+        @media (max-width: 768px) {
+          .container { padding: 10px; }
+          .header h1 { font-size: 2em; }
+          .scores-grid, .metrics-grid { grid-template-columns: 1fr; }
+          .bundle-grid { grid-template-columns: 1fr; }
+          .charts-grid { grid-template-columns: 1fr; }
+          .comparison-stats { grid-template-columns: 1fr; }
+          .coverage-list { grid-template-columns: 1fr; }
+        }
+      </style>
+    
+      </head>
+      <body>
+        <div class="container">
+          <div class="header">
+            <h1>🎯 Raport Wydajności Front-end Frameworks</h1>
+            <p>Porównanie CSR vs SSR oraz Angular vs React dla pracy magisterskiej</p>
+            <p><strong>Data generowania:</strong> 21.08.2025, 00:17:32</p>
+          </div>
+          
+          <div class="summary-section"><h3>📋 Podsumowanie wyników</h3><div class="summary-stats"><h4>Statystyki testów:</h4><div class="stat-item">Liczba testowanych aplikacji: 4</div><div class="stat-item">Liczba narzędzi testowych: 2</div><div class="stat-item">Liczba plików wyników: 8</div></div><div class="applications-list"><h4>Testowane aplikacje:</h4><div class="app-item"><strong>Angular CSR</strong> - Angular (CSR)</div><div class="app-item"><strong>Angular SSR</strong> - Angular (SSR)</div><div class="app-item"><strong>Next.js SSR</strong> - Next.js (SSR)</div><div class="app-item"><strong>React CSR</strong> - React (CSR)</div></div><div class="thesis-coverage"><h4>🎯 Pokrycie wymagań pracy magisterskiej:</h4><div class="coverage-list"><div class="coverage-item">✅ Wielkość aplikacji CSR - Bundle analysis + Lighthouse</div><div class="coverage-item">✅ Wielkość aplikacji SSR - Bundle analysis + Playwright</div><div class="coverage-item">✅ Czas renderowania CSR - Lighthouse + Playwright</div><div class="coverage-item">✅ Czas renderowania SSR - Playwright + Load testing</div><div class="coverage-item">✅ Czas odpowiedzi serwera - Playwright + Artillery/k6</div><div class="coverage-item">✅ Wydajność pod obciążeniem - Artillery + k6</div></div></div></div>
+          
+          <div class="charts-section"><h3>📊 Wykresy analizy</h3><p>Poniżej znajdują się wygenerowane wykresy pokazujące różnice między CSR vs SSR oraz Angular vs React:</p><div class="charts-grid"></div></div>
+          
+          
+          
+          <div class="tool-section bundle-analysis"><h3>📦 Bundle Analysis - Analiza rozmiaru aplikacji</h3><div class="bundle-comparison"><div class="rendering-group"><h4>🖥️ Aplikacje CSR (Client-Side Rendering)</h4><div class="bundle-grid"><div class="bundle-item csr"><h5>React</h5><div class="bundle-size">Rozmiar całkowity: 0.4873809814453125 MB</div><div class="breakdown"><div>JavaScript: undefined MB (undefined%)</div><div>CSS: undefined MB (undefined%)</div><div>HTML: undefined MB (undefined%)</div><div>Inne: undefined MB (undefined%)</div></div></div><div class="bundle-item csr"><h5>Angular</h5><div class="bundle-size">Rozmiar całkowity: 0.5775928497314453 MB</div><div class="breakdown"><div>JavaScript: undefined MB (undefined%)</div><div>CSS: undefined MB (undefined%)</div><div>HTML: undefined MB (undefined%)</div><div>Inne: undefined MB (undefined%)</div></div></div></div></div><div class="rendering-group"><h4>🖥️ Aplikacje SSR (Server-Side Rendering)</h4><div class="bundle-grid"><div class="bundle-item ssr"><h5>Next.js</h5><div class="bundle-size">Rozmiar całkowity: 116.63740730285645 MB</div><div class="breakdown"><div>JavaScript: undefined MB (undefined%)</div><div>CSS: undefined MB (undefined%)</div><div>HTML: undefined MB (undefined%)</div><div>Inne: undefined MB (undefined%)</div></div></div><div class="bundle-item ssr"><h5>Angular SSR</h5><div class="bundle-size">Rozmiar całkowity: 7.143507957458496 MB</div><div class="breakdown"><div>JavaScript: undefined MB (undefined%)</div><div>CSS: undefined MB (undefined%)</div><div>HTML: undefined MB (undefined%)</div><div>Inne: undefined MB (undefined%)</div></div></div></div></div><div class="comparison-summary"><h4>📊 Porównanie CSR vs SSR</h4><div class="comparison-stats"><div class="stat-item">Średni rozmiar CSR: 0.53 MB</div><div class="stat-item">Średni rozmiar SSR: 61.89 MB</div><div class="stat-item">Różnica: 61.36 MB</div><div class="stat-item">Procentowo: 99.1%</div></div></div></div></div>
+          
+          <div class="footer">
+            <p>Raport wygenerowany automatycznie przez system testowy</p>
+            <p>Wykresy i analizy pokrywają wszystkie wymagania pracy magisterskiej</p>
+          </div>
+        </div>
+      </body>
+      </html>
+    

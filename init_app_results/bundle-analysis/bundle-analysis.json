@@ -1,0 +1,210 @@
+[
+  {
+    "application": "Next.js",
+    "type": "SSR",
+    "timestamp": "2025-08-08T08:49:44.909Z",
+    "totalSize": 84411495,
+    "totalSizeKB": 82433,
+    "totalSizeMB": 80.5,
+    "fileAnalysis": {
+      "totalFiles": 71,
+      "extensions": {
+        ".json": {
+          "count": 14,
+          "sizeBytes": 2440,
+          "sizeKB": 2,
+          "sizeMB": 0
+        },
+        "no-extension": {
+          "count": 4,
+          "sizeBytes": 258472,
+          "sizeKB": 252,
+          "sizeMB": 0.25
+        },
+        ".gz": {
+          "count": 10,
+          "sizeBytes": 21877906,
+          "sizeKB": 21365,
+          "sizeMB": 20.86
+        },
+        ".old": {
+          "count": 2,
+          "sizeBytes": 190249,
+          "sizeKB": 186,
+          "sizeMB": 0.18
+        },
+        ".pack": {
+          "count": 6,
+          "sizeBytes": 47074756,
+          "sizeKB": 45971,
+          "sizeMB": 44.89
+        },
+        ".js": {
+          "count": 24,
+          "sizeBytes": 14868545,
+          "sizeKB": 14520,
+          "sizeMB": 14.18
+        },
+        ".css": {
+          "count": 2,
+          "sizeBytes": 10618,
+          "sizeKB": 10,
+          "sizeMB": 0.01
+        },
+        ".woff2": {
+          "count": 6,
+          "sizeBytes": 115256,
+          "sizeKB": 113,
+          "sizeMB": 0.11
+        },
+        ".ts": {
+          "count": 3,
+          "sizeBytes": 13253,
+          "sizeKB": 13,
+          "sizeMB": 0.01
+        }
+      }
+    }
+  },
+  {
+    "application": "React",
+    "type": "CSR",
+    "timestamp": "2025-08-08T08:49:44.912Z",
+    "totalSize": 195526,
+    "totalSizeKB": 191,
+    "totalSizeMB": 0.19,
+    "fileAnalysis": {
+      "totalFiles": 5,
+      "extensions": {
+        ".js": {
+          "count": 1,
+          "sizeBytes": 188054,
+          "sizeKB": 184,
+          "sizeMB": 0.18
+        },
+        ".css": {
+          "count": 1,
+          "sizeBytes": 1385,
+          "sizeKB": 1,
+          "sizeMB": 0
+        },
+        ".svg": {
+          "count": 2,
+          "sizeBytes": 5623,
+          "sizeKB": 5,
+          "sizeMB": 0.01
+        },
+        ".html": {
+          "count": 1,
+          "sizeBytes": 464,
+          "sizeKB": 0,
+          "sizeMB": 0
+        }
+      }
+    }
+  },
+  {
+    "application": "Angular",
+    "type": "CSR",
+    "timestamp": "2025-08-08T08:49:44.915Z",
+    "totalSize": 276593,
+    "totalSizeKB": 270,
+    "totalSizeMB": 0.26,
+    "fileAnalysis": {
+      "totalFiles": 7,
+      "extensions": {
+        ".txt": {
+          "count": 1,
+          "sizeBytes": 18174,
+          "sizeKB": 18,
+          "sizeMB": 0.02
+        },
+        ".ico": {
+          "count": 1,
+          "sizeBytes": 15086,
+          "sizeKB": 15,
+          "sizeMB": 0.01
+        },
+        ".html": {
+          "count": 1,
+          "sizeBytes": 493,
+          "sizeKB": 0,
+          "sizeMB": 0
+        },
+        ".js": {
+          "count": 2,
+          "sizeBytes": 242822,
+          "sizeKB": 237,
+          "sizeMB": 0.23
+        },
+        ".css": {
+          "count": 1,
+          "sizeBytes": 0,
+          "sizeKB": 0,
+          "sizeMB": 0
+        },
+        ".json": {
+          "count": 1,
+          "sizeBytes": 18,
+          "sizeKB": 0,
+          "sizeMB": 0
+        }
+      }
+    }
+  },
+  {
+    "application": "Angular SSR",
+    "type": "SSR",
+    "timestamp": "2025-08-08T08:49:44.921Z",
+    "totalSize": 2235942,
+    "totalSizeKB": 2184,
+    "totalSizeMB": 2.13,
+    "fileAnalysis": {
+      "totalFiles": 20,
+      "extensions": {
+        ".txt": {
+          "count": 1,
+          "sizeBytes": 105455,
+          "sizeKB": 103,
+          "sizeMB": 0.1
+        },
+        ".ico": {
+          "count": 1,
+          "sizeBytes": 15086,
+          "sizeKB": 15,
+          "sizeMB": 0.01
+        },
+        ".html": {
+          "count": 3,
+          "sizeBytes": 22365,
+          "sizeKB": 22,
+          "sizeMB": 0.02
+        },
+        ".js": {
+          "count": 2,
+          "sizeBytes": 278401,
+          "sizeKB": 272,
+          "sizeMB": 0.27
+        },
+        ".css": {
+          "count": 1,
+          "sizeBytes": 0,
+          "sizeKB": 0,
+          "sizeMB": 0
+        },
+        ".json": {
+          "count": 1,
+          "sizeBytes": 33,
+          "sizeKB": 0,
+          "sizeMB": 0
+        },
+        ".mjs": {
+          "count": 11,
+          "sizeBytes": 1814602,
+          "sizeKB": 1772,
+          "sizeMB": 1.73
+        }
+      }
+    }
+  }
+]

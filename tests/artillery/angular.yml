@@ -1,0 +1,55 @@
+config:
+  target: "http://localhost:4200"
+  phases:
+    - duration: 60
+      arrivalRate: 5
+      name: Warm-up
+    - duration: 120
+      arrivalRate: 20
+      name: Ramp
+    - duration: 180
+      arrivalRate: 40
+      name: Sustained load
+  defaults:
+    headers:
+      accept: "text/html,application/json"
+  plugins:
+    ensure: {}
+scenarios:
+  - name: Angular CSR - browse key pages
+    flow:
+      - get:
+          url: "/"
+          expect:
+            - statusCode: 200
+      - think: 1
+      - get:
+          url: "/products"
+          expect:
+            - statusCode: 200
+      - think: 1
+      - get:
+          url: "/products/table"
+          expect:
+            - statusCode: 200
+      - think: 1
+      - get:
+          url: "/product/1"
+          expect:
+            - statusCode: 200
+      - think: 1
+      - get:
+          url: "/product/50"
+          expect:
+            - statusCode: 200
+      - think: 1
+      - get:
+          url: "/contact"
+          expect:
+            - statusCode: 200
+      - think: 1
+      - get:
+          url: "/about"
+          expect:
+            - statusCode: 200
+
