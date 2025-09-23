@@ -1,0 +1,415 @@
+{
+  "aggregate": {
+    "counters": {
+      "vusers.created_by_name.Angular SSR - basic functionality": 750,
+      "vusers.created": 750,
+      "http.requests": 751,
+      "http.codes.200": 1,
+      "http.responses": 1,
+      "http.downloaded_bytes": 1716670,
+      "plugins.metrics-by-endpoint./home.codes.200": 1,
+      "plugins.metrics-by-endpoint./home.errors.ETIMEDOUT": 408,
+      "errors.ETIMEDOUT": 409,
+      "vusers.failed": 750,
+      "plugins.metrics-by-endpoint./products.errors.ETIMEDOUT": 1,
+      "plugins.metrics-by-endpoint./home.errors.ECONNREFUSED": 341,
+      "errors.ECONNREFUSED": 341
+    },
+    "rates": {
+      "http.request_rate": 10
+    },
+    "firstCounterAt": 1756670522308,
+    "firstHistogramAt": 1756670529228,
+    "lastCounterAt": 1756670611881,
+    "lastHistogramAt": 1756670529252,
+    "firstMetricAt": 1756670522308,
+    "lastMetricAt": 1756670611881,
+    "period": 1756670610000,
+    "summaries": {
+      "http.response_time": {
+        "min": 6892,
+        "max": 6892,
+        "count": 1,
+        "mean": 6892,
+        "p50": 6838,
+        "median": 6838,
+        "p75": 6838,
+        "p90": 6838,
+        "p95": 6838,
+        "p99": 6838,
+        "p999": 6838
+      },
+      "http.response_time.2xx": {
+        "min": 6892,
+        "max": 6892,
+        "count": 1,
+        "mean": 6892,
+        "p50": 6838,
+        "median": 6838,
+        "p75": 6838,
+        "p90": 6838,
+        "p95": 6838,
+        "p99": 6838,
+        "p999": 6838
+      },
+      "plugins.metrics-by-endpoint.response_time./home": {
+        "min": 6892,
+        "max": 6892,
+        "count": 1,
+        "mean": 6892,
+        "p50": 6838,
+        "median": 6838,
+        "p75": 6838,
+        "p90": 6838,
+        "p95": 6838,
+        "p99": 6838,
+        "p999": 6838
+      }
+    },
+    "histograms": {
+      "http.response_time": {
+        "min": 6892,
+        "max": 6892,
+        "count": 1,
+        "mean": 6892,
+        "p50": 6838,
+        "median": 6838,
+        "p75": 6838,
+        "p90": 6838,
+        "p95": 6838,
+        "p99": 6838,
+        "p999": 6838
+      },
+      "http.response_time.2xx": {
+        "min": 6892,
+        "max": 6892,
+        "count": 1,
+        "mean": 6892,
+        "p50": 6838,
+        "median": 6838,
+        "p75": 6838,
+        "p90": 6838,
+        "p95": 6838,
+        "p99": 6838,
+        "p999": 6838
+      },
+      "plugins.metrics-by-endpoint.response_time./home": {
+        "min": 6892,
+        "max": 6892,
+        "count": 1,
+        "mean": 6892,
+        "p50": 6838,
+        "median": 6838,
+        "p75": 6838,
+        "p90": 6838,
+        "p95": 6838,
+        "p99": 6838,
+        "p999": 6838
+      }
+    }
+  },
+  "intermediate": [
+    {
+      "counters": {
+        "vusers.created_by_name.Angular SSR - basic functionality": 40,
+        "vusers.created": 40,
+        "http.requests": 40,
+        "http.codes.200": 1,
+        "http.responses": 1,
+        "http.downloaded_bytes": 1716670,
+        "plugins.metrics-by-endpoint./home.codes.200": 1
+      },
+      "rates": {
+        "http.request_rate": 5
+      },
+      "http.request_rate": null,
+      "firstCounterAt": 1756670522308,
+      "firstHistogramAt": 1756670529228,
+      "lastCounterAt": 1756670529557,
+      "lastHistogramAt": 1756670529252,
+      "firstMetricAt": 1756670522308,
+      "lastMetricAt": 1756670529557,
+      "period": "1756670520000",
+      "summaries": {
+        "http.response_time": {
+          "min": 6892,
+          "max": 6892,
+          "count": 1,
+          "mean": 6892,
+          "p50": 6838,
+          "median": 6838,
+          "p75": 6838,
+          "p90": 6838,
+          "p95": 6838,
+          "p99": 6838,
+          "p999": 6838
+        },
+        "http.response_time.2xx": {
+          "min": 6892,
+          "max": 6892,
+          "count": 1,
+          "mean": 6892,
+          "p50": 6838,
+          "median": 6838,
+          "p75": 6838,
+          "p90": 6838,
+          "p95": 6838,
+          "p99": 6838,
+          "p999": 6838
+        },
+        "plugins.metrics-by-endpoint.response_time./home": {
+          "min": 6892,
+          "max": 6892,
+          "count": 1,
+          "mean": 6892,
+          "p50": 6838,
+          "median": 6838,
+          "p75": 6838,
+          "p90": 6838,
+          "p95": 6838,
+          "p99": 6838,
+          "p999": 6838
+        }
+      },
+      "histograms": {
+        "http.response_time": {
+          "min": 6892,
+          "max": 6892,
+          "count": 1,
+          "mean": 6892,
+          "p50": 6838,
+          "median": 6838,
+          "p75": 6838,
+          "p90": 6838,
+          "p95": 6838,
+          "p99": 6838,
+          "p999": 6838
+        },
+        "http.response_time.2xx": {
+          "min": 6892,
+          "max": 6892,
+          "count": 1,
+          "mean": 6892,
+          "p50": 6838,
+          "median": 6838,
+          "p75": 6838,
+          "p90": 6838,
+          "p95": 6838,
+          "p99": 6838,
+          "p999": 6838
+        },
+        "plugins.metrics-by-endpoint.response_time./home": {
+          "min": 6892,
+          "max": 6892,
+          "count": 1,
+          "mean": 6892,
+          "p50": 6838,
+          "median": 6838,
+          "p75": 6838,
+          "p90": 6838,
+          "p95": 6838,
+          "p99": 6838,
+          "p999": 6838
+        }
+      }
+    },
+    {
+      "counters": {
+        "http.requests": 51,
+        "vusers.created_by_name.Angular SSR - basic functionality": 50,
+        "vusers.created": 50,
+        "plugins.metrics-by-endpoint./home.errors.ETIMEDOUT": 39,
+        "errors.ETIMEDOUT": 39,
+        "vusers.failed": 39
+      },
+      "rates": {
+        "http.request_rate": 5
+      },
+      "http.request_rate": null,
+      "firstCounterAt": 1756670530270,
+      "lastCounterAt": 1756670539558,
+      "firstMetricAt": 1756670530270,
+      "lastMetricAt": 1756670539558,
+      "period": "1756670530000",
+      "summaries": {},
+      "histograms": {}
+    },
+    {
+      "counters": {
+        "plugins.metrics-by-endpoint./products.errors.ETIMEDOUT": 1,
+        "errors.ETIMEDOUT": 51,
+        "vusers.failed": 51,
+        "vusers.created_by_name.Angular SSR - basic functionality": 50,
+        "vusers.created": 50,
+        "http.requests": 50,
+        "plugins.metrics-by-endpoint./home.errors.ETIMEDOUT": 50
+      },
+      "rates": {
+        "http.request_rate": 5
+      },
+      "http.request_rate": null,
+      "firstCounterAt": 1756670540273,
+      "lastCounterAt": 1756670549558,
+      "firstMetricAt": 1756670540273,
+      "lastMetricAt": 1756670549558,
+      "period": "1756670540000",
+      "summaries": {},
+      "histograms": {}
+    },
+    {
+      "counters": {
+        "vusers.created_by_name.Angular SSR - basic functionality": 90,
+        "vusers.created": 90,
+        "http.requests": 90,
+        "plugins.metrics-by-endpoint./home.errors.ETIMEDOUT": 50,
+        "errors.ETIMEDOUT": 50,
+        "vusers.failed": 50
+      },
+      "rates": {
+        "http.request_rate": 10
+      },
+      "http.request_rate": null,
+      "firstCounterAt": 1756670550306,
+      "lastCounterAt": 1756670559880,
+      "firstMetricAt": 1756670550306,
+      "lastMetricAt": 1756670559880,
+      "period": "1756670550000",
+      "summaries": {},
+      "histograms": {}
+    },
+    {
+      "counters": {
+        "vusers.created_by_name.Angular SSR - basic functionality": 100,
+        "vusers.created": 100,
+        "http.requests": 100,
+        "plugins.metrics-by-endpoint./home.errors.ETIMEDOUT": 90,
+        "errors.ETIMEDOUT": 90,
+        "vusers.failed": 139,
+        "plugins.metrics-by-endpoint./home.errors.ECONNREFUSED": 49,
+        "errors.ECONNREFUSED": 49
+      },
+      "rates": {
+        "http.request_rate": 10
+      },
+      "http.request_rate": null,
+      "firstCounterAt": 1756670560307,
+      "lastCounterAt": 1756670569884,
+      "firstMetricAt": 1756670560307,
+      "lastMetricAt": 1756670569884,
+      "period": "1756670560000",
+      "summaries": {},
+      "histograms": {}
+    },
+    {
+      "counters": {
+        "vusers.created_by_name.Angular SSR - basic functionality": 100,
+        "vusers.created": 100,
+        "http.requests": 100,
+        "plugins.metrics-by-endpoint./home.errors.ETIMEDOUT": 51,
+        "errors.ETIMEDOUT": 51,
+        "vusers.failed": 151,
+        "plugins.metrics-by-endpoint./home.errors.ECONNREFUSED": 100,
+        "errors.ECONNREFUSED": 100
+      },
+      "rates": {
+        "http.request_rate": 10
+      },
+      "http.request_rate": null,
+      "firstCounterAt": 1756670570307,
+      "lastCounterAt": 1756670579881,
+      "firstMetricAt": 1756670570307,
+      "lastMetricAt": 1756670579881,
+      "period": "1756670570000",
+      "summaries": {},
+      "histograms": {}
+    },
+    {
+      "counters": {
+        "vusers.created_by_name.Angular SSR - basic functionality": 100,
+        "vusers.created": 100,
+        "http.requests": 100,
+        "plugins.metrics-by-endpoint./home.errors.ECONNREFUSED": 20,
+        "errors.ECONNREFUSED": 20,
+        "vusers.failed": 20
+      },
+      "rates": {
+        "http.request_rate": 10
+      },
+      "http.request_rate": null,
+      "firstCounterAt": 1756670580308,
+      "lastCounterAt": 1756670589880,
+      "firstMetricAt": 1756670580308,
+      "lastMetricAt": 1756670589880,
+      "period": "1756670580000",
+      "summaries": {},
+      "histograms": {}
+    },
+    {
+      "counters": {
+        "vusers.created_by_name.Angular SSR - basic functionality": 100,
+        "vusers.created": 100,
+        "http.requests": 100,
+        "plugins.metrics-by-endpoint./home.errors.ETIMEDOUT": 80,
+        "errors.ETIMEDOUT": 80,
+        "vusers.failed": 132,
+        "plugins.metrics-by-endpoint./home.errors.ECONNREFUSED": 52,
+        "errors.ECONNREFUSED": 52
+      },
+      "rates": {
+        "http.request_rate": 10
+      },
+      "http.request_rate": null,
+      "firstCounterAt": 1756670590308,
+      "lastCounterAt": 1756670599882,
+      "firstMetricAt": 1756670590308,
+      "lastMetricAt": 1756670599882,
+      "period": "1756670590000",
+      "summaries": {},
+      "histograms": {}
+    },
+    {
+      "counters": {
+        "vusers.created_by_name.Angular SSR - basic functionality": 100,
+        "vusers.created": 100,
+        "http.requests": 100,
+        "plugins.metrics-by-endpoint./home.errors.ETIMEDOUT": 48,
+        "errors.ETIMEDOUT": 48,
+        "vusers.failed": 148,
+        "plugins.metrics-by-endpoint./home.errors.ECONNREFUSED": 100,
+        "errors.ECONNREFUSED": 100
+      },
+      "rates": {
+        "http.request_rate": 10
+      },
+      "http.request_rate": null,
+      "firstCounterAt": 1756670600308,
+      "lastCounterAt": 1756670609881,
+      "firstMetricAt": 1756670600308,
+      "lastMetricAt": 1756670609881,
+      "period": "1756670600000",
+      "summaries": {},
+      "histograms": {}
+    },
+    {
+      "counters": {
+        "vusers.created_by_name.Angular SSR - basic functionality": 20,
+        "vusers.created": 20,
+        "http.requests": 20,
+        "plugins.metrics-by-endpoint./home.errors.ECONNREFUSED": 20,
+        "errors.ECONNREFUSED": 20,
+        "vusers.failed": 20
+      },
+      "rates": {
+        "http.request_rate": 20
+      },
+      "http.request_rate": null,
+      "firstCounterAt": 1756670610308,
+      "lastCounterAt": 1756670611881,
+      "firstMetricAt": 1756670610308,
+      "lastMetricAt": 1756670611881,
+      "period": "1756670610000",
+      "summaries": {},
+      "histograms": {}
+    }
+  ]
+}

@@ -1,0 +1,808 @@
+{
+  "aggregate": {
+    "counters": {
+      "vusers.created_by_name.Angular SSR - browse key pages": 9900,
+      "vusers.created": 9900,
+      "http.requests": 9900,
+      "plugins.metrics-by-endpoint./.errors.ETIMEDOUT": 492,
+      "errors.ETIMEDOUT": 492,
+      "vusers.failed": 9900,
+      "plugins.metrics-by-endpoint./.errors.ECONNREFUSED": 9408,
+      "errors.ECONNREFUSED": 9408
+    },
+    "rates": {
+      "http.request_rate": 31
+    },
+    "firstCounterAt": 1755707312017,
+    "lastCounterAt": 1755707671646,
+    "firstMetricAt": 1755707312017,
+    "lastMetricAt": 1755707671646,
+    "period": 1755707670000,
+    "summaries": {},
+    "histograms": {}
+  },
+  "intermediate": [
+    {
+      "counters": {
+        "vusers.created_by_name.Angular SSR - browse key pages": 40,
+        "vusers.created": 40,
+        "http.requests": 40
+      },
+      "rates": {
+        "http.request_rate": 5
+      },
+      "http.request_rate": null,
+      "firstCounterAt": 1755707312017,
+      "lastCounterAt": 1755707319265,
+      "firstMetricAt": 1755707312017,
+      "lastMetricAt": 1755707319265,
+      "period": "1755707310000",
+      "summaries": {},
+      "histograms": {}
+    },
+    {
+      "counters": {
+        "vusers.created_by_name.Angular SSR - browse key pages": 50,
+        "vusers.created": 50,
+        "http.requests": 50,
+        "plugins.metrics-by-endpoint./.errors.ETIMEDOUT": 40,
+        "errors.ETIMEDOUT": 40,
+        "vusers.failed": 40
+      },
+      "rates": {
+        "http.request_rate": 5
+      },
+      "http.request_rate": null,
+      "firstCounterAt": 1755707320014,
+      "lastCounterAt": 1755707329266,
+      "firstMetricAt": 1755707320014,
+      "lastMetricAt": 1755707329266,
+      "period": "1755707320000",
+      "summaries": {},
+      "histograms": {}
+    },
+    {
+      "counters": {
+        "vusers.created_by_name.Angular SSR - browse key pages": 50,
+        "vusers.created": 50,
+        "http.requests": 50,
+        "plugins.metrics-by-endpoint./.errors.ETIMEDOUT": 50,
+        "errors.ETIMEDOUT": 50,
+        "vusers.failed": 50
+      },
+      "rates": {
+        "http.request_rate": 5
+      },
+      "http.request_rate": null,
+      "firstCounterAt": 1755707330014,
+      "lastCounterAt": 1755707339264,
+      "firstMetricAt": 1755707330014,
+      "lastMetricAt": 1755707339264,
+      "period": "1755707330000",
+      "summaries": {},
+      "histograms": {}
+    },
+    {
+      "counters": {
+        "vusers.created_by_name.Angular SSR - browse key pages": 50,
+        "vusers.created": 50,
+        "http.requests": 50,
+        "plugins.metrics-by-endpoint./.errors.ETIMEDOUT": 50,
+        "errors.ETIMEDOUT": 50,
+        "vusers.failed": 50
+      },
+      "rates": {
+        "http.request_rate": 5
+      },
+      "http.request_rate": null,
+      "firstCounterAt": 1755707340014,
+      "lastCounterAt": 1755707349264,
+      "firstMetricAt": 1755707340014,
+      "lastMetricAt": 1755707349264,
+      "period": "1755707340000",
+      "summaries": {},
+      "histograms": {}
+    },
+    {
+      "counters": {
+        "vusers.created_by_name.Angular SSR - browse key pages": 50,
+        "vusers.created": 50,
+        "http.requests": 50,
+        "plugins.metrics-by-endpoint./.errors.ETIMEDOUT": 50,
+        "errors.ETIMEDOUT": 50,
+        "vusers.failed": 50
+      },
+      "rates": {
+        "http.request_rate": 5
+      },
+      "http.request_rate": null,
+      "firstCounterAt": 1755707350014,
+      "lastCounterAt": 1755707359265,
+      "firstMetricAt": 1755707350014,
+      "lastMetricAt": 1755707359265,
+      "period": "1755707350000",
+      "summaries": {},
+      "histograms": {}
+    },
+    {
+      "counters": {
+        "vusers.created_by_name.Angular SSR - browse key pages": 50,
+        "vusers.created": 50,
+        "http.requests": 50,
+        "plugins.metrics-by-endpoint./.errors.ETIMEDOUT": 50,
+        "errors.ETIMEDOUT": 50,
+        "vusers.failed": 50
+      },
+      "rates": {
+        "http.request_rate": 5
+      },
+      "http.request_rate": null,
+      "firstCounterAt": 1755707360014,
+      "lastCounterAt": 1755707369263,
+      "firstMetricAt": 1755707360014,
+      "lastMetricAt": 1755707369263,
+      "period": "1755707360000",
+      "summaries": {},
+      "histograms": {}
+    },
+    {
+      "counters": {
+        "vusers.created_by_name.Angular SSR - browse key pages": 178,
+        "vusers.created": 178,
+        "http.requests": 178,
+        "plugins.metrics-by-endpoint./.errors.ETIMEDOUT": 50,
+        "errors.ETIMEDOUT": 50,
+        "vusers.failed": 186,
+        "plugins.metrics-by-endpoint./.errors.ECONNREFUSED": 136,
+        "errors.ECONNREFUSED": 136
+      },
+      "rates": {
+        "http.request_rate": 20
+      },
+      "http.request_rate": null,
+      "firstCounterAt": 1755707370013,
+      "lastCounterAt": 1755707379959,
+      "firstMetricAt": 1755707370013,
+      "lastMetricAt": 1755707379959,
+      "period": "1755707370000",
+      "summaries": {},
+      "histograms": {}
+    },
+    {
+      "counters": {
+        "plugins.metrics-by-endpoint./.errors.ETIMEDOUT": 42,
+        "errors.ETIMEDOUT": 42,
+        "vusers.failed": 242,
+        "vusers.created_by_name.Angular SSR - browse key pages": 200,
+        "vusers.created": 200,
+        "http.requests": 200,
+        "plugins.metrics-by-endpoint./.errors.ECONNREFUSED": 200,
+        "errors.ECONNREFUSED": 200
+      },
+      "rates": {
+        "http.request_rate": 20
+      },
+      "http.request_rate": null,
+      "firstCounterAt": 1755707380015,
+      "lastCounterAt": 1755707389958,
+      "firstMetricAt": 1755707380015,
+      "lastMetricAt": 1755707389958,
+      "period": "1755707380000",
+      "summaries": {},
+      "histograms": {}
+    },
+    {
+      "counters": {
+        "vusers.created_by_name.Angular SSR - browse key pages": 200,
+        "vusers.created": 200,
+        "http.requests": 200,
+        "plugins.metrics-by-endpoint./.errors.ECONNREFUSED": 200,
+        "errors.ECONNREFUSED": 200,
+        "vusers.failed": 200
+      },
+      "rates": {
+        "http.request_rate": 20
+      },
+      "http.request_rate": null,
+      "firstCounterAt": 1755707390014,
+      "lastCounterAt": 1755707399958,
+      "firstMetricAt": 1755707390014,
+      "lastMetricAt": 1755707399958,
+      "period": "1755707390000",
+      "summaries": {},
+      "histograms": {}
+    },
+    {
+      "counters": {
+        "vusers.created_by_name.Angular SSR - browse key pages": 200,
+        "vusers.created": 200,
+        "http.requests": 200,
+        "plugins.metrics-by-endpoint./.errors.ECONNREFUSED": 200,
+        "errors.ECONNREFUSED": 200,
+        "vusers.failed": 200
+      },
+      "rates": {
+        "http.request_rate": 20
+      },
+      "http.request_rate": null,
+      "firstCounterAt": 1755707400014,
+      "lastCounterAt": 1755707409958,
+      "firstMetricAt": 1755707400014,
+      "lastMetricAt": 1755707409958,
+      "period": "1755707400000",
+      "summaries": {},
+      "histograms": {}
+    },
+    {
+      "counters": {
+        "vusers.created_by_name.Angular SSR - browse key pages": 200,
+        "vusers.created": 200,
+        "http.requests": 200,
+        "plugins.metrics-by-endpoint./.errors.ECONNREFUSED": 200,
+        "errors.ECONNREFUSED": 200,
+        "vusers.failed": 200
+      },
+      "rates": {
+        "http.request_rate": 20
+      },
+      "http.request_rate": null,
+      "firstCounterAt": 1755707410014,
+      "lastCounterAt": 1755707419958,
+      "firstMetricAt": 1755707410014,
+      "lastMetricAt": 1755707419958,
+      "period": "1755707410000",
+      "summaries": {},
+      "histograms": {}
+    },
+    {
+      "counters": {
+        "vusers.created_by_name.Angular SSR - browse key pages": 200,
+        "vusers.created": 200,
+        "http.requests": 200,
+        "plugins.metrics-by-endpoint./.errors.ECONNREFUSED": 200,
+        "errors.ECONNREFUSED": 200,
+        "vusers.failed": 200
+      },
+      "rates": {
+        "http.request_rate": 20
+      },
+      "http.request_rate": null,
+      "firstCounterAt": 1755707420014,
+      "lastCounterAt": 1755707429959,
+      "firstMetricAt": 1755707420014,
+      "lastMetricAt": 1755707429959,
+      "period": "1755707420000",
+      "summaries": {},
+      "histograms": {}
+    },
+    {
+      "counters": {
+        "vusers.created_by_name.Angular SSR - browse key pages": 200,
+        "vusers.created": 200,
+        "http.requests": 200,
+        "plugins.metrics-by-endpoint./.errors.ECONNREFUSED": 200,
+        "errors.ECONNREFUSED": 200,
+        "vusers.failed": 200
+      },
+      "rates": {
+        "http.request_rate": 20
+      },
+      "http.request_rate": null,
+      "firstCounterAt": 1755707430015,
+      "lastCounterAt": 1755707439959,
+      "firstMetricAt": 1755707430015,
+      "lastMetricAt": 1755707439959,
+      "period": "1755707430000",
+      "summaries": {},
+      "histograms": {}
+    },
+    {
+      "counters": {
+        "vusers.created_by_name.Angular SSR - browse key pages": 200,
+        "vusers.created": 200,
+        "http.requests": 200,
+        "plugins.metrics-by-endpoint./.errors.ECONNREFUSED": 200,
+        "errors.ECONNREFUSED": 200,
+        "vusers.failed": 200
+      },
+      "rates": {
+        "http.request_rate": 20
+      },
+      "http.request_rate": null,
+      "firstCounterAt": 1755707440015,
+      "lastCounterAt": 1755707449959,
+      "firstMetricAt": 1755707440015,
+      "lastMetricAt": 1755707449959,
+      "period": "1755707440000",
+      "summaries": {},
+      "histograms": {}
+    },
+    {
+      "counters": {
+        "vusers.created_by_name.Angular SSR - browse key pages": 200,
+        "vusers.created": 200,
+        "http.requests": 200,
+        "plugins.metrics-by-endpoint./.errors.ECONNREFUSED": 200,
+        "errors.ECONNREFUSED": 200,
+        "vusers.failed": 200
+      },
+      "rates": {
+        "http.request_rate": 20
+      },
+      "http.request_rate": null,
+      "firstCounterAt": 1755707450015,
+      "lastCounterAt": 1755707459958,
+      "firstMetricAt": 1755707450015,
+      "lastMetricAt": 1755707459958,
+      "period": "1755707450000",
+      "summaries": {},
+      "histograms": {}
+    },
+    {
+      "counters": {
+        "vusers.created_by_name.Angular SSR - browse key pages": 200,
+        "vusers.created": 200,
+        "http.requests": 200,
+        "plugins.metrics-by-endpoint./.errors.ECONNREFUSED": 200,
+        "errors.ECONNREFUSED": 200,
+        "vusers.failed": 200
+      },
+      "rates": {
+        "http.request_rate": 20
+      },
+      "http.request_rate": null,
+      "firstCounterAt": 1755707460015,
+      "lastCounterAt": 1755707469958,
+      "firstMetricAt": 1755707460015,
+      "lastMetricAt": 1755707469958,
+      "period": "1755707460000",
+      "summaries": {},
+      "histograms": {}
+    },
+    {
+      "counters": {
+        "vusers.created_by_name.Angular SSR - browse key pages": 200,
+        "vusers.created": 200,
+        "http.requests": 200,
+        "plugins.metrics-by-endpoint./.errors.ECONNREFUSED": 200,
+        "errors.ECONNREFUSED": 200,
+        "vusers.failed": 200
+      },
+      "rates": {
+        "http.request_rate": 20
+      },
+      "http.request_rate": null,
+      "firstCounterAt": 1755707470015,
+      "lastCounterAt": 1755707479958,
+      "firstMetricAt": 1755707470015,
+      "lastMetricAt": 1755707479958,
+      "period": "1755707470000",
+      "summaries": {},
+      "histograms": {}
+    },
+    {
+      "counters": {
+        "vusers.created_by_name.Angular SSR - browse key pages": 200,
+        "vusers.created": 200,
+        "http.requests": 200,
+        "plugins.metrics-by-endpoint./.errors.ECONNREFUSED": 200,
+        "errors.ECONNREFUSED": 200,
+        "vusers.failed": 200
+      },
+      "rates": {
+        "http.request_rate": 20
+      },
+      "http.request_rate": null,
+      "firstCounterAt": 1755707480015,
+      "lastCounterAt": 1755707489958,
+      "firstMetricAt": 1755707480015,
+      "lastMetricAt": 1755707489958,
+      "period": "1755707480000",
+      "summaries": {},
+      "histograms": {}
+    },
+    {
+      "counters": {
+        "vusers.created_by_name.Angular SSR - browse key pages": 374,
+        "vusers.created": 374,
+        "http.requests": 374,
+        "plugins.metrics-by-endpoint./.errors.ECONNREFUSED": 374,
+        "errors.ECONNREFUSED": 374,
+        "vusers.failed": 374
+      },
+      "rates": {
+        "http.request_rate": 40
+      },
+      "http.request_rate": null,
+      "firstCounterAt": 1755707490014,
+      "lastCounterAt": 1755707499978,
+      "firstMetricAt": 1755707490014,
+      "lastMetricAt": 1755707499978,
+      "period": "1755707490000",
+      "summaries": {},
+      "histograms": {}
+    },
+    {
+      "counters": {
+        "vusers.created_by_name.Angular SSR - browse key pages": 400,
+        "vusers.created": 400,
+        "http.requests": 400,
+        "plugins.metrics-by-endpoint./.errors.ECONNREFUSED": 400,
+        "errors.ECONNREFUSED": 400,
+        "vusers.failed": 400
+      },
+      "rates": {
+        "http.request_rate": 40
+      },
+      "http.request_rate": null,
+      "firstCounterAt": 1755707500013,
+      "lastCounterAt": 1755707509978,
+      "firstMetricAt": 1755707500013,
+      "lastMetricAt": 1755707509978,
+      "period": "1755707500000",
+      "summaries": {},
+      "histograms": {}
+    },
+    {
+      "counters": {
+        "vusers.created_by_name.Angular SSR - browse key pages": 400,
+        "vusers.created": 400,
+        "http.requests": 400,
+        "plugins.metrics-by-endpoint./.errors.ECONNREFUSED": 400,
+        "errors.ECONNREFUSED": 400,
+        "vusers.failed": 400
+      },
+      "rates": {
+        "http.request_rate": 40
+      },
+      "http.request_rate": null,
+      "firstCounterAt": 1755707510014,
+      "lastCounterAt": 1755707519979,
+      "firstMetricAt": 1755707510014,
+      "lastMetricAt": 1755707519979,
+      "period": "1755707510000",
+      "summaries": {},
+      "histograms": {}
+    },
+    {
+      "counters": {
+        "vusers.created_by_name.Angular SSR - browse key pages": 400,
+        "vusers.created": 400,
+        "http.requests": 400,
+        "plugins.metrics-by-endpoint./.errors.ECONNREFUSED": 400,
+        "errors.ECONNREFUSED": 400,
+        "vusers.failed": 400
+      },
+      "rates": {
+        "http.request_rate": 40
+      },
+      "http.request_rate": null,
+      "firstCounterAt": 1755707520013,
+      "lastCounterAt": 1755707529978,
+      "firstMetricAt": 1755707520013,
+      "lastMetricAt": 1755707529978,
+      "period": "1755707520000",
+      "summaries": {},
+      "histograms": {}
+    },
+    {
+      "counters": {
+        "vusers.created_by_name.Angular SSR - browse key pages": 400,
+        "vusers.created": 400,
+        "http.requests": 400,
+        "plugins.metrics-by-endpoint./.errors.ECONNREFUSED": 400,
+        "errors.ECONNREFUSED": 400,
+        "vusers.failed": 400
+      },
+      "rates": {
+        "http.request_rate": 40
+      },
+      "http.request_rate": null,
+      "firstCounterAt": 1755707530013,
+      "lastCounterAt": 1755707539978,
+      "firstMetricAt": 1755707530013,
+      "lastMetricAt": 1755707539978,
+      "period": "1755707530000",
+      "summaries": {},
+      "histograms": {}
+    },
+    {
+      "counters": {
+        "vusers.created_by_name.Angular SSR - browse key pages": 400,
+        "vusers.created": 400,
+        "http.requests": 400,
+        "plugins.metrics-by-endpoint./.errors.ECONNREFUSED": 400,
+        "errors.ECONNREFUSED": 400,
+        "vusers.failed": 400
+      },
+      "rates": {
+        "http.request_rate": 40
+      },
+      "http.request_rate": null,
+      "firstCounterAt": 1755707540013,
+      "lastCounterAt": 1755707549979,
+      "firstMetricAt": 1755707540013,
+      "lastMetricAt": 1755707549979,
+      "period": "1755707540000",
+      "summaries": {},
+      "histograms": {}
+    },
+    {
+      "counters": {
+        "vusers.created_by_name.Angular SSR - browse key pages": 400,
+        "vusers.created": 400,
+        "http.requests": 400,
+        "plugins.metrics-by-endpoint./.errors.ECONNREFUSED": 400,
+        "errors.ECONNREFUSED": 400,
+        "vusers.failed": 400
+      },
+      "rates": {
+        "http.request_rate": 40
+      },
+      "http.request_rate": null,
+      "firstCounterAt": 1755707550014,
+      "lastCounterAt": 1755707559979,
+      "firstMetricAt": 1755707550014,
+      "lastMetricAt": 1755707559979,
+      "period": "1755707550000",
+      "summaries": {},
+      "histograms": {}
+    },
+    {
+      "counters": {
+        "vusers.created_by_name.Angular SSR - browse key pages": 400,
+        "vusers.created": 400,
+        "http.requests": 400,
+        "plugins.metrics-by-endpoint./.errors.ECONNREFUSED": 400,
+        "errors.ECONNREFUSED": 400,
+        "vusers.failed": 400
+      },
+      "rates": {
+        "http.request_rate": 40
+      },
+      "http.request_rate": null,
+      "firstCounterAt": 1755707560014,
+      "lastCounterAt": 1755707569980,
+      "firstMetricAt": 1755707560014,
+      "lastMetricAt": 1755707569980,
+      "period": "1755707560000",
+      "summaries": {},
+      "histograms": {}
+    },
+    {
+      "counters": {
+        "vusers.created_by_name.Angular SSR - browse key pages": 400,
+        "vusers.created": 400,
+        "http.requests": 400,
+        "plugins.metrics-by-endpoint./.errors.ECONNREFUSED": 400,
+        "errors.ECONNREFUSED": 400,
+        "vusers.failed": 400
+      },
+      "rates": {
+        "http.request_rate": 40
+      },
+      "http.request_rate": null,
+      "firstCounterAt": 1755707570014,
+      "lastCounterAt": 1755707579980,
+      "firstMetricAt": 1755707570014,
+      "lastMetricAt": 1755707579980,
+      "period": "1755707570000",
+      "summaries": {},
+      "histograms": {}
+    },
+    {
+      "counters": {
+        "vusers.created_by_name.Angular SSR - browse key pages": 400,
+        "vusers.created": 400,
+        "http.requests": 400,
+        "plugins.metrics-by-endpoint./.errors.ECONNREFUSED": 400,
+        "errors.ECONNREFUSED": 400,
+        "vusers.failed": 400
+      },
+      "rates": {
+        "http.request_rate": 40
+      },
+      "http.request_rate": null,
+      "firstCounterAt": 1755707580014,
+      "lastCounterAt": 1755707589979,
+      "firstMetricAt": 1755707580014,
+      "lastMetricAt": 1755707589979,
+      "period": "1755707580000",
+      "summaries": {},
+      "histograms": {}
+    },
+    {
+      "counters": {
+        "vusers.created_by_name.Angular SSR - browse key pages": 400,
+        "vusers.created": 400,
+        "http.requests": 400,
+        "plugins.metrics-by-endpoint./.errors.ECONNREFUSED": 400,
+        "errors.ECONNREFUSED": 400,
+        "vusers.failed": 400
+      },
+      "rates": {
+        "http.request_rate": 40
+      },
+      "http.request_rate": null,
+      "firstCounterAt": 1755707590014,
+      "lastCounterAt": 1755707599979,
+      "firstMetricAt": 1755707590014,
+      "lastMetricAt": 1755707599979,
+      "period": "1755707590000",
+      "summaries": {},
+      "histograms": {}
+    },
+    {
+      "counters": {
+        "vusers.created_by_name.Angular SSR - browse key pages": 400,
+        "vusers.created": 400,
+        "http.requests": 400,
+        "plugins.metrics-by-endpoint./.errors.ECONNREFUSED": 400,
+        "errors.ECONNREFUSED": 400,
+        "vusers.failed": 400
+      },
+      "rates": {
+        "http.request_rate": 40
+      },
+      "http.request_rate": null,
+      "firstCounterAt": 1755707600014,
+      "lastCounterAt": 1755707609979,
+      "firstMetricAt": 1755707600014,
+      "lastMetricAt": 1755707609979,
+      "period": "1755707600000",
+      "summaries": {},
+      "histograms": {}
+    },
+    {
+      "counters": {
+        "vusers.created_by_name.Angular SSR - browse key pages": 400,
+        "vusers.created": 400,
+        "http.requests": 400,
+        "plugins.metrics-by-endpoint./.errors.ECONNREFUSED": 400,
+        "errors.ECONNREFUSED": 400,
+        "vusers.failed": 400
+      },
+      "rates": {
+        "http.request_rate": 40
+      },
+      "http.request_rate": null,
+      "firstCounterAt": 1755707610014,
+      "lastCounterAt": 1755707619979,
+      "firstMetricAt": 1755707610014,
+      "lastMetricAt": 1755707619979,
+      "period": "1755707610000",
+      "summaries": {},
+      "histograms": {}
+    },
+    {
+      "counters": {
+        "vusers.created_by_name.Angular SSR - browse key pages": 400,
+        "vusers.created": 400,
+        "http.requests": 400,
+        "plugins.metrics-by-endpoint./.errors.ECONNREFUSED": 400,
+        "errors.ECONNREFUSED": 400,
+        "vusers.failed": 400
+      },
+      "rates": {
+        "http.request_rate": 40
+      },
+      "http.request_rate": null,
+      "firstCounterAt": 1755707620014,
+      "lastCounterAt": 1755707629979,
+      "firstMetricAt": 1755707620014,
+      "lastMetricAt": 1755707629979,
+      "period": "1755707620000",
+      "summaries": {},
+      "histograms": {}
+    },
+    {
+      "counters": {
+        "vusers.created_by_name.Angular SSR - browse key pages": 400,
+        "vusers.created": 400,
+        "http.requests": 400,
+        "plugins.metrics-by-endpoint./.errors.ECONNREFUSED": 400,
+        "errors.ECONNREFUSED": 400,
+        "vusers.failed": 400
+      },
+      "rates": {
+        "http.request_rate": 40
+      },
+      "http.request_rate": null,
+      "firstCounterAt": 1755707630014,
+      "lastCounterAt": 1755707639980,
+      "firstMetricAt": 1755707630014,
+      "lastMetricAt": 1755707639980,
+      "period": "1755707630000",
+      "summaries": {},
+      "histograms": {}
+    },
+    {
+      "counters": {
+        "vusers.created_by_name.Angular SSR - browse key pages": 400,
+        "vusers.created": 400,
+        "http.requests": 400,
+        "plugins.metrics-by-endpoint./.errors.ECONNREFUSED": 309,
+        "errors.ECONNREFUSED": 309,
+        "vusers.failed": 309
+      },
+      "rates": {
+        "http.request_rate": 40
+      },
+      "http.request_rate": null,
+      "firstCounterAt": 1755707640014,
+      "lastCounterAt": 1755707649978,
+      "firstMetricAt": 1755707640014,
+      "lastMetricAt": 1755707649978,
+      "period": "1755707640000",
+      "summaries": {},
+      "histograms": {}
+    },
+    {
+      "counters": {
+        "vusers.created_by_name.Angular SSR - browse key pages": 400,
+        "vusers.created": 400,
+        "http.requests": 400,
+        "plugins.metrics-by-endpoint./.errors.ECONNREFUSED": 331,
+        "errors.ECONNREFUSED": 331,
+        "vusers.failed": 422,
+        "plugins.metrics-by-endpoint./.errors.ETIMEDOUT": 91,
+        "errors.ETIMEDOUT": 91
+      },
+      "rates": {
+        "http.request_rate": 40
+      },
+      "http.request_rate": null,
+      "firstCounterAt": 1755707650014,
+      "lastCounterAt": 1755707659979,
+      "firstMetricAt": 1755707650014,
+      "lastMetricAt": 1755707659979,
+      "period": "1755707650000",
+      "summaries": {},
+      "histograms": {}
+    },
+    {
+      "counters": {
+        "plugins.metrics-by-endpoint./.errors.ETIMEDOUT": 69,
+        "errors.ETIMEDOUT": 69,
+        "vusers.failed": 469,
+        "vusers.created_by_name.Angular SSR - browse key pages": 400,
+        "vusers.created": 400,
+        "http.requests": 400,
+        "plugins.metrics-by-endpoint./.errors.ECONNREFUSED": 400,
+        "errors.ECONNREFUSED": 400
+      },
+      "rates": {
+        "http.request_rate": 40
+      },
+      "http.request_rate": null,
+      "firstCounterAt": 1755707660014,
+      "lastCounterAt": 1755707669979,
+      "firstMetricAt": 1755707660014,
+      "lastMetricAt": 1755707669979,
+      "period": "1755707660000",
+      "summaries": {},
+      "histograms": {}
+    },
+    {
+      "counters": {
+        "vusers.created_by_name.Angular SSR - browse key pages": 58,
+        "vusers.created": 58,
+        "http.requests": 58,
+        "plugins.metrics-by-endpoint./.errors.ECONNREFUSED": 58,
+        "errors.ECONNREFUSED": 58,
+        "vusers.failed": 58
+      },
+      "rates": {
+        "http.request_rate": 51
+      },
+      "http.request_rate": null,
+      "firstCounterAt": 1755707670014,
+      "lastCounterAt": 1755707671646,
+      "firstMetricAt": 1755707670014,
+      "lastMetricAt": 1755707671646,
+      "period": "1755707670000",
+      "summaries": {},
+      "histograms": {}
+    }
+  ]
+}

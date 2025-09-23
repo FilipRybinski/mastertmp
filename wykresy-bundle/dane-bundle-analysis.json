@@ -1,0 +1,123 @@
+{
+  "generated_at": "Y:\\masterDegree",
+  "summary": {
+    "total_applications": 4,
+    "complexity_levels": [
+      "Minimalna",
+      "Średnia",
+      "Wysoka"
+    ],
+    "applications": [
+      "Angular",
+      "Angular SSR",
+      "Next.js",
+      "React"
+    ]
+  },
+  "results": {
+    "Angular": [
+      {
+        "complexity": "Minimalna",
+        "size_bytes": 276593,
+        "size_kb": 270.1103515625,
+        "size_mb": 0.2637796401977539,
+        "file_count": 7,
+        "path": "./basic\\angular\\dist/angular"
+      },
+      {
+        "complexity": "Średnia",
+        "size_bytes": 596173,
+        "size_kb": 582.2001953125,
+        "size_mb": 0.5685548782348633,
+        "file_count": 12,
+        "path": "./semi-advanced\\angular\\dist/angular"
+      },
+      {
+        "complexity": "Wysoka",
+        "size_bytes": 605650,
+        "size_kb": 591.455078125,
+        "size_mb": 0.5775928497314453,
+        "file_count": 17,
+        "path": "./advanced\\angular\\dist/angular"
+      }
+    ],
+    "Angular SSR": [
+      {
+        "complexity": "Minimalna",
+        "size_bytes": 2725092,
+        "size_kb": 2661.22265625,
+        "size_mb": 2.5988502502441406,
+        "file_count": 20,
+        "path": "./basic\\angular-ssr\\dist/angular-ssr"
+      },
+      {
+        "complexity": "Średnia",
+        "size_bytes": 2973213,
+        "size_kb": 2903.5283203125,
+        "size_mb": 2.835476875305176,
+        "file_count": 31,
+        "path": "./semi-advanced\\angular-ssr\\dist/angular-ssr"
+      },
+      {
+        "complexity": "Wysoka",
+        "size_bytes": 3063263,
+        "size_kb": 2991.4677734375,
+        "size_mb": 2.9213552474975586,
+        "file_count": 43,
+        "path": "./advanced\\angular-ssr\\dist/angular-ssr"
+      }
+    ],
+    "Next.js": [
+      {
+        "complexity": "Minimalna",
+        "size_bytes": 53145078,
+        "size_kb": 51899.490234375,
+        "size_mb": 50.683095932006836,
+        "file_count": 99,
+        "path": "./basic\\nextjs\\.next"
+      },
+      {
+        "complexity": "Średnia",
+        "size_bytes": 54236825,
+        "size_kb": 52965.6494140625,
+        "size_mb": 51.72426700592041,
+        "file_count": 113,
+        "path": "./semi-advanced\\nextjs\\.next"
+      },
+      {
+        "complexity": "Wysoka",
+        "size_bytes": 57724385,
+        "size_kb": 56371.4697265625,
+        "size_mb": 55.05026340484619,
+        "file_count": 142,
+        "path": "./advanced\\nextjs\\.next"
+      }
+    ],
+    "React": [
+      {
+        "complexity": "Minimalna",
+        "size_bytes": 195528,
+        "size_kb": 190.9453125,
+        "size_mb": 0.18647003173828125,
+        "file_count": 5,
+        "path": "./basic\\react\\dist"
+      },
+      {
+        "complexity": "Średnia",
+        "size_bytes": 505838,
+        "size_kb": 493.982421875,
+        "size_mb": 0.4824047088623047,
+        "file_count": 8,
+        "path": "./semi-advanced\\react\\dist"
+      },
+      {
+        "complexity": "Wysoka",
+        "size_bytes": 521471,
+        "size_kb": 509.2490234375,
+        "size_mb": 0.4973134994506836,
+        "file_count": 12,
+        "path": "./advanced\\react\\dist"
+      }
+    ]
+  }
+}

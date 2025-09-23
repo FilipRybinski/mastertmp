@@ -1,0 +1,154 @@
+{
+  "applications": [
+    {
+      "name": "Next.js",
+      "type": "SSR",
+      "totalSize": 152109441,
+      "totalSizeMB": 145.06286716461182,
+      "breakdown": {
+        "javascript": {
+          "size": 14727012,
+          "sizeMB": 14.04477310180664,
+          "percentage": 9.68185268657979
+        },
+        "css": {
+          "size": 237521,
+          "sizeMB": 0.2265176773071289,
+          "percentage": 0.15615138576441154
+        },
+        "html": {
+          "size": 0,
+          "sizeMB": 0,
+          "percentage": 0
+        },
+        "other": {
+          "size": 137144908,
+          "sizeMB": 130.79157638549805,
+          "percentage": 90.16199592765581
+        }
+      },
+      "files": {
+        "js": 33,
+        "css": 1,
+        "html": 0,
+        "total": 34
+      },
+      "timestamp": "2025-08-31T20:07:37.560Z"
+    },
+    {
+      "name": "React",
+      "type": "CSR",
+      "totalSize": 505838,
+      "totalSizeMB": 0.4824047088623047,
+      "breakdown": {
+        "javascript": {
+          "size": 271810,
+          "sizeMB": 0.2592182159423828,
+          "percentage": 53.73459487029444
+        },
+        "css": {
+          "size": 232067,
+          "sizeMB": 0.22131633758544922,
+          "percentage": 45.87773160577102
+        },
+        "html": {
+          "size": 464,
+          "sizeMB": 0.0004425048828125,
+          "percentage": 0.09172897251689276
+        },
+        "other": {
+          "size": 1497,
+          "sizeMB": 0.0014276504516601562,
+          "percentage": 0.29594455141764753
+        }
+      },
+      "files": {
+        "js": 4,
+        "css": 2,
+        "html": 1,
+        "total": 7
+      },
+      "timestamp": "2025-08-31T20:07:37.569Z"
+    },
+    {
+      "name": "Angular",
+      "type": "CSR",
+      "totalSize": 596173,
+      "totalSizeMB": 0.5685548782348633,
+      "breakdown": {
+        "javascript": {
+          "size": 324449,
+          "sizeMB": 0.3094186782836914,
+          "percentage": 54.42195470106831
+        },
+        "css": {
+          "size": 230873,
+          "sizeMB": 0.22017765045166016,
+          "percentage": 38.725839647216496
+        },
+        "html": {
+          "size": 5136,
+          "sizeMB": 0.0048980712890625,
+          "percentage": 0.8614949016476761
+        },
+        "other": {
+          "size": 35715,
+          "sizeMB": 0.03406047821044922,
+          "percentage": 5.990710750067514
+        }
+      },
+      "files": {
+        "js": 7,
+        "css": 1,
+        "html": 1,
+        "total": 9
+      },
+      "timestamp": "2025-08-31T20:07:37.579Z"
+    },
+    {
+      "name": "Angular SSR",
+      "type": "SSR",
+      "totalSize": 4657718,
+      "totalSizeMB": 4.441946029663086,
+      "breakdown": {
+        "javascript": {
+          "size": 379169,
+          "sizeMB": 0.3616037368774414,
+          "percentage": 8.140660297596376
+        },
+        "css": {
+          "size": 230873,
+          "sizeMB": 0.22017765045166016,
+          "percentage": 4.956783557956922
+        },
+        "html": {
+          "size": 1773577,
+          "sizeMB": 1.6914148330688477,
+          "percentage": 38.078239172058076
+        },
+        "other": {
+          "size": 2274099,
+          "sizeMB": 2.1687498092651367,
+          "percentage": 48.82431697238863
+        }
+      },
+      "files": {
+        "js": 7,
+        "css": 1,
+        "html": 4,
+        "total": 12
+      },
+      "timestamp": "2025-08-31T20:07:37.603Z"
+    }
+  ],
+  "summary": {
+    "totalApplications": 4,
+    "csrApplications": 2,
+    "ssrApplications": 2,
+    "averageCSRSize": 0.525479793548584,
+    "averageSSRSize": 74.75240659713745,
+    "sizeDifference": 74.22692680358887,
+    "sizeDifferencePercentage": 14125.5530117213
+  },
+  "timestamp": "2025-08-31T20:07:37.604Z"
+}

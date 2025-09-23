@@ -1,0 +1,83 @@
+{
+  "tool": "lighthouse",
+  "application": "React CSR",
+  "description": "React Client-Side Rendering",
+  "timestamp": "2025-08-31T17:53:59.709Z",
+  "baseUrl": "http://localhost:5173",
+  "pages": {
+    "Home": {
+      "name": "Home",
+      "path": "/",
+      "url": "http://localhost:5173/",
+      "runs": [
+        {
+          "run": 1,
+          "metrics": {
+            "firstContentfulPaint": 1348.6180749999999,
+            "largestContentfulPaint": 2025.9399749999998,
+            "firstInputDelay": 16,
+            "cumulativeLayoutShift": 0.0013617021276595745,
+            "speedIndex": 4407.86892429129,
+            "totalBlockingTime": 0,
+            "timeToFirstByte": 30.052,
+            "interactive": 1348.6180749999999
+          },
+          "scores": {
+            "performance": 78,
+            "accessibility": 95,
+            "bestPractices": 100,
+            "seo": 82
+          },
+          "timestamp": "2025-08-31T17:54:16.967Z"
+        },
+        {
+          "run": 2,
+          "metrics": {
+            "firstContentfulPaint": 1085.1592999999998,
+            "largestContentfulPaint": 1680.4908999999998,
+            "firstInputDelay": 16,
+            "cumulativeLayoutShift": 0.0013617021276595745,
+            "speedIndex": 1085.1592999999998,
+            "totalBlockingTime": 0,
+            "timeToFirstByte": 3.645,
+            "interactive": 1085.1592999999998
+          },
+          "scores": {
+            "performance": 91,
+            "accessibility": 95,
+            "bestPractices": 100,
+            "seo": 82
+          },
+          "timestamp": "2025-08-31T17:54:27.409Z"
+        },
+        {
+          "run": 3,
+          "metrics": {
+            "firstContentfulPaint": 1061.9168999999997,
+            "largestContentfulPaint": 1651.7796999999996,
+            "firstInputDelay": 16,
+            "cumulativeLayoutShift": 0.0013617021276595745,
+            "speedIndex": 1061.9168999999997,
+            "totalBlockingTime": 0,
+            "timeToFirstByte": 3.5889999999999995,
+            "interactive": 1061.9168999999997
+          },
+          "scores": {
+            "performance": 92,
+            "accessibility": 95,
+            "bestPractices": 100,
+            "seo": 82
+          },
+          "timestamp": "2025-08-31T17:54:37.893Z"
+        }
+      ]
+    }
+  },
+  "summary": {
+    "averagePerformance": 87,
+    "averageAccessibility": 95,
+    "averageBestPractices": 100,
+    "averageSEO": 82,
+    "totalPages": 3
+  }
+}

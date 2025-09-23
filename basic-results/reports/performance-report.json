@@ -1,0 +1,1200 @@
+{
+  "generatedAt": "2025-08-31T18:56:46.269Z",
+  "summary": {
+    "totalResults": 8,
+    "applications": [
+      "Angular CSR",
+      "Angular SSR",
+      "Next.js SSR",
+      "React CSR"
+    ],
+    "tools": [
+      "lighthouse",
+      "playwright"
+    ],
+    "thesisCoverage": {
+      "csrBundleSize": true,
+      "ssrBundleSize": true,
+      "csrRenderingTime": true,
+      "ssrRenderingTime": true,
+      "serverResponseTime": true,
+      "loadPerformance": true
+    }
+  },
+  "results": [
+    {
+      "tool": "lighthouse",
+      "application": "Angular CSR",
+      "description": "Angular Client-Side Rendering",
+      "timestamp": "2025-08-31T17:52:50.364Z",
+      "baseUrl": "http://localhost:4200",
+      "pages": {
+        "Home": {
+          "name": "Home",
+          "path": "/",
+          "url": "http://localhost:4200/",
+          "runs": [
+            {
+              "run": 1,
+              "metrics": {
+                "firstContentfulPaint": 1664.4382750000002,
+                "largestContentfulPaint": 2463.1548000000003,
+                "firstInputDelay": 41,
+                "cumulativeLayoutShift": 0,
+                "speedIndex": 1664.4382750000002,
+                "totalBlockingTime": 8,
+                "timeToFirstByte": 75.593,
+                "interactive": 2454.582625
+              },
+              "scores": {
+                "performance": 79,
+                "accessibility": 97,
+                "bestPractices": 100,
+                "seo": 89
+              },
+              "timestamp": "2025-08-31T17:53:02.122Z"
+            },
+            {
+              "run": 2,
+              "metrics": {
+                "firstContentfulPaint": 1607.7131,
+                "largestContentfulPaint": 2381.47305,
+                "firstInputDelay": 32.5,
+                "cumulativeLayoutShift": 0,
+                "speedIndex": 1607.7131,
+                "totalBlockingTime": 0,
+                "timeToFirstByte": 3.8230000000000004,
+                "interactive": 1607.7131
+              },
+              "scores": {
+                "performance": 80,
+                "accessibility": 97,
+                "bestPractices": 100,
+                "seo": 89
+              },
+              "timestamp": "2025-08-31T17:53:12.915Z"
+            },
+            {
+              "run": 3,
+              "metrics": {
+                "firstContentfulPaint": 1606.771,
+                "largestContentfulPaint": 2379.1505,
+                "firstInputDelay": 31,
+                "cumulativeLayoutShift": 0,
+                "speedIndex": 1606.771,
+                "totalBlockingTime": 0,
+                "timeToFirstByte": 3.099,
+                "interactive": 1606.771
+              },
+              "scores": {
+                "performance": 80,
+                "accessibility": 97,
+                "bestPractices": 100,
+                "seo": 89
+              },
+              "timestamp": "2025-08-31T17:53:23.933Z"
+            }
+          ]
+        }
+      },
+      "summary": {
+        "averagePerformance": 79.66666666666667,
+        "averageAccessibility": 97,
+        "averageBestPractices": 100,
+        "averageSEO": 89,
+        "totalPages": 3
+      }
+    },
+    {
+      "tool": "playwright",
+      "application": "Angular CSR",
+      "description": "Angular Client-Side Rendering",
+      "timestamp": "2025-08-31T17:55:03.069Z",
+      "baseUrl": "http://localhost:4200",
+      "pages": {
+        "Home": {
+          "name": "Home",
+          "path": "/",
+          "url": "http://localhost:4200/",
+          "runs": [
+            {
+              "run": 1,
+              "performanceMetrics": {
+                "domContentLoaded": 167.89999999850988,
+                "loadComplete": 204.30000000074506,
+                "firstPaint": 212,
+                "firstContentfulPaint": 212,
+                "largestContentfulPaint": 0,
+                "domInteractive": 13,
+                "domComplete": 203.30000000074506,
+                "loadEventStart": 203.30000000074506,
+                "loadEventEnd": 204.30000000074506,
+                "responseStart": 6.399999998509884,
+                "requestStart": 2.300000000745058
+              },
+              "interactivityMetrics": {
+                "buttonClickTime": 0,
+                "hasInteractiveElements": false
+              },
+              "responsivenessMetrics": {
+                "viewports": [
+                  {
+                    "viewport": "1920x1080",
+                    "isResponsive": true,
+                    "width": 1920,
+                    "height": 1080
+                  },
+                  {
+                    "viewport": "1366x768",
+                    "isResponsive": true,
+                    "width": 1366,
+                    "height": 768
+                  },
+                  {
+                    "viewport": "768x1024",
+                    "isResponsive": true,
+                    "width": 768,
+                    "height": 1024
+                  },
+                  {
+                    "viewport": "375x667",
+                    "isResponsive": true,
+                    "width": 375,
+                    "height": 667
+                  }
+                ],
+                "responsiveScore": 100
+              },
+              "performanceScore": 100
+            },
+            {
+              "run": 2,
+              "performanceMetrics": {
+                "domContentLoaded": 138.69999999925494,
+                "loadComplete": 169.30000000074506,
+                "firstPaint": 176,
+                "firstContentfulPaint": 176,
+                "largestContentfulPaint": 0,
+                "domInteractive": 12.5,
+                "domComplete": 168.5,
+                "loadEventStart": 168.5,
+                "loadEventEnd": 169.30000000074506,
+                "responseStart": 4.199999999254942,
+                "requestStart": 1.5999999977648258
+              },
+              "interactivityMetrics": {
+                "buttonClickTime": 0,
+                "hasInteractiveElements": false
+              },
+              "responsivenessMetrics": {
+                "viewports": [
+                  {
+                    "viewport": "1920x1080",
+                    "isResponsive": true,
+                    "width": 1920,
+                    "height": 1080
+                  },
+                  {
+                    "viewport": "1366x768",
+                    "isResponsive": true,
+                    "width": 1366,
+                    "height": 768
+                  },
+                  {
+                    "viewport": "768x1024",
+                    "isResponsive": true,
+                    "width": 768,
+                    "height": 1024
+                  },
+                  {
+                    "viewport": "375x667",
+                    "isResponsive": true,
+                    "width": 375,
+                    "height": 667
+                  }
+                ],
+                "responsiveScore": 100
+              },
+              "performanceScore": 100
+            },
+            {
+              "run": 3,
+              "performanceMetrics": {
+                "domContentLoaded": 138.29999999701977,
+                "loadComplete": 172.29999999701977,
+                "firstPaint": 180,
+                "firstContentfulPaint": 180,
+                "largestContentfulPaint": 0,
+                "domInteractive": 15.099999997764826,
+                "domComplete": 171.59999999776483,
+                "loadEventStart": 171.69999999925494,
+                "loadEventEnd": 172.29999999701977,
+                "responseStart": 4.099999997764826,
+                "requestStart": 1.7999999970197678
+              },
+              "interactivityMetrics": {
+                "buttonClickTime": 0,
+                "hasInteractiveElements": false
+              },
+              "responsivenessMetrics": {
+                "viewports": [
+                  {
+                    "viewport": "1920x1080",
+                    "isResponsive": true,
+                    "width": 1920,
+                    "height": 1080
+                  },
+                  {
+                    "viewport": "1366x768",
+                    "isResponsive": true,
+                    "width": 1366,
+                    "height": 768
+                  },
+                  {
+                    "viewport": "768x1024",
+                    "isResponsive": true,
+                    "width": 768,
+                    "height": 1024
+                  },
+                  {
+                    "viewport": "375x667",
+                    "isResponsive": true,
+                    "width": 375,
+                    "height": 667
+                  }
+                ],
+                "responsiveScore": 100
+              },
+              "performanceScore": 100
+            }
+          ]
+        }
+      },
+      "summary": {
+        "averagePerformance": 100,
+        "averageInteractivity": 0,
+        "averageResponsiveness": 100,
+        "totalPages": 3
+      }
+    },
+    {
+      "tool": "lighthouse",
+      "application": "Angular SSR",
+      "description": "Angular with Server-Side Rendering",
+      "timestamp": "2025-08-31T17:53:26.257Z",
+      "baseUrl": "http://localhost:4000",
+      "pages": {
+        "Home": {
+          "name": "Home",
+          "path": "/",
+          "url": "http://localhost:4000/",
+          "runs": [
+            {
+              "run": 1,
+              "metrics": {
+                "firstContentfulPaint": 559.39405,
+                "largestContentfulPaint": 559.39405,
+                "firstInputDelay": 16,
+                "cumulativeLayoutShift": 0,
+                "speedIndex": 559.39405,
+                "totalBlockingTime": 0,
+                "timeToFirstByte": 13.085,
+                "interactive": 559.39405
+              },
+              "scores": {
+                "performance": 100,
+                "accessibility": 97,
+                "bestPractices": 100,
+                "seo": 80
+              },
+              "timestamp": "2025-08-31T17:53:37.216Z"
+            },
+            {
+              "run": 2,
+              "metrics": {
+                "firstContentfulPaint": 559.9051999999999,
+                "largestContentfulPaint": 559.9051999999999,
+                "firstInputDelay": 27,
+                "cumulativeLayoutShift": 0,
+                "speedIndex": 559.9051999999999,
+                "totalBlockingTime": 0,
+                "timeToFirstByte": 5.13,
+                "interactive": 559.9051999999999
+              },
+              "scores": {
+                "performance": 100,
+                "accessibility": 97,
+                "bestPractices": 100,
+                "seo": 80
+              },
+              "timestamp": "2025-08-31T17:53:47.452Z"
+            },
+            {
+              "run": 3,
+              "metrics": {
+                "firstContentfulPaint": 531.9912999999999,
+                "largestContentfulPaint": 531.9912999999999,
+                "firstInputDelay": 16,
+                "cumulativeLayoutShift": 0,
+                "speedIndex": 531.9912999999999,
+                "totalBlockingTime": 0,
+                "timeToFirstByte": 2.45,
+                "interactive": 531.9912999999999
+              },
+              "scores": {
+                "performance": 100,
+                "accessibility": 97,
+                "bestPractices": 100,
+                "seo": 80
+              },
+              "timestamp": "2025-08-31T17:53:57.377Z"
+            }
+          ]
+        }
+      },
+      "summary": {
+        "averagePerformance": 100,
+        "averageAccessibility": 97,
+        "averageBestPractices": 100,
+        "averageSEO": 80,
+        "totalPages": 3
+      }
+    },
+    {
+      "tool": "playwright",
+      "application": "Angular SSR",
+      "description": "Angular with Server-Side Rendering",
+      "timestamp": "2025-08-31T17:55:17.636Z",
+      "baseUrl": "http://localhost:4000",
+      "pages": {
+        "Home": {
+          "name": "Home",
+          "path": "/",
+          "url": "http://localhost:4000/",
+          "runs": [
+            {
+              "run": 1,
+              "performanceMetrics": {
+                "domContentLoaded": 96.89999999850988,
+                "loadComplete": 97.09999999776483,
+                "firstPaint": 56,
+                "firstContentfulPaint": 56,
+                "largestContentfulPaint": 0,
+                "domInteractive": 11.799999997019768,
+                "domComplete": 97.09999999776483,
+                "loadEventStart": 97.09999999776483,
+                "loadEventEnd": 97.09999999776483,
+                "responseStart": 3.5,
+                "requestStart": 1.5
+              },
+              "interactivityMetrics": {
+                "buttonClickTime": 0,
+                "hasInteractiveElements": false
+              },
+              "responsivenessMetrics": {
+                "viewports": [
+                  {
+                    "viewport": "1920x1080",
+                    "isResponsive": true,
+                    "width": 1920,
+                    "height": 1080
+                  },
+                  {
+                    "viewport": "1366x768",
+                    "isResponsive": true,
+                    "width": 1366,
+                    "height": 768
+                  },
+                  {
+                    "viewport": "768x1024",
+                    "isResponsive": true,
+                    "width": 768,
+                    "height": 1024
+                  },
+                  {
+                    "viewport": "375x667",
+                    "isResponsive": true,
+                    "width": 375,
+                    "height": 667
+                  }
+                ],
+                "responsiveScore": 100
+              },
+              "performanceScore": 100
+            },
+            {
+              "run": 2,
+              "performanceMetrics": {
+                "domContentLoaded": 97.80000000074506,
+                "loadComplete": 98,
+                "firstPaint": 56,
+                "firstContentfulPaint": 56,
+                "largestContentfulPaint": 0,
+                "domInteractive": 13.099999997764826,
+                "domComplete": 98,
+                "loadEventStart": 98,
+                "loadEventEnd": 98,
+                "responseStart": 3.399999998509884,
+                "requestStart": 1.5
+              },
+              "interactivityMetrics": {
+                "buttonClickTime": 0,
+                "hasInteractiveElements": false
+              },
+              "responsivenessMetrics": {
+                "viewports": [
+                  {
+                    "viewport": "1920x1080",
+                    "isResponsive": true,
+                    "width": 1920,
+                    "height": 1080
+                  },
+                  {
+                    "viewport": "1366x768",
+                    "isResponsive": true,
+                    "width": 1366,
+                    "height": 768
+                  },
+                  {
+                    "viewport": "768x1024",
+                    "isResponsive": true,
+                    "width": 768,
+                    "height": 1024
+                  },
+                  {
+                    "viewport": "375x667",
+                    "isResponsive": true,
+                    "width": 375,
+                    "height": 667
+                  }
+                ],
+                "responsiveScore": 100
+              },
+              "performanceScore": 100
+            },
+            {
+              "run": 3,
+              "performanceMetrics": {
+                "domContentLoaded": 96.69999999925494,
+                "loadComplete": 96.80000000074506,
+                "firstPaint": 80,
+                "firstContentfulPaint": 80,
+                "largestContentfulPaint": 0,
+                "domInteractive": 11.600000001490116,
+                "domComplete": 96.80000000074506,
+                "loadEventStart": 96.80000000074506,
+                "loadEventEnd": 96.80000000074506,
+                "responseStart": 3.5,
+                "requestStart": 2
+              },
+              "interactivityMetrics": {
+                "buttonClickTime": 0,
+                "hasInteractiveElements": false
+              },
+              "responsivenessMetrics": {
+                "viewports": [
+                  {
+                    "viewport": "1920x1080",
+                    "isResponsive": true,
+                    "width": 1920,
+                    "height": 1080
+                  },
+                  {
+                    "viewport": "1366x768",
+                    "isResponsive": true,
+                    "width": 1366,
+                    "height": 768
+                  },
+                  {
+                    "viewport": "768x1024",
+                    "isResponsive": true,
+                    "width": 768,
+                    "height": 1024
+                  },
+                  {
+                    "viewport": "375x667",
+                    "isResponsive": true,
+                    "width": 375,
+                    "height": 667
+                  }
+                ],
+                "responsiveScore": 100
+              },
+              "performanceScore": 100
+            }
+          ]
+        }
+      },
+      "summary": {
+        "averagePerformance": 100,
+        "averageInteractivity": 0,
+        "averageResponsiveness": 100,
+        "totalPages": 3
+      }
+    },
+    {
+      "tool": "lighthouse",
+      "application": "Next.js SSR",
+      "description": "Next.js with Server-Side Rendering",
+      "timestamp": "2025-08-31T17:51:58.633Z",
+      "baseUrl": "http://localhost:3000",
+      "pages": {
+        "Home": {
+          "name": "Home",
+          "path": "/",
+          "url": "http://localhost:3000/",
+          "runs": [
+            {
+              "run": 1,
+              "metrics": {
+                "firstContentfulPaint": 331.854,
+                "largestContentfulPaint": 451.854,
+                "firstInputDelay": 443,
+                "cumulativeLayoutShift": 0.00032003655546799755,
+                "speedIndex": 4640.2764896663275,
+                "totalBlockingTime": 390.03649999999993,
+                "timeToFirstByte": 7638.89,
+                "interactive": 2514.8540000000003
+              },
+              "scores": {
+                "performance": 73,
+                "accessibility": 100,
+                "bestPractices": 100,
+                "seo": 100
+              },
+              "timestamp": "2025-08-31T17:52:24.477Z"
+            },
+            {
+              "run": 2,
+              "metrics": {
+                "firstContentfulPaint": 263.105,
+                "largestContentfulPaint": 483.105,
+                "firstInputDelay": 340,
+                "cumulativeLayoutShift": 0.00033335960073548727,
+                "speedIndex": 263.105,
+                "totalBlockingTime": 290,
+                "timeToFirstByte": 65.589,
+                "interactive": 2283.105
+              },
+              "scores": {
+                "performance": 88,
+                "accessibility": 100,
+                "bestPractices": 100,
+                "seo": 100
+              },
+              "timestamp": "2025-08-31T17:52:36.311Z"
+            },
+            {
+              "run": 3,
+              "metrics": {
+                "firstContentfulPaint": 349.0145,
+                "largestContentfulPaint": 559.343,
+                "firstInputDelay": 353.9999999999998,
+                "cumulativeLayoutShift": 0.00032003655546799755,
+                "speedIndex": 349.0145,
+                "totalBlockingTime": 303.9999999999998,
+                "timeToFirstByte": 57.381,
+                "interactive": 2293.343
+              },
+              "scores": {
+                "performance": 87,
+                "accessibility": 100,
+                "bestPractices": 100,
+                "seo": 100
+              },
+              "timestamp": "2025-08-31T17:52:48.056Z"
+            }
+          ]
+        }
+      },
+      "summary": {
+        "averagePerformance": 82.66666666666667,
+        "averageAccessibility": 100,
+        "averageBestPractices": 100,
+        "averageSEO": 100,
+        "totalPages": 3
+      }
+    },
+    {
+      "tool": "playwright",
+      "application": "Next.js SSR",
+      "description": "Next.js with Server-Side Rendering",
+      "timestamp": "2025-08-31T17:54:46.485Z",
+      "baseUrl": "http://localhost:3000",
+      "pages": {
+        "Home": {
+          "name": "Home",
+          "path": "/",
+          "url": "http://localhost:3000/",
+          "runs": [
+            {
+              "run": 1,
+              "performanceMetrics": {
+                "domContentLoaded": 144.20000000298023,
+                "loadComplete": 636.1000000014901,
+                "firstPaint": 152,
+                "firstContentfulPaint": 152,
+                "largestContentfulPaint": 0,
+                "domInteractive": 144.10000000149012,
+                "domComplete": 636.1000000014901,
+                "loadEventStart": 636.1000000014901,
+                "loadEventEnd": 636.1000000014901,
+                "responseStart": 80.70000000298023,
+                "requestStart": 5.400000002235174
+              },
+              "interactivityMetrics": {
+                "buttonClickTime": 44,
+                "hasInteractiveElements": true
+              },
+              "responsivenessMetrics": {
+                "viewports": [
+                  {
+                    "viewport": "1920x1080",
+                    "isResponsive": true,
+                    "width": 1920,
+                    "height": 1080
+                  },
+                  {
+                    "viewport": "1366x768",
+                    "isResponsive": true,
+                    "width": 1366,
+                    "height": 768
+                  },
+                  {
+                    "viewport": "768x1024",
+                    "isResponsive": true,
+                    "width": 768,
+                    "height": 1024
+                  },
+                  {
+                    "viewport": "375x667",
+                    "isResponsive": true,
+                    "width": 375,
+                    "height": 667
+                  }
+                ],
+                "responsiveScore": 100
+              },
+              "performanceScore": 100
+            },
+            {
+              "run": 2,
+              "performanceMetrics": {
+                "domContentLoaded": 125.89999999850988,
+                "loadComplete": 624.0999999977648,
+                "firstPaint": 132,
+                "firstContentfulPaint": 132,
+                "largestContentfulPaint": 0,
+                "domInteractive": 125.89999999850988,
+                "domComplete": 624.0999999977648,
+                "loadEventStart": 624.0999999977648,
+                "loadEventEnd": 624.0999999977648,
+                "responseStart": 66.29999999701977,
+                "requestStart": 1.7999999970197678
+              },
+              "interactivityMetrics": {
+                "buttonClickTime": 26,
+                "hasInteractiveElements": true
+              },
+              "responsivenessMetrics": {
+                "viewports": [
+                  {
+                    "viewport": "1920x1080",
+                    "isResponsive": true,
+                    "width": 1920,
+                    "height": 1080
+                  },
+                  {
+                    "viewport": "1366x768",
+                    "isResponsive": true,
+                    "width": 1366,
+                    "height": 768
+                  },
+                  {
+                    "viewport": "768x1024",
+                    "isResponsive": true,
+                    "width": 768,
+                    "height": 1024
+                  },
+                  {
+                    "viewport": "375x667",
+                    "isResponsive": true,
+                    "width": 375,
+                    "height": 667
+                  }
+                ],
+                "responsiveScore": 100
+              },
+              "performanceScore": 100
+            },
+            {
+              "run": 3,
+              "performanceMetrics": {
+                "domContentLoaded": 114.69999999925494,
+                "loadComplete": 603.6000000014901,
+                "firstPaint": 120,
+                "firstContentfulPaint": 120,
+                "largestContentfulPaint": 0,
+                "domInteractive": 114.60000000149012,
+                "domComplete": 603.6000000014901,
+                "loadEventStart": 603.6000000014901,
+                "loadEventEnd": 603.6000000014901,
+                "responseStart": 59.5,
+                "requestStart": 1.5
+              },
+              "interactivityMetrics": {
+                "buttonClickTime": 27,
+                "hasInteractiveElements": true
+              },
+              "responsivenessMetrics": {
+                "viewports": [
+                  {
+                    "viewport": "1920x1080",
+                    "isResponsive": true,
+                    "width": 1920,
+                    "height": 1080
+                  },
+                  {
+                    "viewport": "1366x768",
+                    "isResponsive": true,
+                    "width": 1366,
+                    "height": 768
+                  },
+                  {
+                    "viewport": "768x1024",
+                    "isResponsive": true,
+                    "width": 768,
+                    "height": 1024
+                  },
+                  {
+                    "viewport": "375x667",
+                    "isResponsive": true,
+                    "width": 375,
+                    "height": 667
+                  }
+                ],
+                "responsiveScore": 100
+              },
+              "performanceScore": 100
+            }
+          ]
+        }
+      },
+      "summary": {
+        "averagePerformance": 100,
+        "averageInteractivity": 32.333333333333336,
+        "averageResponsiveness": 100,
+        "totalPages": 3
+      }
+    },
+    {
+      "tool": "lighthouse",
+      "application": "React CSR",
+      "description": "React Client-Side Rendering",
+      "timestamp": "2025-08-31T17:53:59.709Z",
+      "baseUrl": "http://localhost:5173",
+      "pages": {
+        "Home": {
+          "name": "Home",
+          "path": "/",
+          "url": "http://localhost:5173/",
+          "runs": [
+            {
+              "run": 1,
+              "metrics": {
+                "firstContentfulPaint": 1348.6180749999999,
+                "largestContentfulPaint": 2025.9399749999998,
+                "firstInputDelay": 16,
+                "cumulativeLayoutShift": 0.0013617021276595745,
+                "speedIndex": 4407.86892429129,
+                "totalBlockingTime": 0,
+                "timeToFirstByte": 30.052,
+                "interactive": 1348.6180749999999
+              },
+              "scores": {
+                "performance": 78,
+                "accessibility": 95,
+                "bestPractices": 100,
+                "seo": 82
+              },
+              "timestamp": "2025-08-31T17:54:16.967Z"
+            },
+            {
+              "run": 2,
+              "metrics": {
+                "firstContentfulPaint": 1085.1592999999998,
+                "largestContentfulPaint": 1680.4908999999998,
+                "firstInputDelay": 16,
+                "cumulativeLayoutShift": 0.0013617021276595745,
+                "speedIndex": 1085.1592999999998,
+                "totalBlockingTime": 0,
+                "timeToFirstByte": 3.645,
+                "interactive": 1085.1592999999998
+              },
+              "scores": {
+                "performance": 91,
+                "accessibility": 95,
+                "bestPractices": 100,
+                "seo": 82
+              },
+              "timestamp": "2025-08-31T17:54:27.409Z"
+            },
+            {
+              "run": 3,
+              "metrics": {
+                "firstContentfulPaint": 1061.9168999999997,
+                "largestContentfulPaint": 1651.7796999999996,
+                "firstInputDelay": 16,
+                "cumulativeLayoutShift": 0.0013617021276595745,
+                "speedIndex": 1061.9168999999997,
+                "totalBlockingTime": 0,
+                "timeToFirstByte": 3.5889999999999995,
+                "interactive": 1061.9168999999997
+              },
+              "scores": {
+                "performance": 92,
+                "accessibility": 95,
+                "bestPractices": 100,
+                "seo": 82
+              },
+              "timestamp": "2025-08-31T17:54:37.893Z"
+            }
+          ]
+        }
+      },
+      "summary": {
+        "averagePerformance": 87,
+        "averageAccessibility": 95,
+        "averageBestPractices": 100,
+        "averageSEO": 82,
+        "totalPages": 3
+      }
+    },
+    {
+      "tool": "playwright",
+      "application": "React CSR",
+      "description": "React Client-Side Rendering",
+      "timestamp": "2025-08-31T17:55:31.792Z",
+      "baseUrl": "http://localhost:5173",
+      "pages": {
+        "Home": {
+          "name": "Home",
+          "path": "/",
+          "url": "http://localhost:5173/",
+          "runs": [
+            {
+              "run": 1,
+              "performanceMetrics": {
+                "domContentLoaded": 100.60000000149012,
+                "loadComplete": 101.19999999925494,
+                "firstPaint": 148,
+                "firstContentfulPaint": 148,
+                "largestContentfulPaint": 0,
+                "domInteractive": 12.199999999254942,
+                "domComplete": 101.19999999925494,
+                "loadEventStart": 101.19999999925494,
+                "loadEventEnd": 101.19999999925494,
+                "responseStart": 3.899999998509884,
+                "requestStart": 1.5
+              },
+              "interactivityMetrics": {
+                "buttonClickTime": 45,
+                "hasInteractiveElements": true
+              },
+              "responsivenessMetrics": {
+                "viewports": [
+                  {
+                    "viewport": "1920x1080",
+                    "isResponsive": true,
+                    "width": 1920,
+                    "height": 1080
+                  },
+                  {
+                    "viewport": "1366x768",
+                    "isResponsive": true,
+                    "width": 1366,
+                    "height": 768
+                  },
+                  {
+                    "viewport": "768x1024",
+                    "isResponsive": true,
+                    "width": 768,
+                    "height": 1024
+                  },
+                  {
+                    "viewport": "375x667",
+                    "isResponsive": true,
+                    "width": 375,
+                    "height": 667
+                  }
+                ],
+                "responsiveScore": 100
+              },
+              "performanceScore": 100
+            },
+            {
+              "run": 2,
+              "performanceMetrics": {
+                "domContentLoaded": 94.39999999850988,
+                "loadComplete": 95.09999999776483,
+                "firstPaint": 140,
+                "firstContentfulPaint": 140,
+                "largestContentfulPaint": 0,
+                "domInteractive": 12,
+                "domComplete": 95,
+                "loadEventStart": 95.09999999776483,
+                "loadEventEnd": 95.09999999776483,
+                "responseStart": 4.399999998509884,
+                "requestStart": 1.800000000745058
+              },
+              "interactivityMetrics": {
+                "buttonClickTime": 42,
+                "hasInteractiveElements": true
+              },
+              "responsivenessMetrics": {
+                "viewports": [
+                  {
+                    "viewport": "1920x1080",
+                    "isResponsive": true,
+                    "width": 1920,
+                    "height": 1080
+                  },
+                  {
+                    "viewport": "1366x768",
+                    "isResponsive": true,
+                    "width": 1366,
+                    "height": 768
+                  },
+                  {
+                    "viewport": "768x1024",
+                    "isResponsive": true,
+                    "width": 768,
+                    "height": 1024
+                  },
+                  {
+                    "viewport": "375x667",
+                    "isResponsive": true,
+                    "width": 375,
+                    "height": 667
+                  }
+                ],
+                "responsiveScore": 100
+              },
+              "performanceScore": 100
+            },
+            {
+              "run": 3,
+              "performanceMetrics": {
+                "domContentLoaded": 87.69999999925494,
+                "loadComplete": 88.39999999850988,
+                "firstPaint": 128,
+                "firstContentfulPaint": 128,
+                "largestContentfulPaint": 0,
+                "domInteractive": 11.599999997764826,
+                "domComplete": 88.39999999850988,
+                "loadEventStart": 88.39999999850988,
+                "loadEventEnd": 88.39999999850988,
+                "responseStart": 4.599999997764826,
+                "requestStart": 1.800000000745058
+              },
+              "interactivityMetrics": {
+                "buttonClickTime": 34,
+                "hasInteractiveElements": true
+              },
+              "responsivenessMetrics": {
+                "viewports": [
+                  {
+                    "viewport": "1920x1080",
+                    "isResponsive": true,
+                    "width": 1920,
+                    "height": 1080
+                  },
+                  {
+                    "viewport": "1366x768",
+                    "isResponsive": true,
+                    "width": 1366,
+                    "height": 768
+                  },
+                  {
+                    "viewport": "768x1024",
+                    "isResponsive": true,
+                    "width": 768,
+                    "height": 1024
+                  },
+                  {
+                    "viewport": "375x667",
+                    "isResponsive": true,
+                    "width": 375,
+                    "height": 667
+                  }
+                ],
+                "responsiveScore": 100
+              },
+              "performanceScore": 100
+            }
+          ]
+        }
+      },
+      "summary": {
+        "averagePerformance": 100,
+        "averageInteractivity": 40.333333333333336,
+        "averageResponsiveness": 100,
+        "totalPages": 3
+      }
+    }
+  ],
+  "bundleAnalysis": {
+    "applications": [
+      {
+        "name": "Next.js",
+        "type": "SSR",
+        "totalSize": 90494442,
+        "totalSizeMB": 86.30222511291504,
+        "breakdown": {
+          "javascript": {
+            "size": 15745374,
+            "sizeMB": 15.015958786010742,
+            "percentage": 17.39927188014486
+          },
+          "css": {
+            "size": 10618,
+            "sizeMB": 0.010126113891601562,
+            "percentage": 0.011733317279308712
+          },
+          "html": {
+            "size": 0,
+            "sizeMB": 0,
+            "percentage": 0
+          },
+          "other": {
+            "size": 74738450,
+            "sizeMB": 71.2761402130127,
+            "percentage": 82.58899480257583
+          }
+        },
+        "files": {
+          "js": 24,
+          "css": 2,
+          "html": 0,
+          "total": 26
+        },
+        "timestamp": "2025-08-31T18:16:45.027Z"
+      },
+      {
+        "name": "React",
+        "type": "CSR",
+        "totalSize": 195528,
+        "totalSizeMB": 0.18647003173828125,
+        "breakdown": {
+          "javascript": {
+            "size": 188056,
+            "sizeMB": 0.17934417724609375,
+            "percentage": 96.1785524323882
+          },
+          "css": {
+            "size": 1385,
+            "sizeMB": 0.0013208389282226562,
+            "percentage": 0.7083384476903564
+          },
+          "html": {
+            "size": 464,
+            "sizeMB": 0.0004425048828125,
+            "percentage": 0.23730616586882697
+          },
+          "other": {
+            "size": 5623,
+            "sizeMB": 0.005362510681152344,
+            "percentage": 2.8758029540526167
+          }
+        },
+        "files": {
+          "js": 1,
+          "css": 1,
+          "html": 1,
+          "total": 3
+        },
+        "timestamp": "2025-08-31T18:16:45.034Z"
+      },
+      {
+        "name": "Angular",
+        "type": "CSR",
+        "totalSize": 276593,
+        "totalSizeMB": 0.2637796401977539,
+        "breakdown": {
+          "javascript": {
+            "size": 242822,
+            "sizeMB": 0.23157310485839844,
+            "percentage": 87.790363458222
+          },
+          "css": {
+            "size": 0,
+            "sizeMB": 0,
+            "percentage": 0
+          },
+          "html": {
+            "size": 493,
+            "sizeMB": 0.00047016143798828125,
+            "percentage": 0.1782402302299769
+          },
+          "other": {
+            "size": 33278,
+            "sizeMB": 0.03173637390136719,
+            "percentage": 12.031396311548015
+          }
+        },
+        "files": {
+          "js": 2,
+          "css": 1,
+          "html": 1,
+          "total": 4
+        },
+        "timestamp": "2025-08-31T18:16:45.041Z"
+      },
+      {
+        "name": "Angular SSR",
+        "type": "SSR",
+        "totalSize": 2725092,
+        "totalSizeMB": 2.5988502502441406,
+        "breakdown": {
+          "javascript": {
+            "size": 278401,
+            "sizeMB": 0.2655038833618164,
+            "percentage": 10.216205544620145
+          },
+          "css": {
+            "size": 0,
+            "sizeMB": 0,
+            "percentage": 0
+          },
+          "html": {
+            "size": 22365,
+            "sizeMB": 0.02132892608642578,
+            "percentage": 0.8207062367068708
+          },
+          "other": {
+            "size": 2424326,
+            "sizeMB": 2.3120174407958984,
+            "percentage": 88.96308821867298
+          }
+        },
+        "files": {
+          "js": 2,
+          "css": 1,
+          "html": 3,
+          "total": 6
+        },
+        "timestamp": "2025-08-31T18:16:45.061Z"
+      }
+    ],
+    "summary": {
+      "totalApplications": 4,
+      "csrApplications": 2,
+      "ssrApplications": 2,
+      "averageCSRSize": 0.22512483596801758,
+      "averageSSRSize": 44.45053768157959,
+      "sizeDifference": 44.22541284561157,
+      "sizeDifferencePercentage": 19644.839564433692
+    },
+    "timestamp": "2025-08-31T18:16:45.063Z"
+  }
+}

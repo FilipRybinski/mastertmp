@@ -1,37 +1,24 @@
-      █ Next.js SSR - browse key pages
+      █ Next.js SSR - basic functionality
 
-        ✗ GET / -> 200
-         ↳  30% — ✓ 12 / ✗ 28
-        ✗ GET /products -> 200
-         ↳  38% — ✓ 12 / ✗ 19
-        ✗ GET /products-ssr -> 200
-         ↳  24% — ✓ 6 / ✗ 19
-        ✗ GET /products/table -> 200
-         ↳  25% — ✓ 4 / ✗ 12
-        ✗ GET /product/1 -> 200
-         ↳  33% — ✓ 4 / ✗ 8
-        ✗ GET /product/50 -> 200
-         ↳  16% — ✓ 2 / ✗ 10
-        ✗ GET /contact -> 200
-         ↳  50% — ✓ 2 / ✗ 2
-        ✗ GET /about -> 200
-         ↳  25% — ✓ 1 / ✗ 3
+        ✓ GET / -> 200
+        ✓ GET /products -> 200
+        ✓ GET /contact -> 200
 
-      checks.........................: 29.86% ✓ 43       ✗ 101 
-      data_received..................: 74 MB  189 kB/s
-      data_sent......................: 15 kB  37 B/s
-      group_duration.................: avg=3m12s    min=1m47s   med=3m20s    max=4m21s  p(90)=4m17s    p(95)=4m19s   
-      http_req_blocked...............: avg=355.54µs min=0s      med=504.59µs max=1.81ms p(90)=810.41µs p(95)=946.02µs
-      http_req_connecting............: avg=297.74µs min=0s      med=0s       max=1.2ms  p(90)=719.83µs p(95)=830.32µs
-      http_req_duration..............: avg=46.04s   min=51.27ms med=59.99s   max=1m0s   p(90)=1m0s     p(95)=1m0s    
-        { expected_response:true }...: avg=13.28s   min=51.27ms med=164.35ms max=52.02s p(90)=42.01s   p(95)=50.8s   
-      http_req_failed................: 70.13% ✓ 101      ✗ 43  
-      http_req_receiving.............: avg=1.83s    min=0s      med=0s       max=58.34s p(90)=1.5s     p(95)=8.86s   
-      http_req_sending...............: avg=3.02s    min=0s      med=0s       max=37.92s p(90)=690.74µs p(95)=35.3s   
-      http_req_tls_handshaking.......: avg=0s       min=0s      med=0s       max=0s     p(90)=0s       p(95)=0s      
-      http_req_waiting...............: avg=41.18s   min=41.83ms med=59.99s   max=1m0s   p(90)=1m0s     p(95)=1m0s    
-      http_reqs......................: 144    0.36923/s
-      iteration_duration.............: avg=3m12s    min=1m47s   med=3m20s    max=4m21s  p(90)=4m17s    p(95)=4m19s   
-      iterations.....................: 4      0.010256/s
-      vus............................: 39     min=1      max=39
-      vus_max........................: 40     min=40     max=40
+      checks.........................: 100.00% ✓ 5532      ✗ 0   
+      data_received..................: 79 MB   217 kB/s
+      data_sent......................: 393 kB  1.1 kB/s
+      group_duration.................: avg=3.76s    min=2.14s   med=3.96s    max=5.5s     p(90)=5.05s    p(95)=5.19s   
+      http_req_blocked...............: avg=6.11µs   min=0s      med=0s       max=1.63ms   p(90)=0s       p(95)=0s      
+      http_req_connecting............: avg=3.52µs   min=0s      med=0s       max=1.19ms   p(90)=0s       p(95)=0s      
+      http_req_duration..............: avg=588.81ms min=37.45ms med=624.26ms max=1.52s    p(90)=1.05s    p(95)=1.17s   
+        { expected_response:true }...: avg=588.81ms min=37.45ms med=624.26ms max=1.52s    p(90)=1.05s    p(95)=1.17s   
+      http_req_failed................: 0.00%   ✓ 0         ✗ 5532
+      http_req_receiving.............: avg=39.89ms  min=2.59ms  med=31ms     max=425.46ms p(90)=67.18ms  p(95)=108.01ms
+      http_req_sending...............: avg=6.82µs   min=0s      med=0s       max=1.63ms   p(90)=0s       p(95)=0s      
+      http_req_tls_handshaking.......: avg=0s       min=0s      med=0s       max=0s       p(90)=0s       p(95)=0s      
+      http_req_waiting...............: avg=548.91ms min=34.09ms med=581.11ms max=1.46s    p(90)=985.71ms p(95)=1.11s   
+      http_reqs......................: 5532    15.246841/s
+      iteration_duration.............: avg=3.76s    min=2.14s   med=3.96s    max=5.5s     p(90)=5.05s    p(95)=5.19s   
+      iterations.....................: 1844    5.08228/s
+      vus............................: 7       min=1       max=39
+      vus_max........................: 40      min=40      max=40

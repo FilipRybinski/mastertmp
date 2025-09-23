@@ -1,5 +1,4 @@
 #!/usr/bin/env python3
-# -*- coding: utf-8 -*-
 
 import os
 import json
@@ -9,7 +8,6 @@ import pandas as pd
 import matplotlib.pyplot as plt
 import matplotlib.patches as mpatches
 
-# Ustawienia dla lepszej jakości wykresów
 plt.style.use('default')
 plt.rcParams['font.family'] = 'DejaVu Sans'
 plt.rcParams['axes.unicode_minus'] = False
@@ -30,20 +28,17 @@ class ChartGenerator:
         self.bundle_path = './bundle-analysis/bundle-analysis.json'
         os.makedirs(self.output_dir, exist_ok=True)
         
-        # Kolory dla różnych narzędzi
         self.tool_colors = {
             'Lighthouse': '#4285F4',
             'Playwright': '#34A853',
             'Load Testing': '#FBBC05',
         }
         
-        # Kolory dla CSR vs SSR
         self.rendering_colors = {
             'CSR': '#FF6B6B',
             'SSR': '#4ECDC4',
         }
 
-        # Kolory dla frameworków
         self.framework_colors = {
             'Angular': '#DD0031',
             'React': '#61DAFB',
@@ -51,7 +46,6 @@ class ChartGenerator:
             'Angular SSR': '#DD0031',
         }
 
-        # Metryki Core Web Vitals
         self.core_web_vitals = [
             'firstContentfulPaint',
             'largestContentfulPaint',
@@ -63,7 +57,6 @@ class ChartGenerator:
             'interactive'
         ]
 
-        # Wyniki obliczone
         self.entries = []
         self.raw_docs = []
         self.bundle_entries = []
@@ -71,12 +64,10 @@ class ChartGenerator:
     def _load_json_results(self) -> List[Dict[str, Any]]:
         """Wczytuje wszystkie pliki JSON z wynikami testów."""
         if not os.path.exists(self.results_dir):
-            print(f"❌ Katalog wyników nie istnieje: {self.results_dir}")
             return []
 
         json_files = [f for f in os.listdir(self.results_dir) if f.endswith('.json')]
         if not json_files:
-            print(f"❌ Brak plików JSON w katalogu: {self.results_dir}")
             return []
 
         results = []
@@ -85,7 +76,6 @@ class ChartGenerator:
             try:
                 with open(filepath, 'r', encoding='utf-8') as f:
                     data = json.load(f)
-                    # Normalizuj nazwę narzędzia
                     if 'tool' in data:
                         data['tool'] = self._normalize_tool_label(data['tool'])
                     else:
@@ -100,9 +90,8 @@ class ChartGenerator:
                     
                     results.append(data)
             except Exception as e:
-                print(f"⚠️ Błąd wczytywania {filename}: {e}")
+                pass
 
-        print(f"✅ Wczytano {len(results)} plików wyników")
         return results
 
     def _normalize_tool_label(self, raw: Any) -> str:
@@ -227,7 +216,6 @@ class ChartGenerator:
 
         self.raw_docs = raw_docs
         self.entries = entries
-        print(f"✅ Przetworzono {len(entries)} wpisów z metrykami")
 
     def _load_bundle_analysis(self):
         """Wczytuje analizę bundle size."""
@@ -236,37 +224,27 @@ class ChartGenerator:
                 with open(self.bundle_path, 'r', encoding='utf-8') as f:
                     bundle_data = json.load(f)
                     self.bundle_entries = bundle_data.get('applications', [])
-                    print(f"✅ Wczytano analizę bundle size: {len(self.bundle_entries)} aplikacji")
             except Exception as e:
-                print(f"⚠️ Błąd wczytywania bundle analysis: {e}")
+                pass
         else:
-            print("ℹ️ Plik bundle analysis nie istnieje - pomijam")
+            pass
 
-    # ============================
-    # WYKRESY DLA MAGISTERKI
-    # ============================
 
     def _create_core_web_vitals_comparison(self):
         """Wykres 1: Porównanie Core Web Vitals - CSR vs SSR"""
         if not self.entries:
-            print("❌ Brak danych do wykresu Core Web Vitals")
             return
 
-        # Filtruj tylko Lighthouse i Playwright
         cwv_entries = [e for e in self.entries if e['tool'] in ['Lighthouse', 'Playwright']]
         if not cwv_entries:
-            print("❌ Brak danych Core Web Vitals")
             return
 
-        # Przygotuj dane
         csr_data = [e for e in cwv_entries if e['rendering_type'] == 'CSR']
         ssr_data = [e for e in cwv_entries if e['rendering_type'] == 'SSR']
         
         if not csr_data or not ssr_data:
-            print("❌ Brak danych CSR lub SSR do porównania")
             return
 
-        # Metryki do porównania
         metrics_to_compare = [
              ('firstContentfulPaint', 'Pierwsze Wyrenderowanie Treści (FCP)', 'ms'),
              ('largestContentfulPaint', 'Największe Wyrenderowanie Treści (LCP)', 'ms'),
@@ -280,7 +258,6 @@ class ChartGenerator:
         for i, (metric_key, metric_name, unit) in enumerate(metrics_to_compare):
             ax = axes[i]
             
-            # Zbierz wartości dla CSR i SSR
             csr_values = []
             ssr_values = []
             
@@ -293,7 +270,6 @@ class ChartGenerator:
                     ssr_values.append(entry['metrics'][metric_key])
             
             if csr_values and ssr_values:
-                # Box plot
                 data = [csr_values, ssr_values]
                 labels = ['CSR (Angular, React)', 'SSR (Angular SSR, Next.js)']
                 colors = [self.rendering_colors['CSR'], self.rendering_colors['SSR']]
@@ -307,7 +283,6 @@ class ChartGenerator:
                 ax.set_ylabel(f'Czas ({unit})', fontsize=10)
                 ax.grid(True, alpha=0.3)
                 
-                # Dodaj statystyki
                 csr_avg = np.mean(csr_values)
                 ssr_avg = np.mean(ssr_values)
                 ax.text(0.02, 0.98, f'CSR: {csr_avg:.0f} {unit}\nSSR: {ssr_avg:.0f} {unit}', 
@@ -324,23 +299,18 @@ class ChartGenerator:
         output_path = os.path.join(self.output_dir, '01_core_web_vitals_csr_vs_ssr.png')
         plt.savefig(output_path, dpi=300, bbox_inches='tight')
         plt.close()
-        print(f"✅ Zapisano wykres: {output_path}")
 
     def _create_framework_performance_comparison(self):
         """Wykres 2: Porównanie wydajności frameworków - Angular vs React"""
         if not self.entries:
-            print("❌ Brak danych do wykresu wydajności frameworków")
             return
 
-        # Grupuj dane według frameworka
         angular_data = [e for e in self.entries if 'Angular' in e['framework']]
         react_data = [e for e in self.entries if 'React' in e['framework']]
         
         if not angular_data or not react_data:
-            print("❌ Brak danych Angular lub React do porównania")
             return
 
-        # Metryki do porównania
         metrics_to_compare = [
             ('firstContentfulPaint', 'Pierwsze Wyrenderowanie Treści (FCP)', 'ms'),
             ('largestContentfulPaint', 'Największe Wyrenderowanie Treści (LCP)', 'ms'),
@@ -354,7 +324,6 @@ class ChartGenerator:
         for i, (metric_key, metric_name, unit) in enumerate(metrics_to_compare):
             ax = axes[i]
             
-            # Zbierz wartości dla Angular i React
             angular_values = []
             react_values = []
             
@@ -367,7 +336,6 @@ class ChartGenerator:
                     react_values.append(entry['metrics'][metric_key])
             
             if angular_values and react_values:
-                # Box plot
                 data = [angular_values, react_values]
                 labels = ['Angular (CSR/SSR)', 'React (CSR)']
                 colors = [self.framework_colors['Angular'], self.framework_colors['React']]
@@ -381,7 +349,6 @@ class ChartGenerator:
                 ax.set_ylabel(f'Czas ({unit})', fontsize=10)
                 ax.grid(True, alpha=0.3)
                 
-                # Dodaj statystyki
                 angular_avg = np.mean(angular_values)
                 react_avg = np.mean(react_values)
                 ax.text(0.02, 0.98, f'Angular: {angular_avg:.0f} {unit}\nReact: {react_avg:.0f} {unit}', 
@@ -398,28 +365,22 @@ class ChartGenerator:
         output_path = os.path.join(self.output_dir, '02_framework_performance_comparison.png')
         plt.savefig(output_path, dpi=300, bbox_inches='tight')
         plt.close()
-        print(f"✅ Zapisano wykres: {output_path}")
 
     def _create_rendering_type_analysis(self):
         """Wykres 3: Analiza CSR vs SSR - wszystkie metryki"""
         if not self.entries:
-            print("❌ Brak danych do analizy CSR vs SSR")
             return
 
-        # Grupuj dane według typu renderowania
         csr_data = [e for e in self.entries if e['rendering_type'] == 'CSR']
         ssr_data = [e for e in self.entries if e['rendering_type'] == 'SSR']
         
         if not csr_data or not ssr_data:
-            print("❌ Brak danych CSR lub SSR do analizy")
             return
 
-        # Przygotuj dane dla wszystkich metryk
         all_metrics = set()
         for entry in self.entries:
             all_metrics.update(entry['metrics'].keys())
         
-        # Wybierz najważniejsze metryki
         important_metrics = [
             'firstContentfulPaint', 'largestContentfulPaint', 'domContentLoaded',
             'loadEvent', 'firstPaint', 'domInteractive', 'domComplete'
@@ -428,10 +389,8 @@ class ChartGenerator:
         available_metrics = [m for m in important_metrics if m in all_metrics]
         
         if not available_metrics:
-            print("❌ Brak dostępnych metryk do analizy")
             return
 
-        # Tworzenie wykresu
         fig, ax = plt.subplots(figsize=(14, 8))
         
         x = np.arange(len(available_metrics))
@@ -460,7 +419,6 @@ class ChartGenerator:
                 ssr_means.append(0)
                 ssr_stds.append(0)
 
-        # Wykres słupkowy z błędami
         bars1 = ax.bar(x - width/2, csr_means, width, label='CSR (Angular, React)', 
                        color=self.rendering_colors['CSR'], alpha=0.7, yerr=csr_stds, capsize=5)
         bars2 = ax.bar(x + width/2, ssr_means, width, label='SSR (Angular SSR, Next.js)', 
@@ -474,7 +432,6 @@ class ChartGenerator:
         ax.legend()
         ax.grid(True, alpha=0.3)
 
-        # Dodaj wartości na słupkach
         for bars in [bars1, bars2]:
             for bar in bars:
                 height = bar.get_height()
@@ -486,25 +443,20 @@ class ChartGenerator:
         output_path = os.path.join(self.output_dir, '03_rendering_type_analysis.png')
         plt.savefig(output_path, dpi=300, bbox_inches='tight')
         plt.close()
-        print(f"✅ Zapisano wykres: {output_path}")
 
     def _create_bundle_size_comparison(self):
         """Wykres 4: Porównanie bundle size - CSR vs SSR"""
         if not self.bundle_entries:
-            print("ℹ️ Brak danych bundle size - pomijam")
             return
 
-        # Przygotuj dane
         csr_apps = [app for app in self.bundle_entries if app.get('type') == 'CSR']
         ssr_apps = [app for app in self.bundle_entries if app.get('type') == 'SSR']
         
         if not csr_apps and not ssr_apps:
-            print("ℹ️ Brak danych bundle size do porównania")
             return
 
         fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(16, 6))
         
-        # Wykres 1: Porównanie rozmiaru aplikacji
         if csr_apps and ssr_apps:
             csr_names = [app['name'] for app in csr_apps]
             csr_sizes = [app['totalSizeMB'] for app in csr_apps]
@@ -531,7 +483,6 @@ class ChartGenerator:
             ax2.set_xticklabels(normalized_ssr_names, rotation=45, ha='right')
             ax2.grid(True, alpha=0.3)
             
-            # Dodaj wartości na słupkach
             for bars in [bars1, bars2]:
                 for bar in bars:
                     height = bar.get_height()
@@ -539,7 +490,6 @@ class ChartGenerator:
                     ax.text(bar.get_x() + bar.get_width()/2., height + height*0.01,
                            f'{height:.2f}', ha='center', va='bottom', fontsize=8)
 
-        # Wykres 2: Porównanie średniego rozmiaru
         if csr_apps and ssr_apps:
             csr_avg = np.mean([app['totalSizeMB'] for app in csr_apps])
             ssr_avg = np.mean([app['totalSizeMB'] for app in ssr_apps])
@@ -553,7 +503,6 @@ class ChartGenerator:
             ax2.set_ylabel('Rozmiar (MB)')
             ax2.grid(True, alpha=0.3)
             
-            # Dodaj wartości na słupkach
             for bar in bars:
                 height = bar.get_height()
                 ax2.text(bar.get_x() + bar.get_width()/2., height + height*0.01,
@@ -565,15 +514,12 @@ class ChartGenerator:
         output_path = os.path.join(self.output_dir, '04_bundle_size_comparison.png')
         plt.savefig(output_path, dpi=300, bbox_inches='tight')
         plt.close()
-        print(f"✅ Zapisano wykres: {output_path}")
 
     def _create_performance_score_comparison(self):
         """Wykres 5: Porównanie wyników wydajności - wszystkie aplikacje"""
         if not self.entries:
-            print("❌ Brak danych do wykresu wyników wydajności")
             return
 
-        # Przygotuj dane
         app_scores = {}
         for entry in self.entries:
             app = entry['application']
@@ -583,7 +529,6 @@ class ChartGenerator:
                 app_scores[app] = {}
             
             if tool == 'Lighthouse':
-                # Lighthouse ma scores
                 if 'raw_data' in entry and 'pages' in entry['raw_data']:
                     for page_data in entry['raw_data']['pages'].values():
                         if 'runs' in page_data and page_data['runs']:
@@ -591,7 +536,6 @@ class ChartGenerator:
                             if 'scores' in run:
                                 app_scores[app]['lighthouse'] = run['scores']['performance']
             elif tool == 'Playwright':
-                # Playwright ma performanceScore
                 if 'raw_data' in entry and 'pages' in entry['raw_data']:
                     scores = []
                     for page_data in entry['raw_data']['pages'].values():
@@ -603,25 +547,20 @@ class ChartGenerator:
                         app_scores[app]['playwright'] = np.mean(scores)
 
         if not app_scores:
-            print("❌ Brak danych o wynikach wydajności")
             return
 
-        # Przygotuj dane do wykresu
         apps = list(app_scores.keys())
         lighthouse_scores = [app_scores[app].get('lighthouse', 0) for app in apps]
         playwright_scores = [app_scores[app].get('playwright', 0) for app in apps]
         
-        # Określ typ renderowania dla każdej aplikacji
         rendering_types = [self._determine_rendering_type(app) for app in apps]
         colors = [self.rendering_colors[rt] for rt in rendering_types]
 
-        # Tworzenie wykresu
         fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(16, 6))
         
         x = np.arange(len(apps))
         width = 0.35
         
-        # Wykres 1: Lighthouse scores
         normalized_apps = [self._normalize_app_name(app) for app in apps]
         bars1 = ax1.bar(x - width/2, lighthouse_scores, width, label='Lighthouse', color='#4285F4', alpha=0.7)
         ax1.set_xlabel('Aplikacja')
@@ -632,7 +571,6 @@ class ChartGenerator:
         ax1.legend()
         ax1.grid(True, alpha=0.3)
         
-        # Wykres 2: Playwright scores
         bars2 = ax2.bar(x - width/2, playwright_scores, width, label='Playwright', color='#34A853', alpha=0.7)
         ax2.set_xlabel('Aplikacja')
         ax2.set_ylabel('Wynik Playwright (%)')
@@ -642,7 +580,6 @@ class ChartGenerator:
         ax2.legend()
         ax2.grid(True, alpha=0.3)
         
-        # Dodaj wartości na słupkach
         for bars, ax in [(bars1, ax1), (bars2, ax2)]:
             for bar in bars:
                 height = bar.get_height()
@@ -655,21 +592,17 @@ class ChartGenerator:
         output_path = os.path.join(self.output_dir, '05_performance_score_comparison.png')
         plt.savefig(output_path, dpi=300, bbox_inches='tight')
         plt.close()
-        print(f"✅ Zapisano wykres: {output_path}")
 
     def _create_comprehensive_analysis(self):
         """Wykres 6: Kompleksowa analiza - wszystkie metryki dla wszystkich aplikacji"""
         if not self.entries:
-            print("❌ Brak danych do kompleksowej analizy")
             return
 
-        # Przygotuj dane
         apps = list(set([e['application'] for e in self.entries]))
         all_metrics = set()
         for entry in self.entries:
             all_metrics.update(entry['metrics'].keys())
         
-        # Wybierz najważniejsze metryki
         important_metrics = [
             'firstContentfulPaint', 'largestContentfulPaint', 'domContentLoaded',
             'loadEvent', 'firstPaint', 'domInteractive', 'domComplete'
@@ -678,13 +611,10 @@ class ChartGenerator:
         available_metrics = [m for m in important_metrics if m in all_metrics]
         
         if not available_metrics:
-            print("❌ Brak dostępnych metryk do analizy")
             return
 
-        # Tworzenie heatmapy
         fig, ax = plt.subplots(figsize=(14, 8))
         
-        # Przygotuj macierz danych
         data_matrix = []
         for app in apps:
             app_metrics = []
@@ -701,23 +631,19 @@ class ChartGenerator:
         
         data_matrix = np.array(data_matrix)
         
-        # Normalizuj dane (0-1) dla lepszej wizualizacji
         if data_matrix.size > 0 and np.max(data_matrix) > 0:
             normalized_data = data_matrix / np.max(data_matrix)
         else:
             normalized_data = data_matrix
         
-        # Tworzenie heatmapy
         im = ax.imshow(normalized_data, cmap='RdYlGn_r', aspect='auto')
         
-        # Ustaw etykiety
         normalized_apps = [self._normalize_app_name(app) for app in apps]
         ax.set_xticks(range(len(available_metrics)))
         ax.set_yticks(range(len(apps)))
         ax.set_xticklabels([self._polish_metric_name(m) for m in available_metrics], rotation=45, ha='right')
         ax.set_yticklabels(normalized_apps)
         
-        # Dodaj wartości w komórkach
         for i in range(len(apps)):
             for j in range(len(available_metrics)):
                 if data_matrix[i, j] > 0:
@@ -726,7 +652,6 @@ class ChartGenerator:
         
         ax.set_title('Kompleksowa analiza wydajności - Wszystkie aplikacje i metryki', fontsize=14, fontweight='bold')
         
-        # Dodaj colorbar
         cbar = ax.figure.colorbar(im, ax=ax)
         cbar.ax.set_ylabel('Znormalizowana wartość (0-1)', rotation=-90, va="bottom")
         
@@ -735,34 +660,27 @@ class ChartGenerator:
         output_path = os.path.join(self.output_dir, '06_comprehensive_analysis.png')
         plt.savefig(output_path, dpi=300, bbox_inches='tight')
         plt.close()
-        print(f"✅ Zapisano wykres: {output_path}")
 
     def _create_load_testing_comparison(self):
         """Wykres 7: Porównanie testów obciążeniowych - Artillery vs k6"""
-        # Wczytaj dane z Artillery
         artillery_data = self._load_artillery_data()
         k6_data = self._load_k6_data()
         
         if not artillery_data and not k6_data:
-            print("ℹ️ Brak danych testów obciążeniowych - pomijam")
             return
 
         fig, axes = plt.subplots(2, 2, figsize=(16, 12))
         axes = axes.flatten()
 
-        # Wykres 1: Porównanie czasu odpowiedzi (Artillery)
         if artillery_data:
             self._plot_artillery_response_time(axes[0], artillery_data)
         
-        # Wykres 2: Porównanie przepustowości (Artillery)
         if artillery_data:
             self._plot_artillery_throughput(axes[1], artillery_data)
         
-        # Wykres 3: Porównanie czasu odpowiedzi (k6)
         if k6_data:
             self._plot_k6_response_time(axes[2], k6_data)
         
-        # Wykres 4: Porównanie współczynnika błędów (k6)
         if k6_data:
             self._plot_k6_error_rate(axes[3], k6_data)
 
@@ -772,7 +690,6 @@ class ChartGenerator:
         output_path = os.path.join(self.output_dir, '07_load_testing_comparison.png')
         plt.savefig(output_path, dpi=300, bbox_inches='tight')
         plt.close()
-        print(f"✅ Zapisano wykres: {output_path}")
 
     def _create_application_stability_analysis(self):
         """Wykres 8: Analiza stabilności aplikacji pod obciążeniem"""
@@ -780,16 +697,13 @@ class ChartGenerator:
         k6_data = self._load_k6_data()
         
         if not artillery_data and not k6_data:
-            print("ℹ️ Brak danych testów obciążeniowych - pomijam")
             return
 
         fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(16, 6))
         
-        # Wykres 1: Stabilność CSR vs SSR (Artillery)
         if artillery_data:
             self._plot_stability_csr_vs_ssr(ax1, artillery_data, 'Artillery')
         
-        # Wykres 2: Stabilność CSR vs SSR (k6)
         if k6_data:
             self._plot_stability_csr_vs_ssr(ax2, k6_data, 'k6')
 
@@ -799,7 +713,6 @@ class ChartGenerator:
         output_path = os.path.join(self.output_dir, '08_application_stability_analysis.png')
         plt.savefig(output_path, dpi=300, bbox_inches='tight')
         plt.close()
-        print(f"✅ Zapisano wykres: {output_path}")
 
     def _create_framework_load_performance(self):
         """Wykres 9: Wydajność frameworków pod obciążeniem"""
@@ -807,16 +720,13 @@ class ChartGenerator:
         k6_data = self._load_k6_data()
         
         if not artillery_data and not k6_data:
-            print("ℹ️ Brak danych testów obciążeniowych - pomijam")
             return
 
         fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(16, 6))
         
-        # Wykres 1: Angular vs React pod obciążeniem (Artillery)
         if artillery_data:
             self._plot_framework_load_performance(ax1, artillery_data, 'Artillery')
         
-        # Wykres 2: Angular vs React pod obciążeniem (k6)
         if k6_data:
             self._plot_framework_load_performance(ax2, k6_data, 'k6')
 
@@ -826,27 +736,21 @@ class ChartGenerator:
         output_path = os.path.join(self.output_dir, '09_framework_load_performance.png')
         plt.savefig(output_path, dpi=300, bbox_inches='tight')
         plt.close()
-        print(f"✅ Zapisano wykres: {output_path}")
 
     def _create_performance_correlation_analysis(self):
         """Wykres 10: Analiza korelacji między metrykami wydajności"""
         if not self.entries:
-            print("❌ Brak danych do analizy korelacji")
             return
 
-        # Przygotuj dane do korelacji
         correlation_data = self._prepare_correlation_data()
         
         if not correlation_data:
-            print("❌ Brak danych do analizy korelacji")
             return
 
         fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(16, 6))
         
-        # Wykres 1: Heatmapa korelacji metryk
         self._plot_correlation_heatmap(ax1, correlation_data)
         
-        # Wykres 2: Scatter plot FCP vs Bundle Size
         self._plot_fcp_vs_bundle_correlation(ax2)
 
         plt.suptitle('Analiza korelacji między metrykami wydajności', fontsize=16, fontweight='bold')
@@ -855,7 +759,6 @@ class ChartGenerator:
         output_path = os.path.join(self.output_dir, '10_performance_correlation_analysis.png')
         plt.savefig(output_path, dpi=300, bbox_inches='tight')
         plt.close()
-        print(f"✅ Zapisano wykres: {output_path}")
 
     def _load_artillery_data(self):
         """Wczytuje dane z testów Artillery"""
@@ -875,7 +778,7 @@ class ChartGenerator:
                         app_name = self._extract_app_name_from_filename(file_path)
                         data[app_name] = file_data
                 except Exception as e:
-                    print(f"⚠️ Błąd wczytywania {file_path}: {e}")
+                    print(f"Błąd wczytywania {file_path}: {e}")
         
         return data
 
@@ -897,7 +800,7 @@ class ChartGenerator:
                         app_name = self._extract_app_name_from_filename(file_path)
                         data[app_name] = file_data
                 except Exception as e:
-                    print(f"⚠️ Błąd wczytywania {file_path}: {e}")
+                    print(f"Błąd wczytywania {file_path}: {e}")
         
         return data
 
@@ -922,7 +825,6 @@ class ChartGenerator:
         colors = []
         
         for app_name, app_data in data.items():
-            # Artillery: użyj aggregate.summaries.http.response_time.median
             if isinstance(app_data, dict) and 'aggregate' in app_data:
                 summaries = app_data.get('aggregate', {}).get('summaries', {})
                 response_time_data = summaries.get('http.response_time', {})
@@ -932,7 +834,6 @@ class ChartGenerator:
                     colors.append(self._get_app_color(app_name))
         
         if apps:
-            # Normalizuj nazwy aplikacji
             normalized_apps = [self._normalize_app_name(app) for app in apps]
             bars = ax.bar(normalized_apps, response_times, color=colors, alpha=0.7)
             ax.set_title('Czas odpowiedzi - Artillery (Angular, Angular SSR, React, Next.js)', fontweight='bold')
@@ -940,7 +841,6 @@ class ChartGenerator:
             ax.set_xticklabels(normalized_apps, rotation=45, ha='right')
             ax.grid(True, alpha=0.3)
             
-            # Dodaj wartości na słupkach
             for bar in bars:
                 height = bar.get_height()
                 ax.text(bar.get_x() + bar.get_width()/2., height + height*0.01,
@@ -953,7 +853,6 @@ class ChartGenerator:
         colors = []
         
         for app_name, app_data in data.items():
-            # Artillery: użyj aggregate.rates.http.request_rate
             if isinstance(app_data, dict) and 'aggregate' in app_data:
                 rates = app_data.get('aggregate', {}).get('rates', {})
                 request_rate = rates.get('http.request_rate')
@@ -963,7 +862,6 @@ class ChartGenerator:
                     colors.append(self._get_app_color(app_name))
         
         if apps:
-            # Normalizuj nazwy aplikacji
             normalized_apps = [self._normalize_app_name(app) for app in apps]
             bars = ax.bar(normalized_apps, throughputs, color=colors, alpha=0.7)
             ax.set_title('Przepustowość - Artillery (Angular, Angular SSR, React, Next.js)', fontweight='bold')
@@ -971,7 +869,6 @@ class ChartGenerator:
             ax.set_xticklabels(normalized_apps, rotation=45, ha='right')
             ax.grid(True, alpha=0.3)
             
-            # Dodaj wartości na słupkach
             for bar in bars:
                 height = bar.get_height()
                 ax.text(bar.get_x() + bar.get_width()/2., height + height*0.01,
@@ -984,7 +881,6 @@ class ChartGenerator:
         colors = []
         
         for app_name, app_data in data.items():
-            # k6: użyj metrics.http_req_duration.values.avg
             if isinstance(app_data, dict) and 'metrics' in app_data:
                 duration_metric = app_data['metrics'].get('http_req_duration', {})
                 if 'values' in duration_metric:
@@ -996,7 +892,6 @@ class ChartGenerator:
                         colors.append(self._get_app_color(app_name))
         
         if apps:
-            # Normalizuj nazwy aplikacji
             normalized_apps = [self._normalize_app_name(app) for app in apps]
             bars = ax.bar(normalized_apps, response_times, color=colors, alpha=0.7)
             ax.set_title('Czas odpowiedzi - k6 (Angular, Angular SSR, React, Next.js)', fontweight='bold')
@@ -1004,7 +899,6 @@ class ChartGenerator:
             ax.set_xticklabels(normalized_apps, rotation=45, ha='right')
             ax.grid(True, alpha=0.3)
             
-            # Dodaj wartości na słupkach
             for bar in bars:
                 height = bar.get_height()
                 ax.text(bar.get_x() + bar.get_width()/2., height + height*0.01,
@@ -1017,7 +911,6 @@ class ChartGenerator:
         colors = []
         
         for app_name, app_data in data.items():
-            # k6: użyj metrics.http_req_failed.values.rate
             if isinstance(app_data, dict) and 'metrics' in app_data:
                 failed_metric = app_data['metrics'].get('http_req_failed', {})
                 if 'values' in failed_metric:
@@ -1025,14 +918,12 @@ class ChartGenerator:
                     error_rate = values.get('rate') or values.get('pct') or values.get('percentage')
                     if error_rate is not None:
                         apps.append(app_name)
-                        # Konwertuj na procenty jeśli to ułamek
                         if error_rate <= 1:
                             error_rate = error_rate * 100
                         error_rates.append(error_rate)
                         colors.append(self._get_app_color(app_name))
         
         if apps:
-            # Normalizuj nazwy aplikacji
             normalized_apps = [self._normalize_app_name(app) for app in apps]
             bars = ax.bar(normalized_apps, error_rates, color=colors, alpha=0.7)
             ax.set_title('Współczynnik błędów - k6 (Angular, Angular SSR, React, Next.js)', fontweight='bold')
@@ -1040,7 +931,6 @@ class ChartGenerator:
             ax.set_xticklabels(normalized_apps, rotation=45, ha='right')
             ax.grid(True, alpha=0.3)
             
-            # Dodaj wartości na słupkach
             for bar in bars:
                 height = bar.get_height()
                 ax.text(bar.get_x() + bar.get_width()/2., height + height*0.01,
@@ -1057,13 +947,12 @@ class ChartGenerator:
             if 'SSR' in app_name:
                 ssr_apps.append(app_name)
                 if tool_name == 'Artillery':
-                    # Artillery: użyj aggregate.summaries.http.response_time.median
+
                     if isinstance(app_data, dict):
                         metric = app_data.get('aggregate', {}).get('summaries', {}).get('http.response_time', {}).get('median', 0)
                     else:
                         metric = 0
-                else:  # k6
-                    # k6: użyj metrics.http_req_duration.values.avg
+                else:  
                     if isinstance(app_data, dict):
                         duration_data = app_data.get('metrics', {}).get('http_req_duration', {}).get('values', {})
                         if isinstance(duration_data, dict):
@@ -1076,13 +965,11 @@ class ChartGenerator:
             else:
                 csr_apps.append(app_name)
                 if tool_name == 'Artillery':
-                    # Artillery: użyj aggregate.summaries.http.response_time.median
                     if isinstance(app_data, dict):
                         metric = app_data.get('aggregate', {}).get('summaries', {}).get('http.response_time', {}).get('median', 0)
                     else:
                         metric = 0
-                else:  # k6
-                    # k6: użyj metrics.http_req_duration.values.avg
+                else: 
                     if isinstance(app_data, dict):
                         duration_data = app_data.get('metrics', {}).get('http_req_duration', {}).get('values', {})
                         if isinstance(duration_data, dict):
@@ -1103,7 +990,6 @@ class ChartGenerator:
             ax.set_ylabel('Średni czas odpowiedzi (ms)')
             ax.grid(True, alpha=0.3)
             
-            # Dodaj wartości na słupkach
             for bar in bars:
                 height = bar.get_height()
                 ax.text(bar.get_x() + bar.get_width()/2., height + height*0.01,
@@ -1117,13 +1003,11 @@ class ChartGenerator:
         for app_name, app_data in data.items():
             if 'Angular' in app_name:
                 if tool_name == 'Artillery':
-                    # Artillery: użyj aggregate.summaries.http.response_time.median
                     if isinstance(app_data, dict):
                         metric = app_data.get('aggregate', {}).get('summaries', {}).get('http.response_time', {}).get('median', 0)
                     else:
                         metric = 0
-                else:  # k6
-                    # k6: użyj metrics.http_req_duration.values.avg
+                else: 
                     if isinstance(app_data, dict):
                         duration_data = app_data.get('metrics', {}).get('http_req_duration', {}).get('values', {})
                         if isinstance(duration_data, dict):
@@ -1135,13 +1019,11 @@ class ChartGenerator:
                 angular_metrics.append(metric)
             elif 'React' in app_name:
                 if tool_name == 'Artillery':
-                    # Artillery: użyj aggregate.summaries.http.response_time.median
                     if isinstance(app_data, dict):
                         metric = app_data.get('aggregate', {}).get('summaries', {}).get('http.response_time', {}).get('median', 0)
                     else:
                         metric = 0
-                else:  # k6
-                    # k6: użyj metrics.http_req_duration.values.avg
+                else: 
                     if isinstance(app_data, dict):
                         duration_data = app_data.get('metrics', {}).get('http_req_duration', {}).get('values', {})
                         if isinstance(duration_data, dict):
@@ -1162,7 +1044,6 @@ class ChartGenerator:
             ax.set_ylabel('Średni czas odpowiedzi (ms)')
             ax.grid(True, alpha=0.3)
             
-            # Dodaj wartości na słupkach
             for bar in bars:
                 height = bar.get_height()
                 ax.text(bar.get_x() + bar.get_width()/2., height + height*0.01,
@@ -1202,7 +1083,6 @@ class ChartGenerator:
         if not correlation_data:
             return
         
-        # Przygotuj macierz korelacji
         all_metrics = set()
         for app_data in correlation_data.values():
             all_metrics.update(app_data.keys())
@@ -1215,16 +1095,13 @@ class ChartGenerator:
                 if i == j:
                     correlation_matrix[i, j] = 1.0
                 else:
-                    # Oblicz korelację między metrykami
                     values1 = []
                     values2 = []
                     for app_data in correlation_data.values():
                         if metric1 in app_data and metric2 in app_data:
-                            # Upewnij się, że dodajemy te same ilości danych
                             metric1_data = app_data[metric1] if isinstance(app_data[metric1], list) else [app_data[metric1]]
                             metric2_data = app_data[metric2] if isinstance(app_data[metric2], list) else [app_data[metric2]]
                             
-                            # Użyj minimalnej długości aby uniknąć niezgodności rozmiarów
                             min_len = min(len(metric1_data), len(metric2_data))
                             values1.extend(metric1_data[:min_len])
                             values2.extend(metric2_data[:min_len])
@@ -1233,16 +1110,13 @@ class ChartGenerator:
                         correlation = np.corrcoef(values1, values2)[0, 1]
                         correlation_matrix[i, j] = correlation if not np.isnan(correlation) else 0
         
-        # Tworzenie heatmapy
         im = ax.imshow(correlation_matrix, cmap='RdBu_r', vmin=-1, vmax=1, aspect='auto')
         
-        # Ustaw etykiety
         ax.set_xticks(range(len(metrics_list)))
         ax.set_yticks(range(len(metrics_list)))
         ax.set_xticklabels([self._polish_metric_name(m) for m in metrics_list], rotation=45, ha='right')
         ax.set_yticklabels([self._polish_metric_name(m) for m in metrics_list])
         
-        # Dodaj wartości w komórkach
         for i in range(len(metrics_list)):
             for j in range(len(metrics_list)):
                 if not np.isnan(correlation_matrix[i, j]):
@@ -1251,7 +1125,6 @@ class ChartGenerator:
         
         ax.set_title('Korelacja między metrykami wydajności', fontsize=12, fontweight='bold')
         
-        # Dodaj colorbar
         cbar = ax.figure.colorbar(im, ax=ax)
         cbar.ax.set_ylabel('Współczynnik korelacji (-1 do 1)', rotation=-90, va="bottom")
 
@@ -1260,7 +1133,6 @@ class ChartGenerator:
         if not self.bundle_entries:
             return
         
-        # Przygotuj dane
         fcp_values = []
         bundle_sizes = []
         app_names = []
@@ -1269,7 +1141,6 @@ class ChartGenerator:
             app_name = bundle_app['name']
             bundle_size = bundle_app['totalSizeMB']
             
-            # Znajdź odpowiadające dane FCP
             for entry in self.entries:
                 if entry['application'] == app_name and 'firstContentfulPaint' in entry['metrics']:
                     fcp_values.append(entry['metrics']['firstContentfulPaint'])
@@ -1278,23 +1149,19 @@ class ChartGenerator:
                     break
         
         if fcp_values and bundle_sizes:
-            # Scatter plot
             colors = [self._get_app_color(name) for name in app_names]
             ax.scatter(bundle_sizes, fcp_values, c=colors, alpha=0.7, s=100)
             
-            # Dodaj etykiety aplikacji
             for i, name in enumerate(app_names):
                 normalized_name = self._normalize_app_name(name)
                 ax.annotate(normalized_name, (bundle_sizes[i], fcp_values[i]), 
                            xytext=(5, 5), textcoords='offset points', fontsize=8)
             
-            # Dodaj linię trendu
             if len(fcp_values) > 1:
                 z = np.polyfit(bundle_sizes, fcp_values, 1)
                 p = np.poly1d(z)
                 ax.plot(bundle_sizes, p(bundle_sizes), "r--", alpha=0.8)
                 
-                # Oblicz korelację
                 correlation = np.corrcoef(bundle_sizes, fcp_values)[0, 1]
                 ax.text(0.05, 0.95, f'Korelacja: {correlation:.2f}', 
                        transform=ax.transAxes, bbox=dict(boxstyle='round', facecolor='white', alpha=0.8))
@@ -1307,10 +1174,8 @@ class ChartGenerator:
     def _normalize_app_name(self, app_name: str) -> str:
         """Normalizuje nazwy aplikacji do poprawnych etykiet"""
         app_lower = app_name.lower()
-        # Najpierw sprawdź Angular SSR (dłuższy wzorzec)
         if 'angular-ssr' in app_lower or 'angularssr' in app_lower or 'angular ssr' in app_lower:
             return 'Angular SSR'
-        # Potem sprawdź zwykły Angular
         elif 'angular' in app_lower and 'ssr' not in app_lower:
             return 'Angular'
         elif 'react' in app_lower:
@@ -1341,80 +1206,25 @@ class ChartGenerator:
 
     def generate_all_charts(self):
         """Generuje wszystkie wykresy dla pracy magisterskiej"""
-        print("📊 Generowanie wykresów dla pracy magisterskiej...")
-        print("=" * 60)
         
-        # Przetwórz dane
+        
         self._process_documents()
         self._load_bundle_analysis()
         
         if not self.entries:
-            print("❌ Brak danych do generowania wykresów")
             return
 
-        print(f"✅ Przetworzono {len(self.entries)} wpisów z metrykami")
-        
-        # Generuj wykresy w kolejności logicznej
-        print("\n🎨 Generowanie wykresów...")
-        
-        # 1. Core Web Vitals - CSR vs SSR
-        print("   1. Core Web Vitals - CSR vs SSR...")
         self._create_core_web_vitals_comparison()
-        
-        # 2. Framework performance - Angular vs React
-        print("   2. Framework performance - Angular vs React...")
         self._create_framework_performance_comparison()
-        
-        # 3. Rendering type analysis - wszystkie metryki
-        print("   3. Rendering type analysis - wszystkie metryki...")
         self._create_rendering_type_analysis()
-        
-        # 4. Bundle size comparison - CSR vs SSR
-        print("   4. Bundle size comparison - CSR vs SSR...")
         self._create_bundle_size_comparison()
-        
-        # 5. Performance score comparison - Lighthouse vs Playwright
-        print("   5. Performance score comparison - Lighthouse vs Playwright...")
         self._create_performance_score_comparison()
-        
-        # 6. Comprehensive analysis - heatmapa
-        print("   6. Comprehensive analysis - heatmapa...")
         self._create_comprehensive_analysis()
-        
-        # 7. Load testing comparison - Artillery vs k6
-        print("   7. Load testing comparison - Artillery vs k6...")
         self._create_load_testing_comparison()
-
-        # 8. Application stability analysis - CSR vs SSR
-        print("   8. Application stability analysis - CSR vs SSR...")
         self._create_application_stability_analysis()
-
-        # 9. Framework load performance - Angular vs React
-        print("   9. Framework load performance - Angular vs React...")
         self._create_framework_load_performance()
-
-        # 10. Performance correlation analysis
-        print("   10. Performance correlation analysis...")
         self._create_performance_correlation_analysis()
         
-        print("\n🎉 Wszystkie wykresy zostały wygenerowane!")
-        print("\n📁 Wykresy zapisane w katalogu: ./charts/")
-        print("📊 Wykresy pokrywają wszystkie wymagania pracy magisterskiej:")
-        print("   • Porównanie CSR vs SSR")
-        print("   • Porównanie Angular vs React")
-        print("   • Główne Metryki Wydajności Web")
-        print("   • Analiza rozmiaru aplikacji")
-        print("   • Wyniki wydajności")
-        print("   • Kompleksowa analiza")
-        print("   • Analiza testów obciążeniowych")
-        print("   • Analiza stabilności aplikacji")
-        print("   • Analiza wydajności frameworków pod obciążeniem")
-        print("   • Analiza korelacji między metrykami")
-        print("   • Analiza wpływu rozmiaru bundle na wydajność")
-        print("   • Szczegółowa analiza renderowania")
-        print("   • Porównanie optymalizacji frameworków")
-        print("   • Analiza faz testów obciążeniowych")
-        print("   • Rozkład metryk wydajności")
 
 
 if __name__ == "__main__":

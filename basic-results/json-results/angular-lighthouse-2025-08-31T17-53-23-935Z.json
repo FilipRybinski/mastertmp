@@ -1,0 +1,83 @@
+{
+  "tool": "lighthouse",
+  "application": "Angular CSR",
+  "description": "Angular Client-Side Rendering",
+  "timestamp": "2025-08-31T17:52:50.364Z",
+  "baseUrl": "http://localhost:4200",
+  "pages": {
+    "Home": {
+      "name": "Home",
+      "path": "/",
+      "url": "http://localhost:4200/",
+      "runs": [
+        {
+          "run": 1,
+          "metrics": {
+            "firstContentfulPaint": 1664.4382750000002,
+            "largestContentfulPaint": 2463.1548000000003,
+            "firstInputDelay": 41,
+            "cumulativeLayoutShift": 0,
+            "speedIndex": 1664.4382750000002,
+            "totalBlockingTime": 8,
+            "timeToFirstByte": 75.593,
+            "interactive": 2454.582625
+          },
+          "scores": {
+            "performance": 79,
+            "accessibility": 97,
+            "bestPractices": 100,
+            "seo": 89
+          },
+          "timestamp": "2025-08-31T17:53:02.122Z"
+        },
+        {
+          "run": 2,
+          "metrics": {
+            "firstContentfulPaint": 1607.7131,
+            "largestContentfulPaint": 2381.47305,
+            "firstInputDelay": 32.5,
+            "cumulativeLayoutShift": 0,
+            "speedIndex": 1607.7131,
+            "totalBlockingTime": 0,
+            "timeToFirstByte": 3.8230000000000004,
+            "interactive": 1607.7131
+          },
+          "scores": {
+            "performance": 80,
+            "accessibility": 97,
+            "bestPractices": 100,
+            "seo": 89
+          },
+          "timestamp": "2025-08-31T17:53:12.915Z"
+        },
+        {
+          "run": 3,
+          "metrics": {
+            "firstContentfulPaint": 1606.771,
+            "largestContentfulPaint": 2379.1505,
+            "firstInputDelay": 31,
+            "cumulativeLayoutShift": 0,
+            "speedIndex": 1606.771,
+            "totalBlockingTime": 0,
+            "timeToFirstByte": 3.099,
+            "interactive": 1606.771
+          },
+          "scores": {
+            "performance": 80,
+            "accessibility": 97,
+            "bestPractices": 100,
+            "seo": 89
+          },
+          "timestamp": "2025-08-31T17:53:23.933Z"
+        }
+      ]
+    }
+  },
+  "summary": {
+    "averagePerformance": 79.66666666666667,
+    "averageAccessibility": 97,
+    "averageBestPractices": 100,
+    "averageSEO": 89,
+    "totalPages": 3
+  }
+}

@@ -1,0 +1,172 @@
+{
+  "tool": "playwright",
+  "application": "Next.js SSR",
+  "description": "Next.js with Server-Side Rendering",
+  "timestamp": "2025-08-31T17:54:46.485Z",
+  "baseUrl": "http://localhost:3000",
+  "pages": {
+    "Home": {
+      "name": "Home",
+      "path": "/",
+      "url": "http://localhost:3000/",
+      "runs": [
+        {
+          "run": 1,
+          "performanceMetrics": {
+            "domContentLoaded": 144.20000000298023,
+            "loadComplete": 636.1000000014901,
+            "firstPaint": 152,
+            "firstContentfulPaint": 152,
+            "largestContentfulPaint": 0,
+            "domInteractive": 144.10000000149012,
+            "domComplete": 636.1000000014901,
+            "loadEventStart": 636.1000000014901,
+            "loadEventEnd": 636.1000000014901,
+            "responseStart": 80.70000000298023,
+            "requestStart": 5.400000002235174
+          },
+          "interactivityMetrics": {
+            "buttonClickTime": 44,
+            "hasInteractiveElements": true
+          },
+          "responsivenessMetrics": {
+            "viewports": [
+              {
+                "viewport": "1920x1080",
+                "isResponsive": true,
+                "width": 1920,
+                "height": 1080
+              },
+              {
+                "viewport": "1366x768",
+                "isResponsive": true,
+                "width": 1366,
+                "height": 768
+              },
+              {
+                "viewport": "768x1024",
+                "isResponsive": true,
+                "width": 768,
+                "height": 1024
+              },
+              {
+                "viewport": "375x667",
+                "isResponsive": true,
+                "width": 375,
+                "height": 667
+              }
+            ],
+            "responsiveScore": 100
+          },
+          "performanceScore": 100
+        },
+        {
+          "run": 2,
+          "performanceMetrics": {
+            "domContentLoaded": 125.89999999850988,
+            "loadComplete": 624.0999999977648,
+            "firstPaint": 132,
+            "firstContentfulPaint": 132,
+            "largestContentfulPaint": 0,
+            "domInteractive": 125.89999999850988,
+            "domComplete": 624.0999999977648,
+            "loadEventStart": 624.0999999977648,
+            "loadEventEnd": 624.0999999977648,
+            "responseStart": 66.29999999701977,
+            "requestStart": 1.7999999970197678
+          },
+          "interactivityMetrics": {
+            "buttonClickTime": 26,
+            "hasInteractiveElements": true
+          },
+          "responsivenessMetrics": {
+            "viewports": [
+              {
+                "viewport": "1920x1080",
+                "isResponsive": true,
+                "width": 1920,
+                "height": 1080
+              },
+              {
+                "viewport": "1366x768",
+                "isResponsive": true,
+                "width": 1366,
+                "height": 768
+              },
+              {
+                "viewport": "768x1024",
+                "isResponsive": true,
+                "width": 768,
+                "height": 1024
+              },
+              {
+                "viewport": "375x667",
+                "isResponsive": true,
+                "width": 375,
+                "height": 667
+              }
+            ],
+            "responsiveScore": 100
+          },
+          "performanceScore": 100
+        },
+        {
+          "run": 3,
+          "performanceMetrics": {
+            "domContentLoaded": 114.69999999925494,
+            "loadComplete": 603.6000000014901,
+            "firstPaint": 120,
+            "firstContentfulPaint": 120,
+            "largestContentfulPaint": 0,
+            "domInteractive": 114.60000000149012,
+            "domComplete": 603.6000000014901,
+            "loadEventStart": 603.6000000014901,
+            "loadEventEnd": 603.6000000014901,
+            "responseStart": 59.5,
+            "requestStart": 1.5
+          },
+          "interactivityMetrics": {
+            "buttonClickTime": 27,
+            "hasInteractiveElements": true
+          },
+          "responsivenessMetrics": {
+            "viewports": [
+              {
+                "viewport": "1920x1080",
+                "isResponsive": true,
+                "width": 1920,
+                "height": 1080
+              },
+              {
+                "viewport": "1366x768",
+                "isResponsive": true,
+                "width": 1366,
+                "height": 768
+              },
+              {
+                "viewport": "768x1024",
+                "isResponsive": true,
+                "width": 768,
+                "height": 1024
+              },
+              {
+                "viewport": "375x667",
+                "isResponsive": true,
+                "width": 375,
+                "height": 667
+              }
+            ],
+            "responsiveScore": 100
+          },
+          "performanceScore": 100
+        }
+      ]
+    }
+  },
+  "summary": {
+    "averagePerformance": 100,
+    "averageInteractivity": 32.333333333333336,
+    "averageResponsiveness": 100,
+    "totalPages": 3
+  }
+}

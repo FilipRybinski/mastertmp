@@ -1,0 +1,28 @@
+      █ API - list and detail
+
+        ✓ GET /products -> 200
+        ✓ GET /products/1 -> 200
+        ✓ GET /products/50 -> 200
+
+      █ API - create and read-back
+
+        ✓ POST /products -> 201
+
+      checks.........................: 100.00% ✓ 752      ✗ 0   
+      data_received..................: 91 MB   247 kB/s
+      data_sent......................: 78 kB   210 B/s
+      group_duration.................: avg=4.55s    min=3s     med=4.53s   max=6.11s   p(90)=6.08s    p(95)=6.09s  
+      http_req_blocked...............: avg=8.14µs   min=0s     med=0s      max=865.4µs p(90)=0s       p(95)=0s     
+      http_req_connecting............: avg=6.79µs   min=0s     med=0s      max=865.4µs p(90)=0s       p(95)=0s     
+      http_req_duration..............: avg=27.61ms  min=2.02ms med=27.79ms max=63.5ms  p(90)=37.15ms  p(95)=38.71ms
+        { expected_response:true }...: avg=27.61ms  min=2.02ms med=27.79ms max=63.5ms  p(90)=37.15ms  p(95)=38.71ms
+      http_req_failed................: 0.00%   ✓ 0        ✗ 752 
+      http_req_receiving.............: avg=477.72µs min=0s     med=0s      max=25.24ms p(90)=521.66µs p(95)=1.54ms 
+      http_req_sending...............: avg=3.38µs   min=0s     med=0s      max=1.02ms  p(90)=0s       p(95)=0s     
+      http_req_tls_handshaking.......: avg=0s       min=0s     med=0s      max=0s      p(90)=0s       p(95)=0s     
+      http_req_waiting...............: avg=27.13ms  min=2.02ms med=27.51ms max=42.52ms p(90)=36.46ms  p(95)=38.22ms
+      http_reqs......................: 752     2.037295/s
+      iteration_duration.............: avg=9.11s    min=9.04s  med=9.11s   max=9.14s   p(90)=9.12s    p(95)=9.13s  
+      iterations.....................: 188     0.509324/s
+      vus............................: 1       min=1      max=9 
+      vus_max........................: 10      min=10     max=10

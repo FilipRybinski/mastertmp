@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Raport k6 – Next.js</title>
+  <style>
+    body { font-family: system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, 'Helvetica Neue', Arial; margin: 24px; color: #111; }
+    h1 { margin: 0 0 8px; }
+    h2 { margin-top: 28px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; }
+    .card { border: 1px solid #e5e7eb; border-radius: 8px; padding: 12px 14px; background: #fafafa; }
+    .muted { color: #6b7280; }
+    .ok { color: #065f46; }
+    .err { color: #7f1d1d; }
+    footer { margin-top: 24px; color: #6b7280; font-size: 12px; }
+  </style>
+</head>
+<body>
+  <h1>Raport k6 – Next.js</h1>
+  <p class="muted">Podsumowanie testu obciążeniowego</p>
+
+  <div class="grid">
+    <div class="card"><strong>Iteracje</strong><br/>-</div>
+    <div class="card"><strong>Żądania HTTP</strong><br/>-</div>
+    <div class="card"><strong>Sprawdzenia (checks)</strong><br/>✅ 0 / ❌ 0</div>
+    <div class="card"><strong>Błędy HTTP</strong><br/><span class="ok">0.00%</span></div>
+  </div>
+
+  <h2>Opóźnienia (http_req_duration)</h2>
+  <div class="grid">
+    <div class="card"><strong>Średnia</strong><br/>- ms</div>
+    <div class="card"><strong>P95</strong><br/>- ms</div>
+    <div class="card"><strong>P99</strong><br/>- ms</div>
+    <div class="card"><strong>Max</strong><br/>- ms</div>
+  </div>
+
+  <h2>Zasoby i wątki</h2>
+  <div class="grid">
+    <div class="card"><strong>Dane pobrane</strong><br/>- B</div>
+    <div class="card"><strong>Dane wysłane</strong><br/>- B</div>
+    <div class="card"><strong>VU (aktualne)</strong><br/>-</div>
+    <div class="card"><strong>VU (maks.)</strong><br/>-</div>
+  </div>
+
+  <footer>Raport wygenerowany automatycznie – k6 (PL)</footer>
+</body>
+</html>

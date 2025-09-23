@@ -1,0 +1,24 @@
+      █ Angular CSR - basic functionality
+
+        ✓ GET /home -> 200
+        ✓ GET /products -> 200
+        ✓ GET /contact -> 200
+
+      checks.........................: 100.00% ✓ 10365     ✗ 0    
+      data_received..................: 7.1 MB  20 kB/s
+      data_sent......................: 750 kB  2.1 kB/s
+      group_duration.................: avg=2s       min=2s med=2s     max=2.04s   p(90)=2s       p(95)=2s      
+      http_req_blocked...............: avg=4.73µs   min=0s med=0s     max=8.03ms  p(90)=0s       p(95)=0s      
+      http_req_connecting............: avg=1.96µs   min=0s med=0s     max=1.08ms  p(90)=0s       p(95)=0s      
+      http_req_duration..............: avg=1.62ms   min=0s med=1.53ms max=25.85ms p(90)=2.57ms   p(95)=3.03ms  
+        { expected_response:true }...: avg=1.62ms   min=0s med=1.53ms max=25.85ms p(90)=2.57ms   p(95)=3.03ms  
+      http_req_failed................: 0.00%   ✓ 0         ✗ 10365
+      http_req_receiving.............: avg=112.86µs min=0s med=0s     max=5.85ms  p(90)=473.64µs p(95)=573.63µs
+      http_req_sending...............: avg=7.57µs   min=0s med=0s     max=1.6ms   p(90)=0s       p(95)=0s      
+      http_req_tls_handshaking.......: avg=0s       min=0s med=0s     max=0s      p(90)=0s       p(95)=0s      
+      http_req_waiting...............: avg=1.5ms    min=0s med=1.51ms max=25.31ms p(90)=2.37ms   p(95)=2.75ms  
+      http_reqs......................: 10365   28.633211/s
+      iteration_duration.............: avg=2s       min=2s med=2s     max=2.04s   p(90)=2s       p(95)=2s      
+      iterations.....................: 3455    9.544404/s
+      vus............................: 1       min=1       max=39 
+      vus_max........................: 40      min=40      max=40 

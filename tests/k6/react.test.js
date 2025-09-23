@@ -27,6 +27,10 @@ export default function () {
     check(res, { 'GET /products -> 200': (r) => r.status === 200 });
     sleep(1);
 
+    res = http.get(`${BASE_URL}/products-virtualized`);
+    check(res, { 'GET /products-virtualized -> 200': (r) => r.status === 200 });
+    sleep(1);
+
     res = http.get(`${BASE_URL}/products/table`);
     check(res, { 'GET /products/table -> 200': (r) => r.status === 200 });
     sleep(1);

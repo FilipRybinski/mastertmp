@@ -1,0 +1,81 @@
+{
+  "tool": "playwright",
+  "application": "Angular SSR",
+  "description": "Angular with Server-Side Rendering",
+  "timestamp": "2025-08-31T20:18:45.970Z",
+  "baseUrl": "http://localhost:4000",
+  "pages": {
+    "Home": {
+      "name": "Home",
+      "path": "/home",
+      "url": "http://localhost:4000/home",
+      "runs": [
+        {
+          "run": 1,
+          "error": "page.goto: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"http://localhost:4000/home\", waiting until \"networkidle\"\u001b[22m\n",
+          "performanceScore": 0
+        },
+        {
+          "run": 2,
+          "error": "page.goto: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"http://localhost:4000/home\", waiting until \"networkidle\"\u001b[22m\n",
+          "performanceScore": 0
+        },
+        {
+          "run": 3,
+          "error": "page.goto: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"http://localhost:4000/home\", waiting until \"networkidle\"\u001b[22m\n",
+          "performanceScore": 0
+        }
+      ]
+    },
+    "Products": {
+      "name": "Products",
+      "path": "/products",
+      "url": "http://localhost:4000/products",
+      "runs": [
+        {
+          "run": 1,
+          "error": "page.goto: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"http://localhost:4000/products\", waiting until \"networkidle\"\u001b[22m\n",
+          "performanceScore": 0
+        },
+        {
+          "run": 2,
+          "error": "page.goto: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"http://localhost:4000/products\", waiting until \"networkidle\"\u001b[22m\n",
+          "performanceScore": 0
+        },
+        {
+          "run": 3,
+          "error": "page.goto: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"http://localhost:4000/products\", waiting until \"networkidle\"\u001b[22m\n",
+          "performanceScore": 0
+        }
+      ]
+    },
+    "Contact": {
+      "name": "Contact",
+      "path": "/contact",
+      "url": "http://localhost:4000/contact",
+      "runs": [
+        {
+          "run": 1,
+          "error": "page.goto: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"http://localhost:4000/contact\", waiting until \"networkidle\"\u001b[22m\n",
+          "performanceScore": 0
+        },
+        {
+          "run": 2,
+          "error": "page.goto: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"http://localhost:4000/contact\", waiting until \"networkidle\"\u001b[22m\n",
+          "performanceScore": 0
+        },
+        {
+          "run": 3,
+          "error": "page.goto: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"http://localhost:4000/contact\", waiting until \"networkidle\"\u001b[22m\n",
+          "performanceScore": 0
+        }
+      ]
+    }
+  },
+  "summary": {
+    "averagePerformance": 0,
+    "averageInteractivity": 0,
+    "averageResponsiveness": 0,
+    "totalPages": 0
+  }
+}

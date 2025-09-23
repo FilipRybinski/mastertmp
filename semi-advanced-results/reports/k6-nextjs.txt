@@ -1,0 +1,24 @@
+      █ Next.js SSR - basic functionality
+
+        ✓ GET / -> 200
+        ✓ GET /products -> 200
+        ✓ GET /contact -> 200
+
+      checks.........................: 100.00% ✓ 5532      ✗ 0   
+      data_received..................: 79 MB   217 kB/s
+      data_sent......................: 393 kB  1.1 kB/s
+      group_duration.................: avg=3.76s    min=2.14s   med=3.96s    max=5.5s     p(90)=5.05s    p(95)=5.19s   
+      http_req_blocked...............: avg=6.11µs   min=0s      med=0s       max=1.63ms   p(90)=0s       p(95)=0s      
+      http_req_connecting............: avg=3.52µs   min=0s      med=0s       max=1.19ms   p(90)=0s       p(95)=0s      
+      http_req_duration..............: avg=588.81ms min=37.45ms med=624.26ms max=1.52s    p(90)=1.05s    p(95)=1.17s   
+        { expected_response:true }...: avg=588.81ms min=37.45ms med=624.26ms max=1.52s    p(90)=1.05s    p(95)=1.17s   
+      http_req_failed................: 0.00%   ✓ 0         ✗ 5532
+      http_req_receiving.............: avg=39.89ms  min=2.59ms  med=31ms     max=425.46ms p(90)=67.18ms  p(95)=108.01ms
+      http_req_sending...............: avg=6.82µs   min=0s      med=0s       max=1.63ms   p(90)=0s       p(95)=0s      
+      http_req_tls_handshaking.......: avg=0s       min=0s      med=0s       max=0s       p(90)=0s       p(95)=0s      
+      http_req_waiting...............: avg=548.91ms min=34.09ms med=581.11ms max=1.46s    p(90)=985.71ms p(95)=1.11s   
+      http_reqs......................: 5532    15.246841/s
+      iteration_duration.............: avg=3.76s    min=2.14s   med=3.96s    max=5.5s     p(90)=5.05s    p(95)=5.19s   
+      iterations.....................: 1844    5.08228/s
+      vus............................: 7       min=1       max=39
+      vus_max........................: 40      min=40      max=40

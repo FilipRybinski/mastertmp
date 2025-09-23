@@ -200,7 +200,6 @@
             summary.style.display = 'block';
             summaryGrid.innerHTML = '';
             
-            // Find best performers
             const bestPerformance = chartData.datasets.performance.indexOf(Math.max(...chartData.datasets.performance));
             const bestAccessibility = chartData.datasets.accessibility.indexOf(Math.max(...chartData.datasets.accessibility));
             const bestBestPractices = chartData.datasets.bestPractices.indexOf(Math.max(...chartData.datasets.bestPractices));
@@ -242,22 +241,16 @@
                 'rgba(75, 192, 192, 1)'
             ];
 
-            // Performance Chart
             createBarChart('performanceChart', 'Performance Scores', chartData.datasets.performance, colors, borderColors);
             
-            // Accessibility Chart
             createBarChart('accessibilityChart', 'Accessibility Scores', chartData.datasets.accessibility, colors, borderColors);
             
-            // Best Practices Chart
             createBarChart('bestPracticesChart', 'Best Practices Scores', chartData.datasets.bestPractices, colors, borderColors);
             
-            // SEO Chart
             createBarChart('seoChart', 'SEO Scores', chartData.datasets.seo, colors, borderColors);
             
-            // Radar Chart
             createRadarChart('radarChart', 'Overall Performance Comparison', colors, borderColors);
             
-            // Ranking Chart
             createBarChart('rankingChart', 'Overall Ranking', chartData.datasets.overall, colors, borderColors);
         }
 
@@ -362,10 +355,7 @@
             });
         }
 
-        // Load sample data if available
         window.addEventListener('load', function() {
-            // You can pre-load sample data here
-            console.log('Charts ready! Load your chart-data.json file to see the results.');
         });
     </script>
 </body>

@@ -1,0 +1,27 @@
+      █ Angular SSR - basic functionality
+
+        ✗ GET /home -> 200
+         ↳  79% — ✓ 91 / ✗ 24
+        ✗ GET /products -> 200
+         ↳  58% — ✓ 51 / ✗ 36
+        ✗ GET /contact -> 200
+         ↳  98% — ✓ 79 / ✗ 1
+
+      checks.........................: 78.36% ✓ 221      ✗ 61  
+      data_received..................: 246 MB 632 kB/s
+      data_sent......................: 41 kB  106 B/s
+      group_duration.................: avg=1m2s     min=6.02s   med=54.06s max=2m16s  p(90)=1m55s    p(95)=1m55s   
+      http_req_blocked...............: avg=106.33µs min=0s      med=0s     max=1.88ms p(90)=522.64µs p(95)=881.83µs
+      http_req_connecting............: avg=94.61µs  min=0s      med=0s     max=1.88ms p(90)=506.72µs p(95)=797.02µs
+      http_req_duration..............: avg=16.08s   min=681.1µs med=7.59s  max=1m0s   p(90)=46.92s   p(95)=59.99s  
+        { expected_response:true }...: avg=10.68s   min=681.1µs med=6.04s  max=58.6s  p(90)=26.77s   p(95)=39.79s  
+      http_req_failed................: 13.64% ✓ 61       ✗ 386 
+      http_req_receiving.............: avg=4.03s    min=0s      med=0s     max=56.99s p(90)=11.87s   p(95)=39.41s  
+      http_req_sending...............: avg=32.19µs  min=0s      med=0s     max=1.75ms p(90)=0s       p(95)=0s      
+      http_req_tls_handshaking.......: avg=0s       min=0s      med=0s     max=0s     p(90)=0s       p(95)=0s      
+      http_req_waiting...............: avg=12.05s   min=539.1µs med=4.12s  max=1m0s   p(90)=40.59s   p(95)=59.99s  
+      http_reqs......................: 447    1.146151/s
+      iteration_duration.............: avg=1m2s     min=6.02s   med=54.06s max=2m16s  p(90)=1m55s    p(95)=1m55s   
+      iterations.....................: 80     0.205128/s
+      vus............................: 38     min=1      max=39
+      vus_max........................: 40     min=40     max=40

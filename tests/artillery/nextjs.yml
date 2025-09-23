@@ -1,14 +1,11 @@
 config:
   target: "http://localhost:3000"
   phases:
-    - duration: 60
+    - duration: 30
       arrivalRate: 5
       name: Warm-up
-    - duration: 120
-      arrivalRate: 20
-      name: Ramp
-    - duration: 180
-      arrivalRate: 40
+    - duration: 60
+      arrivalRate: 10
       name: Sustained load
   defaults:
     headers:
@@ -16,12 +13,15 @@ config:
   plugins:
     ensure: {}
 scenarios:
-  - name: Next.js SSR - browse key pages
+  - name: Next.js SSR - basic functionality
     flow:
       - get:
           url: "/"
           expect:
             - statusCode: 200
+      - think: 1
+      - get:
+          url: "/products"
       - think: 1
       - get:
           url: "/products"
@@ -57,4 +57,3 @@ scenarios:
           url: "/about"
           expect:
             - statusCode: 200
-

@@ -1,0 +1,217 @@
+{
+  "tool": "lighthouse",
+  "application": "Angular SSR",
+  "description": "Angular with Server-Side Rendering",
+  "timestamp": "2025-08-31T19:59:44.727Z",
+  "baseUrl": "http://localhost:4000",
+  "pages": {
+    "Home": {
+      "name": "Home",
+      "path": "/home",
+      "url": "http://localhost:4000/home",
+      "runs": [
+        {
+          "run": 1,
+          "metrics": {
+            "firstContentfulPaint": 9233.95485,
+            "largestContentfulPaint": 9240.45485,
+            "firstInputDelay": 475,
+            "cumulativeLayoutShift": 0.009156032845627165,
+            "speedIndex": 9637.583539193709,
+            "totalBlockingTime": 332,
+            "timeToFirstByte": 4316.21,
+            "interactive": 79825.04849999999
+          },
+          "scores": {
+            "performance": 41,
+            "accessibility": 86,
+            "bestPractices": 92,
+            "seo": 73
+          },
+          "timestamp": "2025-08-31T20:02:00.444Z"
+        },
+        {
+          "run": 2,
+          "metrics": {
+            "firstContentfulPaint": 5083.3174500000005,
+            "largestContentfulPaint": 28054.88087500001,
+            "firstInputDelay": 58,
+            "cumulativeLayoutShift": 0,
+            "speedIndex": 5083.3174500000005,
+            "totalBlockingTime": 4,
+            "timeToFirstByte": 3503.317,
+            "interactive": 5463.3174500000005
+          },
+          "scores": {
+            "performance": 55,
+            "accessibility": 0,
+            "bestPractices": 92,
+            "seo": 0
+          },
+          "timestamp": "2025-08-31T20:04:33.677Z"
+        },
+        {
+          "run": 3,
+          "metrics": {
+            "firstContentfulPaint": 0,
+            "largestContentfulPaint": 0,
+            "firstInputDelay": 0,
+            "cumulativeLayoutShift": 0,
+            "speedIndex": 0,
+            "totalBlockingTime": 0,
+            "timeToFirstByte": 0,
+            "interactive": 0
+          },
+          "scores": {
+            "performance": 0,
+            "accessibility": 0,
+            "bestPractices": 0,
+            "seo": 0
+          },
+          "timestamp": "2025-08-31T20:04:43.789Z"
+        }
+      ]
+    },
+    "Products": {
+      "name": "Products",
+      "path": "/products",
+      "url": "http://localhost:4000/products",
+      "runs": [
+        {
+          "run": 1,
+          "metrics": {
+            "firstContentfulPaint": 0,
+            "largestContentfulPaint": 0,
+            "firstInputDelay": 0,
+            "cumulativeLayoutShift": 0,
+            "speedIndex": 0,
+            "totalBlockingTime": 0,
+            "timeToFirstByte": 0,
+            "interactive": 0
+          },
+          "scores": {
+            "performance": 0,
+            "accessibility": 0,
+            "bestPractices": 0,
+            "seo": 0
+          },
+          "timestamp": "2025-08-31T20:04:53.931Z"
+        },
+        {
+          "run": 2,
+          "metrics": {
+            "firstContentfulPaint": 0,
+            "largestContentfulPaint": 0,
+            "firstInputDelay": 0,
+            "cumulativeLayoutShift": 0,
+            "speedIndex": 0,
+            "totalBlockingTime": 0,
+            "timeToFirstByte": 0,
+            "interactive": 0
+          },
+          "scores": {
+            "performance": 0,
+            "accessibility": 0,
+            "bestPractices": 0,
+            "seo": 0
+          },
+          "timestamp": "2025-08-31T20:05:04.075Z"
+        },
+        {
+          "run": 3,
+          "metrics": {
+            "firstContentfulPaint": 0,
+            "largestContentfulPaint": 0,
+            "firstInputDelay": 0,
+            "cumulativeLayoutShift": 0,
+            "speedIndex": 0,
+            "totalBlockingTime": 0,
+            "timeToFirstByte": 0,
+            "interactive": 0
+          },
+          "scores": {
+            "performance": 0,
+            "accessibility": 0,
+            "bestPractices": 0,
+            "seo": 0
+          },
+          "timestamp": "2025-08-31T20:05:14.216Z"
+        }
+      ]
+    },
+    "Contact": {
+      "name": "Contact",
+      "path": "/contact",
+      "url": "http://localhost:4000/contact",
+      "runs": [
+        {
+          "run": 1,
+          "metrics": {
+            "firstContentfulPaint": 0,
+            "largestContentfulPaint": 0,
+            "firstInputDelay": 0,
+            "cumulativeLayoutShift": 0,
+            "speedIndex": 0,
+            "totalBlockingTime": 0,
+            "timeToFirstByte": 0,
+            "interactive": 0
+          },
+          "scores": {
+            "performance": 0,
+            "accessibility": 0,
+            "bestPractices": 0,
+            "seo": 0
+          },
+          "timestamp": "2025-08-31T20:05:24.457Z"
+        },
+        {
+          "run": 2,
+          "metrics": {
+            "firstContentfulPaint": 0,
+            "largestContentfulPaint": 0,
+            "firstInputDelay": 0,
+            "cumulativeLayoutShift": 0,
+            "speedIndex": 0,
+            "totalBlockingTime": 0,
+            "timeToFirstByte": 0,
+            "interactive": 0
+          },
+          "scores": {
+            "performance": 0,
+            "accessibility": 0,
+            "bestPractices": 0,
+            "seo": 0
+          },
+          "timestamp": "2025-08-31T20:05:34.568Z"
+        },
+        {
+          "run": 3,
+          "metrics": {
+            "firstContentfulPaint": 0,
+            "largestContentfulPaint": 0,
+            "firstInputDelay": 0,
+            "cumulativeLayoutShift": 0,
+            "speedIndex": 0,
+            "totalBlockingTime": 0,
+            "timeToFirstByte": 0,
+            "interactive": 0
+          },
+          "scores": {
+            "performance": 0,
+            "accessibility": 0,
+            "bestPractices": 0,
+            "seo": 0
+          },
+          "timestamp": "2025-08-31T20:05:44.668Z"
+        }
+      ]
+    }
+  },
+  "summary": {
+    "averagePerformance": 10.666666666666666,
+    "averageAccessibility": 9.555555555555555,
+    "averageBestPractices": 20.444444444444443,
+    "averageSEO": 8.11111111111111,
+    "totalPages": 9
+  }
+}

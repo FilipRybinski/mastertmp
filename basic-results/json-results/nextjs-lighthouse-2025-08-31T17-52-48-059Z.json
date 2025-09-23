@@ -1,0 +1,83 @@
+{
+  "tool": "lighthouse",
+  "application": "Next.js SSR",
+  "description": "Next.js with Server-Side Rendering",
+  "timestamp": "2025-08-31T17:51:58.633Z",
+  "baseUrl": "http://localhost:3000",
+  "pages": {
+    "Home": {
+      "name": "Home",
+      "path": "/",
+      "url": "http://localhost:3000/",
+      "runs": [
+        {
+          "run": 1,
+          "metrics": {
+            "firstContentfulPaint": 331.854,
+            "largestContentfulPaint": 451.854,
+            "firstInputDelay": 443,
+            "cumulativeLayoutShift": 0.00032003655546799755,
+            "speedIndex": 4640.2764896663275,
+            "totalBlockingTime": 390.03649999999993,
+            "timeToFirstByte": 7638.89,
+            "interactive": 2514.8540000000003
+          },
+          "scores": {
+            "performance": 73,
+            "accessibility": 100,
+            "bestPractices": 100,
+            "seo": 100
+          },
+          "timestamp": "2025-08-31T17:52:24.477Z"
+        },
+        {
+          "run": 2,
+          "metrics": {
+            "firstContentfulPaint": 263.105,
+            "largestContentfulPaint": 483.105,
+            "firstInputDelay": 340,
+            "cumulativeLayoutShift": 0.00033335960073548727,
+            "speedIndex": 263.105,
+            "totalBlockingTime": 290,
+            "timeToFirstByte": 65.589,
+            "interactive": 2283.105
+          },
+          "scores": {
+            "performance": 88,
+            "accessibility": 100,
+            "bestPractices": 100,
+            "seo": 100
+          },
+          "timestamp": "2025-08-31T17:52:36.311Z"
+        },
+        {
+          "run": 3,
+          "metrics": {
+            "firstContentfulPaint": 349.0145,
+            "largestContentfulPaint": 559.343,
+            "firstInputDelay": 353.9999999999998,
+            "cumulativeLayoutShift": 0.00032003655546799755,
+            "speedIndex": 349.0145,
+            "totalBlockingTime": 303.9999999999998,
+            "timeToFirstByte": 57.381,
+            "interactive": 2293.343
+          },
+          "scores": {
+            "performance": 87,
+            "accessibility": 100,
+            "bestPractices": 100,
+            "seo": 100
+          },
+          "timestamp": "2025-08-31T17:52:48.056Z"
+        }
+      ]
+    }
+  },
+  "summary": {
+    "averagePerformance": 82.66666666666667,
+    "averageAccessibility": 100,
+    "averageBestPractices": 100,
+    "averageSEO": 100,
+    "totalPages": 3
+  }
+}

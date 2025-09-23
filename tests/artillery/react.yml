@@ -29,6 +29,11 @@ scenarios:
             - statusCode: 200
       - think: 1
       - get:
+          url: "/products-virtualized"
+          expect:
+            - statusCode: 200
+      - think: 1
+      - get:
           url: "/products/table"
           expect:
             - statusCode: 200

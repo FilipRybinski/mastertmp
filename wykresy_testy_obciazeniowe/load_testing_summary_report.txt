@@ -1,0 +1,192 @@
+================================================================================
+RAPORT PODSUMOWUJĄCY TESTY OBCIĄŻENIOWE
+================================================================================
+
+TESTOWANE APLIKACJE:
+- React (CSR)
+- Angular (CSR)
+- Angular SSR
+- Next.js
+
+POZIOMY ZŁOŻONOŚCI:
+- Basic: Podstawowa funkcjonalność
+- Semi-Advanced: Rozszerzona funkcjonalność
+- Advanced: Pełna funkcjonalność z zaawansowanymi funkcjami
+
+NARZĘDZIA TESTOWE:
+- k6: Nowoczesne narzędzie do testów obciążeniowych
+- Artillery: Popularne narzędzie do testów wydajnościowych
+
+KLUCZOWE METRYKI:
+- Czas odpowiedzi (średni, P90, P95)
+- Liczba wykonanych requestów
+- Liczba użytkowników wirtualnych
+- Czas trwania testów
+- Wskaźnik błędów
+
+WYNIKI TESTOW:
+----------------------------------------
+
+BASIC:
+
+  REACT:
+    k6:
+      - Czas odpowiedzi: 12.73ms (średni), 24.37ms (P95)
+      - Requesty: 538,027
+      - VUs: 40
+      - Czas testu: 6.0 min
+    Artillery:
+      - Czas odpowiedzi: 1.50ms (średni), 2.00ms (P95)
+      - Requesty: 9,900
+      - VUsers: 9900
+      - Czas testu: 6.0 min
+
+  ANGULAR:
+    k6:
+      - Czas odpowiedzi: 6.73ms (średni), 14.42ms (P95)
+      - Requesty: 1,012,012
+      - VUs: 40
+      - Czas testu: 6.0 min
+    Artillery:
+      - Czas odpowiedzi: 0.80ms (średni), 1.00ms (P95)
+      - Requesty: 9,900
+      - VUsers: 9900
+      - Czas testu: 6.0 min
+
+  ANGULAR-SSR:
+    k6:
+      - Czas odpowiedzi: 13.11ms (średni), 26.18ms (P95)
+      - Requesty: 522,308
+      - VUs: 40
+      - Czas testu: 6.0 min
+    Artillery:
+      - Czas odpowiedzi: 1.30ms (średni), 2.00ms (P95)
+      - Requesty: 9,900
+      - VUsers: 9900
+      - Czas testu: 6.0 min
+
+  NEXTJS:
+    k6:
+      - Czas odpowiedzi: 1470.06ms (średni), 2903.31ms (P95)
+      - Requesty: 4,750
+      - VUs: 40
+      - Czas testu: 6.0 min
+    Artillery:
+      - Czas odpowiedzi: 2381.30ms (średni), 8352.00ms (P95)
+      - Requesty: 9,900
+      - VUsers: 9900
+      - Czas testu: 6.1 min
+
+SEMI-ADVANCED:
+
+  REACT:
+    k6:
+      - Czas odpowiedzi: 10.97ms (średni), 45.77ms (P95)
+      - Requesty: 10,230
+      - VUs: 40
+      - Czas testu: 6.0 min
+    Artillery:
+      - Czas odpowiedzi: 56.20ms (średni), 13.90ms (P95)
+      - Requesty: 2,248
+      - VUsers: 750
+      - Czas testu: 1.5 min
+
+  ANGULAR:
+    k6:
+      - Czas odpowiedzi: 1.63ms (średni), 3.03ms (P95)
+      - Requesty: 10,365
+      - VUs: 40
+      - Czas testu: 6.0 min
+    Artillery:
+      - Czas odpowiedzi: 2.00ms (średni), 3.00ms (P95)
+      - Requesty: 2,250
+      - VUsers: 750
+      - Czas testu: 1.5 min
+
+  ANGULAR-SSR:
+    k6:
+      - Czas odpowiedzi: 16086.83ms (średni), 59999.89ms (P95)
+      - Requesty: 447
+      - VUs: 40
+      - Czas testu: 6.5 min
+    Artillery:
+      - Czas odpowiedzi: 6892.00ms (średni), 6838.00ms (P95)
+      - Requesty: 751
+      - VUsers: 750
+      - Czas testu: 1.5 min
+
+  NEXTJS:
+    k6:
+      - Czas odpowiedzi: 588.81ms (średni), 1179.92ms (P95)
+      - Requesty: 5,532
+      - VUs: 40
+      - Czas testu: 6.0 min
+    Artillery:
+      - Czas odpowiedzi: 3947.20ms (średni), 8520.70ms (P95)
+      - Requesty: 1,495
+      - VUsers: 750
+      - Czas testu: 1.7 min
+
+ADVANCED:
+
+  REACT:
+    k6:
+      - Czas odpowiedzi: 1.90ms (średni), 3.64ms (P95)
+      - Requesty: 8,127
+      - VUs: 40
+      - Czas testu: 6.1 min
+    Artillery:
+      - Czas odpowiedzi: 7.90ms (średni), 24.80ms (P95)
+      - Requesty: 69,300
+      - VUsers: 9900
+      - Czas testu: 6.1 min
+
+  ANGULAR:
+    k6:
+      - Czas odpowiedzi: 1.11ms (średni), 2.08ms (P95)
+      - Requesty: 8,127
+      - VUs: 40
+      - Czas testu: 6.1 min
+    Artillery:
+      - Czas odpowiedzi: 2.30ms (średni), 5.00ms (P95)
+      - Requesty: 69,300
+      - VUsers: 9900
+      - Czas testu: 6.1 min
+
+  ANGULAR-SSR:
+    k6:
+      - Czas odpowiedzi: 25571.57ms (średni), 56169.37ms (P95)
+      - Requesty: 268
+      - VUs: 40
+      - Czas testu: 6.5 min
+    Artillery:
+      - Czas odpowiedzi: 0.00ms (średni), 0.00ms (P95)
+      - Requesty: 9,900
+      - VUsers: 9900
+      - Czas testu: 6.0 min
+
+  NEXTJS:
+    k6:
+      - Czas odpowiedzi: 46049.94ms (średni), 60000.56ms (P95)
+      - Requesty: 144
+      - VUs: 40
+      - Czas testu: 6.5 min
+    Artillery:
+      - Czas odpowiedzi: 4568.90ms (średni), 9801.20ms (P95)
+      - Requesty: 10,019
+      - VUsers: 9900
+      - Czas testu: 6.2 min
+
+================================================================================
+WYKRESY ZOSTAŁY ZAPISANE W FOLDERZE:
+Y:\masterDegree\wykresy_testy_obciazeniowe
+
+PLIKI WYKRESÓW:
+- szczegolowa_analiza_czasow_odpowiedzi.png (5.3. Czas odpowiedzi serwera)
+- analiza_bledow_i_wydajnosci.png (Wydajność pod obciążeniem)
+- load_testing_comparison.png
+- application_complexity_analysis.png
+- test_conditions_summary.png
+- performance_heatmap.png
+- load_testing_summary_report.txt (ten plik)
+================================================================================
